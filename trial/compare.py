@@ -1,4 +1,4 @@
-"""Trial comparison: F-16A, MiG-29 and Su-27 at one scale.
+"""Trial comparison: F-16A, Su-25, MiG-29 and Su-27 at one scale.
 
 Run: python3 trial/compare.py  ->  trial/compare.html
 Every view is returned in metres: nose at x = 0, ground (or the axis in the top view) at y = 0.
@@ -135,11 +135,79 @@ def su27_views():
     return dict(name='Су-27', length=21.9, side=place(side, k, k, 836, ground), top=top, front=front)
 
 
+def su25_views():
+    # Traced from "Suchoi Su-25.svg" by Kaboldy, Wikimedia Commons, CC BY-SA 3.0. The nose points right there.
+    # The reference is drawn along the fuselage; its ground line shows the parked aircraft sits 5.5 degrees nose up.
+    k = 15.53 / 1364
+    side = ''.join([
+        shape('gear', 'M1168 390V437M1215 392L1175 432M1479 396V470M1440 396L1472 455'),
+        '<circle class="tyre" cx="1168" cy="437" r="35"/><circle class="hub" cx="1168" cy="437" r="16"/>',
+        '<circle class="tyre" cx="1479" cy="475" r="27"/><circle class="hub" cx="1479" cy="475" r="12"/>',
+        shape('body', 'M546 225Q550 220 570 220H760V245H601Q600 230 585 230H570Q550 230 546 225Z'),
+        shape('body', 'M665 220L697 22Q740 17 753 24Q762 27 768 33L910 227H945V235L935 245H740V220Z'),
+        shape('hull', 'M583 256Q590 240 601 239L740 241H1545Q1560 243 1566 247L1653 303L1700 315L1775 341L1811 357L1796 376L1700 391Q1600 397 1520 398L1160 394L887 349L740 312L693 297L602 275Q585 272 583 256Z'),
+        shape('glass', 'M1458 241H1545Q1560 243 1566 247L1653 303L1545 297L1468 277Z'),
+        lines((1500, 241, 1492, 283), (1566, 247, 1545, 297), (1627, 304, 1627, 396), (1520, 362, 1520, 398), (740, 241, 740, 312),
+              (601, 239, 601, 275), (1326, 241, 1326, 275), (737, 60, 742, 220), (737, 101, 687, 101), (742, 137, 681, 137), (692, 73, 795, 73),
+              (690, 220, 740, 220), (1500, 353, 1627, 351), (1410, 364, 1627, 361)),
+        shape('body', 'M886 312L1075 268Q1190 258 1310 268Q1370 282 1407 293L1400 365Q1395 378 1340 393L1310 395L1050 392Q1000 388 977 382L887 362Z'),
+        shape('body dark', 'M886 312L902 308V366L887 362Z'),
+        shape('intake', 'M1399 291L1407 293L1400 365L1392 374Z'),
+        lines((977, 330, 977, 382), (1137, 335, 1137, 394), (1307, 268, 1307, 395), (977, 345, 1137, 374)),
+        shape('body', 'M1060 299L1120 268Q1200 261 1250 270Q1283 279 1283 288Q1283 298 1240 303L1160 308Z'),
+        shape('body', 'M1165 309L1190 325V337H1205L1210 326H1235V332H1262L1265 322H1290L1300 313L1262 303Z'),
+        shape('body', 'M959 303L1040 299H1100Q1140 300 1160 308Q1140 314 1090 313Q1060 313 1040 308Z'),
+        shape('body', 'M648 252L668 240Q700 233 740 240L812 259Q808 266 770 266L705 261Z'),
+        shape('probe', 'M1765 343H1910'),
+    ])
+    parked = f'<g transform="translate({726 * k} 0) rotate(5.53)">{place(side, -k, k, 1168, 472)}</g>'
+    pylons = ''.join(shape('body', f'M{x} {y}H{x + 35}Q{x + 57} {y + 2} {x + 61} {y + 6}Q{x + 57} {y + 11} {x + 35} {y + 12}H{x}Z')
+                     for x, y in ((1180, 765), (1201, 834), (1223, 903), (1251, 973)))
+    top_half = pylons + ''.join([
+        shape('body dark', 'M887 1069L905 1062V1121L887 1118Z'),
+        shape('body', 'M1018 1060V563H1111L1207 818H1197L1283 1048V1060Z'),
+        shape('body', 'M974 530Q975 519 987 519H1110Q1159 523 1159 541Q1159 560 1112 563H987Q974 562 974 552Z'),
+        shape('body', 'M902 1063Q930 1052 978 1048H1280Q1290 1053 1310 1052L1385 1047Q1407 1050 1407 1080Q1407 1108 1395 1110L1300 1098V1140H965L902 1121Z'),
+        shape('body', 'M668 1150L647 1130L665 962Q700 956 720 956Q733 957 735 963L810 1134V1150Z'),
+        shape('hull', 'M578 1162Q580 1145 601 1141H675L680 1135L810 1134L960 1128L1240 1119H1620Q1700 1124 1775 1138Q1811 1148 1811 1162'),
+        lines((1056, 770, 1056, 1048), (1018, 770, 1080, 770), (1080, 770, 1123, 1045), (1036, 590, 1072, 770), (1101, 570, 1252, 1042),
+              (687, 962, 706, 1134), (747, 1000, 747, 1134), (1117, 1048, 1117, 1125), (1230, 1048, 1230, 1119), (978, 1048, 978, 1127),
+              (1627, 1119, 1627, 1162), (1326, 1119, 1326, 1162), (990, 1148, 1330, 1148), (1158, 519, 1158, 541)),
+        shape('probe', 'M1765 1139H1910'),
+    ])
+    top_mid = ''.join([
+        shape('body', 'M546 1162Q548 1153 570 1152L668 1156V1168L570 1172Q548 1171 546 1162Z'),
+        shape('body', 'M668 1162Q800 1144 910 1162Q800 1180 668 1162Z'),
+        shape('glass', 'M1457 1162Q1458 1125 1475 1123H1545Q1600 1125 1653 1141V1183Q1600 1199 1545 1201H1475Q1458 1199 1457 1162Z'),
+        lines((1500, 1123, 1500, 1201), (1560, 1125, 1560, 1199)),
+    ])
+    top = both(top_half, -k, k, 1910, 1162, 'y') + place(top_mid, -k, k, 1910, 1162)
+    # Front view: a point is (lateral, height). Nose and tail are shifted to follow the parked attitude.
+    front_half = ''.join([
+        shape('gear', 'M1082 395L1058 445'),
+        shape('tyre', 'M1038 434Q1038 419 1052 419Q1067 419 1067 434V475Q1067 490 1052 490Q1038 490 1038 475Z'),
+        shape('body', 'M1162 300L957 294Q953 298 958 301L1120 318H1162Z'),
+        *(shape('body', f'M{a} 312H{b}V{h}H{a}Z') for a, b, h in ((699, 710, 345), (765, 777, 356), (834, 845, 352), (903, 914, 347), (973, 985, 344))),
+        shape('hull', 'M562 317L1048 277H1125V385H1108Q1100 408 1080 415Q1055 400 1048 360V314L562 327Z'),
+        '<ellipse class="body" cx="541" cy="322" rx="22" ry="11"/>',
+        '<rect class="intake" x="1056" y="312" width="49" height="69" rx="24"/>',
+    ])
+    front_mid = ''.join([
+        shape('gear', 'M1162 385V450'),
+        shape('tyre', 'M1153 450Q1153 441 1162 441Q1172 441 1172 450V481Q1172 490 1162 490Q1153 490 1153 481Z'),
+        shape('body', 'M1154 222L1157 90Q1162 78 1167 90L1170 222Z'),
+        shape('body', 'M1119 320V262Q1122 218 1162 218Q1202 218 1205 262V360Q1203 388 1180 388H1144Q1121 388 1119 360Z'),
+        shape('glass', 'M1123 282Q1122 222 1162 222Q1202 222 1201 282L1183 293Q1162 289 1141 293Z'),
+    ])
+    front = both(front_half, k, k, 1162, 490, 'x') + place(front_mid, k, k, 1162, 490)
+    return dict(name='Су-25', length=15.53, side=parked, top=top, front=front)
+
+
 def at(content, x, y):
     return f'<g transform="translate({x} {y})">{content}</g>'
 
 
-planes = [f16_views(), mig29_views(), su27_views()]
+planes = [f16_views(), su25_views(), mig29_views(), su27_views()]
 x, out = 3.5, []
 for p in planes:
     middle = x + p['length'] / 2
@@ -153,17 +221,17 @@ out += [f'<path class="ground" d="M0 8H{width}M0 36H{width}"/>', at(person, 1.3,
 
 css = f16.css.replace('font-size:.62px', 'font-size:1px').replace('font-size:.45px', 'font-size:.75px') + '''
 svg path,svg circle,svg ellipse{vector-effect:non-scaling-stroke}
-.body,.hull,.glass,.intake,.tyre,.hub{stroke-width:1}.panel{stroke-width:.7}.probe{stroke-width:1.5}.gear{stroke-width:3}
+.body,.hull,.glass,.intake,.tyre,.hub{stroke-width:1}svg rect{vector-effect:non-scaling-stroke}.panel{stroke-width:.7}.probe{stroke-width:1.5}.gear{stroke-width:3}
 .dim,.ground{stroke-width:1.2}#g path{stroke-width:1}ellipse.body,circle.body{fill:#8d96a0}.note{margin:12px 0 0;font-size:.85rem;max-width:1100px}a{color:#b8923e}'''
 page = f'''<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Проба: три літаки</title><style>{css}</style>
-<h1>F-16A, МіГ-29 і Су-27 в одному масштабі</h1><p>Проба. Клітинка: 1 м.</p>
-<svg viewBox="0 -.2 {width} 36.8" role="img" aria-label="Три літаки в одному масштабі">
+<title>Проба: чотири літаки</title><style>{css}</style>
+<h1>F-16A, Су-25, МіГ-29 і Су-27 в одному масштабі</h1><p>Проба. Клітинка: 1 м.</p>
+<svg viewBox="0 -.2 {width} 36.8" role="img" aria-label="Чотири літаки в одному масштабі">
 <defs><pattern id="g" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1"/></pattern></defs>
 <rect y="-.2" width="{width}" height="36.8" fill="url(#g)"/>{''.join(out)}</svg>
 <p class="note">Креслення є нашою спрощеною інтерпретацією за матеріалами з відкритого доступу. Це не технічна документація: частина деталей і розмірів приблизна.
 Сайт не пов'язаний із виробниками літаків.<br>
 Основа контурів, спрощено й перемальовано: F-16A – <a href="https://webarchive.library.unt.edu/eot2008/20080917103911/http://www.dfrc.nasa.gov/gallery/Graphics/F-16A/index.html">NASA</a>, суспільне надбання;
-МіГ-29 – <a href="https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-29_3-view.svg">Kaboldy</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, наш контур МіГ-29 доступний за тією самою ліцензією;
+МіГ-29 і Су-25 – Kaboldy (<a href="https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-29_3-view.svg">МіГ-29</a>, <a href="https://commons.wikimedia.org/wiki/File:Suchoi_Su-25.svg">Су-25</a>), <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, наші контури МіГ-29 і Су-25 доступні за тією самою ліцензією;
 Су-27 – <a href="https://commons.wikimedia.org/wiki/File:Sukhoi_Su-27_3-view_line_drawing.svg">Malyszkz</a> за кресленням Армії США, суспільне надбання.</p></html>'''
 Path(__file__).with_name('compare.html').write_text(page, encoding='utf-8')
