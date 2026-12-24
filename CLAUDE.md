@@ -2,7 +2,7 @@
 
 Interactive atlas of tactical aircraft (fighters, attack aircraft, tactical bombers) drawn at one scale. Sister project of `../caliber-atlas`; reuse its stack, code and style by copying. The plan is in `PLAN.md` (in Ukrainian).
 
-**Status:** stage 1 is done: the user approved the look of the trial F-16 (`trial/f-16.html`, gear down, next to a person). Next: outlines of the other five aircraft and stage 2 (data). References and licenses: `.claude/docs/drawings.md`. Update this line when a stage is finished.
+**Status:** stage 1 is done: the user approved the look of the trial F-16 (`trial/f-16.html`, gear down, next to a person). MiG-29 and Su-27 are traced too (`trial/compare.html`). Next: Su-25, Su-24, Mirage 2000, then stage 2 (data); Gripen and Rafale follow. References and licenses: `.claude/docs/drawings.md`. Update this line when a stage is finished.
 
 ## Rules
 
