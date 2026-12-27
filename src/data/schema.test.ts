@@ -1,0 +1,70 @@
+import { describe, expect, it } from 'vitest'
+import { aircraftSchema } from './schema'
+
+/** Вигаданий літак: перевіряємо правила, а не факти. */
+const valid = {
+  id: 'test-1a',
+  name: { uk: 'Тест-1А', en: 'Test-1A' },
+  aliases: ['Example'],
+  countries: ['UA'],
+  manufacturer: { uk: 'Завод', en: 'Factory' },
+  role: 'bomber',
+  firstFlight: 1970,
+  service: { from: 1975, to: null },
+  crew: 2,
+  engines: { count: 2, name: 'X-1', type: 'turbojet' },
+  length: 20,
+  lengthWithProbe: 22,
+  span: 17,
+  spanSwept: 10,
+  height: 6,
+  emptyMass: 20000,
+  maxTakeoffMass: 40000,
+  maxSpeed: 1500,
+  description: { uk: 'Опис', en: 'Description' },
+  ukraine: { source: 'https://example.com/' },
+  drawing: { origin: 'own' },
+  approximate: ['height'],
+  sources: [{ title: 'Example', url: 'https://example.com/' }],
+}
+
+const adapted = {
+  origin: 'adapted',
+  title: 'Drawing.svg',
+  author: 'Author',
+  url: 'https://example.com/',
+  license: { name: 'CC0 1.0', url: 'https://example.com/' },
+  reviewed: '2026-12-27',
+  changes: { uk: 'Спрощено', en: 'Simplified' },
+}
+
+const problems = (change: object) =>
+  aircraftSchema.safeParse({ ...valid, ...change }).error?.issues.map((i) => i.path[0]) ?? []
+
+describe('схема літака', () => {
+  it('приймає правильний запис', () => {
+    expect(problems({})).toEqual([])
+    expect(problems({ drawing: adapted })).toEqual([])
+  })
+
+  it.each([
+    ['служба раніше за перший політ', { service: { from: 1969, to: null } }, 'service'],
+    ['кінець служби раніше за початок', { service: { from: 1975, to: 1974 }, ukraine: undefined }, 'service'],
+    ['на озброєнні після кінця служби', { service: { from: 1975, to: 1990 } }, 'ukraine'],
+    ['штанга не додає довжини', { lengthWithProbe: 20 }, 'lengthWithProbe'],
+    ['складене крило ширше за розкладене', { spanSwept: 18 }, 'spanSwept'],
+    ['висота в сантиметрах', { height: 600 }, 'height'],
+    ['порожній важчий за злітну масу', { emptyMass: 50000 }, 'emptyMass'],
+    ['приблизне порожнє поле', { approximate: ['wingArea'] }, 'approximate'],
+    ['приблизне поле двічі', { approximate: ['height', 'height'] }, 'approximate'],
+    ['немає джерел', { sources: [] }, 'sources'],
+    ['немає англійської назви', { name: { uk: 'Тест' } }, 'name'],
+    ['адаптація без автора', { drawing: { ...adapted, author: '' } }, 'drawing'],
+  ])('відхиляє: %s', (_, change, field) => {
+    expect(problems(change)).toEqual([field])
+  })
+
+  it('не приймає про Україну нічого, крім джерела', () => {
+    expect(problems({ ukraine: { source: 'https://example.com/', count: 1 } })).toEqual(['ukraine'])
+  })
+})
