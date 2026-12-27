@@ -2,8 +2,16 @@ import { useEffect, useState } from 'react'
 import { LangMenu } from './components/LangMenu'
 import { Lineup } from './components/Lineup'
 import { Modal } from './components/Modal'
+import { Timeline } from './components/Timeline'
+import { aircraft } from './data'
 import { initialLang, LangContext, saveLang } from './i18n'
 import { messages, type Lang } from './messages'
+
+/** Шкала не залежить від пошуку, щоб роки лишалися на місці. */
+const range = {
+  from: Math.floor(Math.min(...aircraft.map((a) => a.firstFlight)) / 10) * 10,
+  to: new Date().getFullYear(),
+}
 
 export function App() {
   const [lang, setLang] = useState(initialLang)
@@ -34,8 +42,13 @@ export function App() {
           <p className="muted">
             {t.lead}. {t.inProgress}
           </p>
-          <Lineup />
-          <p className="muted">{t.scaleNote}</p>
+          <div className="sheets">
+            <Timeline planes={aircraft} range={range} />
+            <p className="muted">{t.timelineNote}</p>
+            <h2>{t.threeViews}</h2>
+            <Lineup />
+            <p className="muted">{t.scaleNote}</p>
+          </div>
         </main>
       </div>
       {showNote && (

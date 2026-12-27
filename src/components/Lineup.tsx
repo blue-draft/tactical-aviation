@@ -2,6 +2,7 @@ import { aircraft } from '../data'
 import type { Aircraft } from '../data/schema'
 import { drawings } from '../drawings'
 import { useLang } from '../i18n'
+import { Person } from './Person'
 
 /** Розміри кожного ряду в метрах, ті самі, що в .drawing у стилях. Цілі, щоб ряди лягали на сітку. */
 const WIDTH = 58
@@ -15,16 +16,6 @@ const rows = [
   ['rafale-c', 'su-25', 'mig-29'],
   ['su-27', 'su-24m'],
 ].map((ids) => ids.map((id) => aircraft.find((a) => a.id === id)!))
-
-/** Людина зростом 1,8 м. */
-function Person({ x, y }: { x: number; y: number }) {
-  return (
-    <g className="person" transform={`translate(${x} ${y})`}>
-      <circle cy="-1.65" r=".15" />
-      <path d="M0-1.47c.3 0 .32.15.32.35v.5h-.1V0h-.44v-.62h-.1v-.5c0-.2.02-.35.32-.35z" />
-    </g>
-  )
-}
 
 function Row({ planes }: { planes: Aircraft[] }) {
   const { lang, t } = useLang()
@@ -69,12 +60,10 @@ function Row({ planes }: { planes: Aircraft[] }) {
 /** Усі літаки в одному масштабі: збоку, зверху, спереду. */
 export function Lineup() {
   return (
-    <div className="lineup">
-      <div className="lineup-scroll">
-        {rows.map((planes) => (
-          <Row key={planes[0]!.id} planes={planes} />
-        ))}
-      </div>
+    <div className="lineup-scroll">
+      {rows.map((planes) => (
+        <Row key={planes[0]!.id} planes={planes} />
+      ))}
     </div>
   )
 }

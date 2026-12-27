@@ -206,7 +206,7 @@ main {
   color: var(--muted);
 }
 
-/* Тло на всю сторінку, як на вступі Caliber Atlas: світло посередині, велика сітка з .lineup, краї згасають. */
+/* Тло на всю сторінку, як на вступі Caliber Atlas: світло посередині, велика сітка з .sheets, краї згасають. */
 .page {
   position: relative;
   isolation: isolate;
@@ -231,7 +231,7 @@ main {
 }
 
 /* Креслення: одиниця SVG дорівнює метру, товщина ліній лишається в пікселях. */
-.lineup {
+.sheets {
   /* Пікселів на метр; ціле число, щоб лінії сітки були чіткі. */
   --m: max(14px, round(down, min(100cqw - 32px, 1168px) / 58, 1px));
   position: relative;
@@ -239,14 +239,15 @@ main {
 }
 
 /* Дві сітки: велика на тлі сторінки (5 м), дрібна на панелях літаків (1 м). */
-.lineup::before,
+.sheets::before,
+.timeline,
 .drawing {
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
 }
 
-.lineup::before {
+.sheets::before {
   position: absolute;
   z-index: -2;
   inset: calc(var(--m) * -200);
@@ -259,22 +260,26 @@ main {
   overflow-x: auto;
 }
 
-/* Панель із проміжком займає 40 м, тож кожна стоїть на лінії великої сітки. */
+.timeline,
+.drawing {
+  border-radius: 10px;
+  background-color: var(--sheet);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+/* Панель із проміжком займає 40 м, тож усі вони однаково лежать на великій сітці. */
 .drawing {
   display: block;
   width: calc(var(--m) * 58);
   height: calc(var(--m) * 37);
-  border-radius: 10px;
-  background-color: var(--sheet);
   background-size: var(--m) var(--m);
-  box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .drawing + .drawing {
   margin-top: calc(var(--m) * 3);
 }
 
-.drawing :is(path, circle, ellipse) {
+:is(.drawing, .silhouette) :is(path, circle, ellipse) {
   vector-effect: non-scaling-stroke;
 }
 
@@ -359,6 +364,143 @@ main {
 .drawing .small {
   fill: var(--muted);
   font-size: 0.75px;
+}
+
+.sheets h2 {
+  margin: 32px 0 16px;
+}
+
+.timeline-scroll {
+  overflow-x: auto;
+}
+
+/* Шкала років. `--t`: пікселів на метр, те саме число, що PX_PER_M у Timeline.tsx. */
+.timeline {
+  --t: 12px;
+  /* Клітинки тут дрібніші, тож лінії слабші. */
+  --grid: light-dark(rgb(0 0 0 / 0.04), rgb(255 255 255 / 0.035));
+  position: relative;
+  box-sizing: border-box;
+  width: calc(var(--m) * 58);
+  min-width: 960px;
+  padding: 0 calc(var(--t) * 2) calc(var(--t) * 2);
+  background-size: var(--t) var(--t);
+}
+
+.axis-years {
+  position: relative;
+  height: calc(var(--t) * 3);
+}
+
+.axis-years span {
+  position: absolute;
+  bottom: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  transform: translateX(-50%);
+}
+
+/* Вертикалі десятиліть крізь усі рядки; помітніші за метрову сітку. */
+.decades {
+  position: absolute;
+  inset: calc(var(--t) * 3) calc(var(--t) * 2) 0;
+}
+
+.decades i {
+  position: absolute;
+  height: 100%;
+  border-left: 1px solid var(--line);
+}
+
+.plane-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Висота рядка в цілих метрах, тож колеса стоять на лінії сітки. */
+.plane-row {
+  position: relative;
+  height: calc((var(--tall) + 2) * var(--t));
+}
+
+.plane {
+  position: absolute;
+  top: calc(var(--t) * 1);
+  left: min(var(--start) * 100% - var(--lead) * var(--t), 100% - var(--w) * var(--t));
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.silhouette {
+  flex: none;
+  width: calc(var(--w) * var(--t));
+  height: calc(var(--tall) * var(--t));
+  overflow: visible;
+}
+
+.silhouette .person {
+  fill: var(--muted);
+}
+
+.silhouette .gear {
+  stroke-width: 2;
+}
+
+.plane-text {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  padding: 2px 6px;
+  margin-bottom: 6px;
+  background: var(--sheet);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.plane-text b {
+  font-size: 0.95rem;
+}
+
+.plane-text span {
+  color: var(--muted);
+}
+
+/* Праворуч місця для підпису немає, тож він стоїть перед носом. */
+.label-left .plane-text {
+  position: absolute;
+  right: calc(100% + 8px);
+  bottom: 0;
+  text-align: right;
+}
+
+/* Земля під літаком: тонка смуга від першого польоту, товста від початку служби. */
+.trials,
+.service {
+  position: absolute;
+  top: calc((var(--tall) + 1) * var(--t));
+  background: var(--brass);
+}
+
+.trials {
+  left: calc(var(--start) * 100%);
+  width: calc((var(--service) - var(--start)) * 100%);
+  height: 2px;
+}
+
+.service {
+  left: calc(var(--service) * 100%);
+  width: calc((var(--end) - var(--service)) * 100%);
+  height: 6px;
+  border-radius: 0 3px 3px 0;
+}
+
+/* Досі на службі: смуга доходить до сьогодні й закінчується стрілкою. */
+.service.ongoing {
+  border-radius: 0;
+  clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 0 100%);
 }
 
 /* Телефон. Межа та сама, що й NARROW у media.ts. */
