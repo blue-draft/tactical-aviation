@@ -6,6 +6,9 @@ export interface Messages {
   title: string
   lead: string
   inProgress: string
+  /** Пояснення під рядами креслень. */
+  scaleNote: string
+  metres: (n: number) => string
   close: string
   language: string
   aboutDrawings: string
@@ -18,6 +21,8 @@ export const messages: Record<Lang, Messages> = {
     title: 'Тактична авіація',
     lead: 'Літаки в одному масштабі',
     inProgress: 'Сайт у розробці.',
+    scaleNote: 'Клітинка: 1 м. Штрихом показано складене крило Су-24М.',
+    metres: (n) => `${n.toLocaleString('uk')} м`,
     close: 'Закрити',
     language: 'Мова',
     aboutDrawings: 'Про креслення',
@@ -31,6 +36,8 @@ export const messages: Record<Lang, Messages> = {
     title: 'Tactical Aviation',
     lead: 'Aircraft at one scale',
     inProgress: 'The site is under construction.',
+    scaleNote: 'Grid square: 1 m. The dashed line shows the swept wing of the Su-24M.',
+    metres: (n) => `${n.toLocaleString('en')} m`,
     close: 'Close',
     language: 'Language',
     aboutDrawings: 'About the drawings',

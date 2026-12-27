@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { LangMenu } from './components/LangMenu'
+import { Lineup } from './components/Lineup'
 import { Modal } from './components/Modal'
 import { initialLang, LangContext, saveLang } from './i18n'
 import { messages, type Lang } from './messages'
@@ -32,6 +33,8 @@ export function App() {
         <p className="muted">
           {t.lead}. {t.inProgress}
         </p>
+        <Lineup />
+        <p className="muted">{t.scaleNote}</p>
       </main>
       {showNote && (
         <Modal title={t.aboutDrawings} onClose={() => setShowNote(false)}>

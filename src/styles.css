@@ -7,6 +7,11 @@
   --panel: light-dark(#fffefb, #212429);
   /* Той самий бурштин, що й у Caliber Atlas; ним же зафарбовано кабіни. */
   --brass: light-dark(#d9b45b, #b8923e);
+  --outline: light-dark(#3a3f45, #e6e3dc);
+  --metal: light-dark(#aab2ba, #8d96a0);
+  --nozzle: light-dark(#7b838b, #5d646c);
+  --canopy: light-dark(#d9b45b, #c79a4b);
+  --strut: light-dark(#6f767e, #a9b0b8);
 }
 
 body {
@@ -195,6 +200,116 @@ main {
 
 .muted {
   color: var(--muted);
+}
+
+/* Креслення: одиниця SVG дорівнює метру, товщина ліній лишається в пікселях. */
+.lineup {
+  overflow-x: auto;
+}
+
+.defs {
+  position: absolute;
+}
+
+.drawing {
+  display: block;
+  width: 100%;
+  min-width: 800px;
+  margin-top: 16px;
+}
+
+.drawing :is(path, circle, ellipse) {
+  vector-effect: non-scaling-stroke;
+}
+
+#grid path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-opacity: 0.08;
+  stroke-width: 0.04;
+}
+
+:is(.body, .hull, .glass, .intake, .tyre, .hub) {
+  stroke: var(--outline);
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.body,
+.hull {
+  fill: var(--metal);
+}
+
+.body.dark {
+  fill: var(--nozzle);
+}
+
+.glass {
+  fill: var(--canopy);
+}
+
+.intake,
+.tyre {
+  fill: #24282d;
+}
+
+.hub {
+  fill: #a9b0b8;
+}
+
+.panel,
+.probe,
+.gear,
+.dash,
+.ground,
+.dim {
+  fill: none;
+}
+
+.panel {
+  stroke: var(--outline);
+  stroke-opacity: 0.38;
+  stroke-width: 0.7;
+}
+
+.probe {
+  stroke: var(--outline);
+  stroke-width: 1.5;
+}
+
+.gear {
+  stroke: var(--strut);
+  stroke-width: 3;
+}
+
+.dash {
+  stroke: var(--outline);
+  stroke-dasharray: 6 5;
+}
+
+.ground {
+  stroke: var(--brass);
+  stroke-width: 1.2;
+}
+
+.dim {
+  stroke: var(--muted);
+  stroke-width: 1.2;
+}
+
+.person,
+.drawing text {
+  fill: var(--ink);
+}
+
+.drawing text {
+  font-size: 1px;
+  text-anchor: middle;
+}
+
+.drawing .small {
+  fill: var(--muted);
+  font-size: 0.75px;
 }
 
 /* Телефон. Межа та сама, що й NARROW у media.ts. */
