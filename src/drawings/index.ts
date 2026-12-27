@@ -9,12 +9,17 @@ import { f22A } from './f-22a'
 import { f2a } from './f-2a'
 import { f35A } from './f-35a'
 import { f4E } from './f-4e'
+import { f86f } from './f-86f'
+import { hunterF6 } from './hunter-f6'
 import { j10c } from './j-10c'
 import { j20 } from './j-20'
 import { jaguarS } from './jaguar-s'
 import { jas39C } from './jas-39c'
 import { jf17 } from './jf-17'
 import { kf21 } from './kf-21'
+import { me262a } from './me-262a'
+import { mig15bis } from './mig-15bis'
+import { mig17f } from './mig-17f'
 import { mig21bis } from './mig-21bis'
 import { mig29 } from './mig-29'
 import { mig31 } from './mig-31'
@@ -42,12 +47,17 @@ export const drawings: Record<string, Drawing> = {
   'f-2a': f2a,
   'f-35a': f35A,
   'f-4e': f4E,
+  'f-86f': f86f,
+  'hunter-f6': hunterF6,
   'j-10c': j10c,
   'j-20': j20,
   'jaguar-s': jaguarS,
   'jas-39c': jas39C,
   'jf-17': jf17,
   'kf-21': kf21,
+  'me-262a': me262a,
+  'mig-15bis': mig15bis,
+  'mig-17f': mig17f,
   'mig-21bis': mig21bis,
   'mig-29': mig29,
   'mig-31': mig31,

@@ -102,3 +102,10 @@ J-10C, JF-17, Tejas Mk 1, KF-21 and F-2A are own schematics in metres, nothing t
 
 - J-10C: all numbers are approximate; the masses are those of the J-10A.
 - F-2A: sources disagree on the height (4.69, 4.97 and 5.0 m); 4.97 m is drawn. The span includes the wingtip launchers.
+
+## Stage 6, group 6
+
+Me 262A, MiG-15bis, F-86F, MiG-17F and Hunter F.6 are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `MiG-15 RB2.jpg` (CC BY-SA 3.0), `Messerschmitt Me 262A Schwalbe (27789624790).jpg` (CC BY 2.0), `MiG-17 Four-Ship Formation Flight 2024.jpg` (CC BY-SA 4.0) and `Hawker hunter t7 blue diamond in planform arp.jpg` (public domain).
+
+- Me 262A: sources disagree on span (12.48 and 12.6 m) and height (3.5 and 3.84 m); 12.6 and 3.5 m are drawn. The gallery shows the Czechoslovak S-92, because almost all free photos of German aircraft show Nazi symbols.
+- F-86F: the F-86F-40 with the longer wing.

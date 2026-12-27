@@ -1,6 +1,6 @@
 import { MAX_COMPARED } from '../compare'
 import type { Aircraft } from '../data/schema'
-import { facts } from '../facts'
+import { factLabel, facts } from '../facts'
 import { useLang } from '../i18n'
 import { Modal } from './Modal'
 import { Orders } from './Orders'
@@ -46,7 +46,7 @@ export function AircraftDialog(props: {
       <dl className="facts">
         {facts(plane, lang).map(({ key, value }) => (
           <div key={key}>
-            <dt>{t.facts[key]}</dt>
+            <dt>{factLabel(key, [plane], lang)}</dt>
             <dd>{value}</dd>
           </div>
         ))}

@@ -1,0 +1,192 @@
+{
+  "id": "hunter-f6",
+  "name": {
+    "uk": "Hunter F.6",
+    "en": "Hunter F.6"
+  },
+  "aliases": [
+    "Хантер",
+    "Hawker Hunter"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "manufacturer": {
+    "uk": "Hawker",
+    "en": "Hawker"
+  },
+  "role": "fighter",
+  "generation": "1",
+  "firstFlight": 1951,
+  "service": {
+    "from": 1954,
+    "to": 2014
+  },
+  "operators": [
+    "GB",
+    "IN",
+    "CH"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Rolls-Royce Avon 207",
+    "type": "turbojet"
+  },
+  "length": 13.98,
+  "span": 10.26,
+  "height": 4.01,
+  "wingArea": 32.42,
+  "emptyMass": 6406,
+  "maxTakeoffMass": 11158,
+  "maxSpeed": 1151,
+  "description": {
+    "uk": "Британський дозвуковий винищувач із повітрозабірниками в корені крила. Служив понад півстоліття, наприкінці як ударний літак.",
+    "en": "A British subsonic fighter with intakes in the wing roots. It served for more than half a century, later as a ground attack aircraft."
+  },
+  "history": [
+    {
+      "year": 1951,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1953,
+      "text": {
+        "uk": "Світовий рекорд швидкості: 1171 км/год.",
+        "en": "World speed record: 1,171 km/h."
+      }
+    },
+    {
+      "year": 1954,
+      "text": {
+        "uk": "Hunter стає на службу у Британії.",
+        "en": "The Hunter enters British service."
+      }
+    },
+    {
+      "year": 1956,
+      "text": {
+        "uk": "Беруть участь у Суецькій кризі.",
+        "en": "Hunters take part in the Suez Crisis."
+      }
+    },
+    {
+      "year": 1960,
+      "text": {
+        "uk": "З’являється ударна версія FGA.9.",
+        "en": "The FGA.9 attack version appears."
+      }
+    },
+    {
+      "year": 2014,
+      "text": {
+        "uk": "Останні бойові літаки знімають зі служби в Лівані.",
+        "en": "Lebanon retires the last military aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Hunter F.1",
+        "en": "Hunter F.1"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Hunter F.6",
+        "en": "Hunter F.6"
+      },
+      "text": {
+        "uk": "Потужніший двигун і крило з уступом на передній кромці.",
+        "en": "More powerful engine and a wing with a stepped leading edge."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Hunter FGA.9",
+        "en": "Hunter FGA.9"
+      },
+      "text": {
+        "uk": "Ударна версія.",
+        "en": "Ground attack version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Hunter T.7",
+        "en": "Hunter T.7"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "hunter-f6-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Hunter на авіашоу, Велика Британія, 2013",
+        "en": "Hunter at an air show, United Kingdom, 2013"
+      },
+      "title": "Hunter - Shuttleworth Military Pageant June 2013 (9187713516).jpg",
+      "author": "Tim Felce",
+      "url": "https://commons.wikimedia.org/wiki/File:Hunter_-_Shuttleworth_Military_Pageant_June_2013_(9187713516).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "hunter-f6-2.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": {
+        "uk": "Колишній швейцарський Hunter F.58, 2022",
+        "en": "Former Swiss Hunter F.58, 2022"
+      },
+      "title": "IMGL4883Mk58Hunterfest1-20082022.jpg",
+      "author": "Andrei Shmatko",
+      "url": "https://commons.wikimedia.org/wiki/File:IMGL4883Mk58Hunterfest1-20082022.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: Hunter",
+      "url": "https://en.wikipedia.org/wiki/Hawker_Hunter",
+      "note": {
+        "uk": "Усі характеристики Hunter F.6 (переведено з футів і фунтів; швидкість біля землі), роки, історія, модифікації",
+        "en": "All Hunter F.6 figures (converted from feet and pounds; speed at sea level), years, history, variants"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

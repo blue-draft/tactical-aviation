@@ -1,0 +1,178 @@
+{
+  "id": "mig-17f",
+  "name": {
+    "uk": "МіГ-17Ф",
+    "en": "MiG-17F"
+  },
+  "aliases": [
+    "Fresco",
+    "МіГ-17",
+    "MiG-17",
+    "J-5"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "Мікоян і Гуревич",
+    "en": "Mikoyan-Gurevich"
+  },
+  "role": "fighter",
+  "generation": "1",
+  "firstFlight": 1950,
+  "service": {
+    "from": 1952,
+    "to": null
+  },
+  "operators": [
+    "KP"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Klimov VK-1F",
+    "type": "turbojet"
+  },
+  "length": 11.264,
+  "span": 9.628,
+  "height": 3.8,
+  "wingArea": 22.6,
+  "emptyMass": 3919,
+  "maxTakeoffMass": 6069,
+  "maxSpeed": 1100,
+  "description": {
+    "uk": "Розвиток МіГ-15 із довшим фюзеляжем і стрілоподібнішим крилом. Відомий боями у В’єтнамі проти значно новіших американських літаків.",
+    "en": "A development of the MiG-15 with a longer fuselage and a more sharply swept wing. Known for fighting much newer American aircraft over Vietnam."
+  },
+  "history": [
+    {
+      "year": 1950,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1952,
+      "text": {
+        "uk": "МіГ-17 стає на службу в СРСР.",
+        "en": "The MiG-17 enters Soviet service."
+      }
+    },
+    {
+      "year": 1955,
+      "text": {
+        "uk": "Польща отримує ліцензію на виробництво.",
+        "en": "Poland receives a production licence."
+      }
+    },
+    {
+      "year": 1965,
+      "text": {
+        "uk": "Перші повітряні бої у В’єтнамі.",
+        "en": "First air battles over Vietnam."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-17",
+        "en": "MiG-17"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-17Ф",
+        "en": "MiG-17F"
+      },
+      "text": {
+        "uk": "Двигун із форсажем.",
+        "en": "Engine with an afterburner."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-17ПФ",
+        "en": "MiG-17PF"
+      },
+      "text": {
+        "uk": "Перехоплювач із радаром.",
+        "en": "Interceptor with a radar."
+      }
+    },
+    {
+      "name": {
+        "uk": "Shenyang J-5",
+        "en": "Shenyang J-5"
+      },
+      "text": {
+        "uk": "Китайська версія.",
+        "en": "Chinese version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mig-17f-1.jpg",
+      "width": 960,
+      "height": 628,
+      "caption": {
+        "uk": "МіГ-17 на авіашоу, США, 2016",
+        "en": "MiG-17 at an air show, USA, 2016"
+      },
+      "title": "MiG-17 Takes to the Sky (cropped).jpg",
+      "author": "Balon Greyjoy",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG-17_Takes_to_the_Sky_(cropped).jpg",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mig-17f-2.jpg",
+      "width": 960,
+      "height": 717,
+      "caption": {
+        "uk": "МіГ-17Ф у музеї Гатов, Берлін, 2013",
+        "en": "MiG-17F at the Gatow museum, Berlin, 2013"
+      },
+      "title": "MiG-17F.JPG",
+      "author": "MoRsE",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG-17F.JPG",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: MiG-17",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-17",
+      "note": {
+        "uk": "Усі характеристики МіГ-17Ф, роки, історія, модифікації; нині в обмеженій службі в КНДР",
+        "en": "All MiG-17F figures, years, history, variants; now in limited service in North Korea"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

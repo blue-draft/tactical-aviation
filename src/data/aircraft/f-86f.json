@@ -1,0 +1,179 @@
+{
+  "id": "f-86f",
+  "name": {
+    "uk": "F-86F Sabre",
+    "en": "F-86F Sabre"
+  },
+  "aliases": [
+    "Сейбр",
+    "Ф-86",
+    "F-86"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "North American",
+    "en": "North American"
+  },
+  "role": "fighter",
+  "generation": "1",
+  "firstFlight": 1947,
+  "service": {
+    "from": 1949,
+    "to": 1994
+  },
+  "operators": [
+    "US",
+    "JP",
+    "KR"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "General Electric J47-GE-27",
+    "type": "turbojet"
+  },
+  "length": 11.3,
+  "span": 11.91,
+  "height": 4.29,
+  "wingArea": 29.12,
+  "emptyMass": 5046,
+  "maxTakeoffMass": 8234,
+  "maxSpeed": 1106,
+  "description": {
+    "uk": "Перший американський винищувач зі стрілоподібним крилом, головний суперник МіГ-15 у Кореї. Служив у десятках країн.",
+    "en": "The first American swept-wing fighter and the main rival of the MiG-15 over Korea. It served in dozens of countries."
+  },
+  "history": [
+    {
+      "year": 1947,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1948,
+      "text": {
+        "uk": "Світовий рекорд швидкості: 1080 км/год.",
+        "en": "World speed record: 1,080 km/h."
+      }
+    },
+    {
+      "year": 1949,
+      "text": {
+        "uk": "F-86 стає на службу у ВПС США.",
+        "en": "The F-86 enters service with the US Air Force."
+      }
+    },
+    {
+      "year": 1994,
+      "text": {
+        "uk": "Останні літаки знімають зі служби в Болівії.",
+        "en": "Bolivia retires the last aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-86A",
+        "en": "F-86A"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-86D",
+        "en": "F-86D"
+      },
+      "text": {
+        "uk": "Перехоплювач із радаром у носі.",
+        "en": "Interceptor with a radar in the nose."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-86E",
+        "en": "F-86E"
+      },
+      "text": {
+        "uk": "Суцільноповоротний стабілізатор.",
+        "en": "All-moving tailplane."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-86F",
+        "en": "F-86F"
+      },
+      "text": {
+        "uk": "Потужніший двигун і більше крило.",
+        "en": "More powerful engine and a larger wing."
+      },
+      "drawn": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-86f-1.jpg",
+      "width": 960,
+      "height": 650,
+      "caption": {
+        "uk": "F-86 у польоті, 2016",
+        "en": "F-86 in flight, 2016"
+      },
+      "title": "F-86 Sabre hertiage flight.jpg",
+      "author": "J.M. Eddins Jr., U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:F-86_Sabre_hertiage_flight.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-86f-2.jpg",
+      "width": 960,
+      "height": 569,
+      "caption": {
+        "uk": "F-86F ВПС Південної Кореї, музей у Сеулі, 2020",
+        "en": "South Korean F-86F, museum in Seoul, 2020"
+      },
+      "title": "North American F-86F Sabre of the ROKAF.jpg",
+      "author": "Mosbatho",
+      "url": "https://commons.wikimedia.org/wiki/File:North_American_F-86F_Sabre_of_the_ROKAF.jpg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: F-86",
+      "url": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+      "note": {
+        "uk": "Усі характеристики версії F-86F-40 (переведено з футів і фунтів), роки, історія, модифікації",
+        "en": "All figures of the F-86F-40 (converted from feet and pounds), years, history, variants"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

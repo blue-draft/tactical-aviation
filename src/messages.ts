@@ -45,6 +45,9 @@ export interface Messages {
   timelineNote: string
   firstFlight: (year: string) => string
   service: (from: string, to: number | null) => string
+  /** Те саме без «захищає небо». */
+  neutralService: (from: string, to: number | null) => string
+  neutralServiceTitle: string
   operators: (countries: string) => string
   /** Назви країн за кодом. */
   countries: Record<string, string>
@@ -141,12 +144,15 @@ export const messages: Record<Lang, Messages> = {
       'Ніс літака стоїть на році першого польоту. Тонка смуга: випробування, товста: служба, стрілка: літає досі. Клітинка: 1 м, людина: 1,8 м.',
     firstFlight: (year) => `перший політ ${year}`,
     service: (from, to) => (to === null ? `захищає небо з ${from}` : `захищав небо ${from}–${to}`),
+    neutralService: (from, to) => (to === null ? `служба з ${from}` : `служба ${from}–${to}`),
+    neutralServiceTitle: 'Служба',
     operators: (countries) => `основні оператори: ${countries}`,
     countries: {
       AE: 'ОАЕ',
       AU: 'Австралія',
       AZ: 'Азербайджан',
       BR: 'Бразилія',
+      CH: 'Швейцарія',
       CN: 'Китай',
       DE: 'Німеччина',
       DZ: 'Алжир',
@@ -281,12 +287,15 @@ export const messages: Record<Lang, Messages> = {
       'The nose of each aircraft is at the year of its first flight. Thin bar: trials, thick bar: service, arrow: still in service. Grid square: 1 m, person: 1.8 m.',
     firstFlight: (year) => `first flight ${year}`,
     service: (from, to) => (to === null ? `defending the skies since ${from}` : `defended the skies ${from}–${to}`),
+    neutralService: (from, to) => (to === null ? `in service since ${from}` : `in service ${from}–${to}`),
+    neutralServiceTitle: 'In service',
     operators: (countries) => `main operators: ${countries}`,
     countries: {
       AE: 'UAE',
       AU: 'Australia',
       AZ: 'Azerbaijan',
       BR: 'Brazil',
+      CH: 'Switzerland',
       CN: 'China',
       DE: 'Germany',
       DZ: 'Algeria',

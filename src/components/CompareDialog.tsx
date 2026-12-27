@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { compareRows } from '../compare'
 import type { Aircraft } from '../data/schema'
 import type { View } from '../drawings/drawing'
+import { factLabel } from '../facts'
 import { useLang } from '../i18n'
 import { CompareSheet } from './CompareSheet'
 import { Modal } from './Modal'
@@ -74,7 +75,7 @@ export function CompareDialog({ planes, onClose }: { planes: Aircraft[]; onClose
           <tbody>
             {compareRows(planes, lang).map(({ key, cells }) => (
               <tr key={key}>
-                <th scope="row">{t.facts[key]}</th>
+                <th scope="row">{factLabel(key, planes, lang)}</th>
                 {cells.map(({ value, difference }, i) => (
                   <td key={planes[i]!.id}>
                     {value}

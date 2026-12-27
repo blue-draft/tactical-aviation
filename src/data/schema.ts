@@ -78,6 +78,8 @@ export const aircraftSchema = z
     firstFlight: year,
     /** `from`: рік прийняття в основного оператора; `to: null` означає, що тип досі десь служить. */
     service: z.strictObject({ from: year, to: year.nullable() }),
+    /** «Служба» замість «захищає небо»: для літаків нацистської Німеччини. */
+    neutralService: z.literal(true).optional(),
     /** До трьох основних операторів типу зараз, коди країн; Україну показує поле `ukraine`. */
     operators: z.array(z.string().regex(/^[A-Z]{2}$/)).min(1).max(3),
     crew: z.number().int().min(1).max(4),

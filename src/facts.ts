@@ -7,6 +7,12 @@ const KMH_TO_MS = 3.6
 export const formatNumber = (n: number, lang: Lang) =>
   n.toLocaleString(lang, { useGrouping: lang === 'en' || n >= 10_000 })
 
+/** Назва рядка; «захищає небо» пишемо, лише якщо воно годиться для всіх показаних літаків. */
+export const factLabel = (key: FactKey, planes: Aircraft[], lang: Lang) =>
+  key === 'service' && planes.some((a) => a.neutralService)
+    ? messages[lang].neutralServiceTitle
+    : messages[lang].facts[key]
+
 /** Рядки таблиці характеристик, готові до показу; порожні поля пропущено. */
 export function facts(a: Aircraft, lang: Lang): { key: FactKey; value: string }[] {
   const t = messages[lang]

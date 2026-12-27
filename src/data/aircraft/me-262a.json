@@ -1,0 +1,189 @@
+{
+  "id": "me-262a",
+  "name": {
+    "uk": "Me 262A",
+    "en": "Me 262A"
+  },
+  "aliases": [
+    "Schwalbe",
+    "Швальбе",
+    "Ме 262",
+    "Ме-262",
+    "S-92"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "manufacturer": {
+    "uk": "Messerschmitt",
+    "en": "Messerschmitt"
+  },
+  "role": "fighter",
+  "generation": "1",
+  "firstFlight": 1941,
+  "service": {
+    "from": 1944,
+    "to": 1951
+  },
+  "neutralService": true,
+  "operators": [
+    "DE"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Junkers Jumo 004B-1",
+    "type": "turbojet"
+  },
+  "length": 10.6,
+  "span": 12.6,
+  "height": 3.5,
+  "wingArea": 21.7,
+  "emptyMass": 3795,
+  "maxTakeoffMass": 7130,
+  "maxSpeed": 900,
+  "description": {
+    "uk": "Перший у світі реактивний винищувач, що став на озброєння. З’явився наприкінці Другої світової війни й на її перебіг не вплинув.",
+    "en": "The world’s first operational jet fighter. It appeared at the end of the Second World War and did not change its course."
+  },
+  "history": [
+    {
+      "year": 1941,
+      "text": {
+        "uk": "Перший політ, ще з поршневим двигуном.",
+        "en": "First flight, still with a piston engine."
+      }
+    },
+    {
+      "year": 1942,
+      "text": {
+        "uk": "Перший політ лише на реактивних двигунах.",
+        "en": "First flight on jet power alone."
+      }
+    },
+    {
+      "year": 1944,
+      "text": {
+        "uk": "Літак стає на службу й починає бої.",
+        "en": "The aircraft enters service and first sees combat."
+      }
+    },
+    {
+      "year": 1945,
+      "text": {
+        "uk": "З кінцем війни німецька служба завершується.",
+        "en": "German service ends with the war."
+      }
+    },
+    {
+      "year": 1947,
+      "text": {
+        "uk": "Чехословаччина бере на службу власні літаки цього типу, S-92.",
+        "en": "Czechoslovakia puts its own aircraft of this type, the S-92, into service."
+      }
+    },
+    {
+      "year": 1951,
+      "text": {
+        "uk": "Завершується служба в Чехословаччині.",
+        "en": "Czechoslovak service ends."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Me 262A-1a",
+        "en": "Me 262A-1a"
+      },
+      "text": {
+        "uk": "Основна версія, винищувач.",
+        "en": "The main version, a fighter."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Me 262A-2a",
+        "en": "Me 262A-2a"
+      },
+      "text": {
+        "uk": "Бомбардувальна версія.",
+        "en": "Bomber version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Me 262B-1a",
+        "en": "Me 262B-1a"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Avia S-92",
+        "en": "Avia S-92"
+      },
+      "text": {
+        "uk": "Чехословацька післявоєнна версія.",
+        "en": "Czechoslovak post-war version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "me-262a-1.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": {
+        "uk": "Чехословацький S-92 у музеї Кбели, Прага",
+        "en": "Czechoslovak S-92 at the Kbely museum, Prague"
+      },
+      "title": "Avia S-92 V-34 (Czechoslovak-made Messerschmitt Me 262A), Kbely museum, Prague, Czech Republic pic2.JPG",
+      "author": "AlfvanBeem",
+      "url": "https://commons.wikimedia.org/wiki/File:Avia_S-92_V-34_(Czechoslovak-made_Messerschmitt_Me_262A),_Kbely_museum,_Prague,_Czech_Republic_pic2.JPG",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "span",
+    "height",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Me 262",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість, роки, історія, модифікації",
+        "en": "Dimensions, wing area, masses, speed, years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Me 262",
+      "url": "https://aerospaceweb.org/aircraft/fighter/me262/",
+      "note": {
+        "uk": "Розмах 12,48 м, висота 3,84 м, швидкість 870 км/год; решта збігається",
+        "en": "Span 12.48 m, height 3.84 m, speed 870 km/h; the rest agrees"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

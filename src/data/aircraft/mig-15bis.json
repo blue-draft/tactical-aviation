@@ -1,0 +1,167 @@
+{
+  "id": "mig-15bis",
+  "name": {
+    "uk": "МіГ-15біс",
+    "en": "MiG-15bis"
+  },
+  "aliases": [
+    "Fagot",
+    "МіГ-15",
+    "MiG-15"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "Мікоян і Гуревич",
+    "en": "Mikoyan-Gurevich"
+  },
+  "role": "fighter",
+  "generation": "1",
+  "firstFlight": 1947,
+  "service": {
+    "from": 1949,
+    "to": null
+  },
+  "operators": [
+    "KP"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Klimov VK-1",
+    "type": "turbojet"
+  },
+  "length": 10.102,
+  "span": 10.085,
+  "height": 3.7,
+  "wingArea": 20.6,
+  "emptyMass": 3681,
+  "maxTakeoffMass": 6106,
+  "maxSpeed": 1076,
+  "description": {
+    "uk": "Один із перших реактивних винищувачів зі стрілоподібним крилом і один із наймасовіших в історії. Прославився боями із Sabre в Кореї.",
+    "en": "One of the first swept-wing jet fighters and one of the most produced in history. It became famous for its battles with the Sabre over Korea."
+  },
+  "history": [
+    {
+      "year": 1947,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1949,
+      "text": {
+        "uk": "МіГ-15 стає на службу в СРСР.",
+        "en": "The MiG-15 enters Soviet service."
+      }
+    },
+    {
+      "year": 1950,
+      "text": {
+        "uk": "З’являється МіГ-15біс. У листопаді МіГи вступають у війну в Кореї.",
+        "en": "The MiG-15bis appears. In November MiGs join the war in Korea."
+      }
+    },
+    {
+      "year": 1951,
+      "text": {
+        "uk": "Через МіГи американські B-29 переходять на нічні вильоти.",
+        "en": "Because of the MiGs, American B-29s switch to night missions."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-15",
+        "en": "MiG-15"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-15біс",
+        "en": "MiG-15bis"
+      },
+      "text": {
+        "uk": "Потужніший двигун, найпоширеніша версія.",
+        "en": "More powerful engine, the most common version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-15УТІ",
+        "en": "MiG-15UTI"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mig-15bis-1.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": {
+        "uk": "МіГ-15біс у музеї Кбели, Прага, 2019",
+        "en": "MiG-15bis at the Kbely museum, Prague, 2019"
+      },
+      "title": "Letadlo MiG-15bis SB (3255).jpg",
+      "author": "Martin Salajka",
+      "url": "https://commons.wikimedia.org/wiki/File:Letadlo_MiG-15bis_SB_(3255).jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mig-15bis-2.jpg",
+      "width": 960,
+      "height": 628,
+      "caption": {
+        "uk": "МіГ-15, який випробовували ВПС США",
+        "en": "MiG-15 tested by the US Air Force"
+      },
+      "title": "USAF MiG-15.jpg",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:USAF_MiG-15.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: MiG-15",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+      "note": {
+        "uk": "Усі характеристики МіГ-15біс, роки, історія, модифікації; нині в обмеженій службі в КНДР",
+        "en": "All MiG-15bis figures, years, history, variants; now in limited service in North Korea"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

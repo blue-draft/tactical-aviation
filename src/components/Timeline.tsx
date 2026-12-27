@@ -64,7 +64,7 @@ function Row(props: { plane: Aircraft; range: YearRange; onSelect: () => void })
           <span>
             {t.firstFlight(mark('firstFlight') + plane.firstFlight)}
             {', '}
-            {t.service(mark('service') + plane.service.from, plane.service.to)}
+            {(plane.neutralService ? t.neutralService : t.service)(mark('service') + plane.service.from, plane.service.to)}
           </span>
           <span>{t.operators(names(plane.operators))}</span>
           {plane.ukraine && (
