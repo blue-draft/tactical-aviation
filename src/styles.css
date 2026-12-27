@@ -1,0 +1,18 @@
+:root {
+  color-scheme: dark;
+  background: #17191c;
+  color: #e6e3dc;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  padding: 24px;
+}
+
+p {
+  color: #a0a4aa;
+}
