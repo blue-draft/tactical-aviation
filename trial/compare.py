@@ -222,8 +222,8 @@ def su24_views():
     side = ''.join([
         shape('gear', 'M206 220L211 284M210 270L252 211M562 218L524 277L509 215'),
         wheel(211, 16), wheel(524, 23),
-        shape('body', 'M655 128L896 0H948L926 39L887 139Z'),
-        lines((817, 88, 909, 16), (909, 16, 932, 16), (817, 88, 904, 88)),
+        shape('body', 'M650 127L738 112L903 6Q909 0 918 0H955L950 22L905 139Z'),
+        lines((895, 22, 950, 22), (915, 22, 872, 124), (738, 112, 760, 128)),
         shape('body', 'M762 189L911 208L798 245Z'),
         shape('intake', 'M906 140H981V211H914Z'),
         shape('hull', 'M29 193L148 146L223 108Q238 101 287 109L411 123H850L947 135V218L661 231H225L137 222Z'),
@@ -258,7 +258,7 @@ def su24_views():
     ])
     front_half = ''.join([
         shape('gear', 'M30 211L64 279L55 198'),
-        shape('tyre', 'M55 300V264Q64 249 73 264V300Z'),
+        shape('tyre', 'M53 300V266Q57.500 255 62 266V300Z'), shape('tyre', 'M66 300V266Q70.500 255 75 266V300Z'),
         shape('body', 'M22 148L155 160L300 165L300 171L115 174L53 185L25 202Z'),
         shape('hull', 'M0 127L58 143L55 210Q43 231 0 231'),
         shape('intake', 'M32 151L55 154L53 199L32 207Z'),
@@ -288,22 +288,22 @@ def mirage2000_views():
     def gear_wheel(x, r):
         return f'<circle class="tyre" cx="{x}" cy="{r}" r="{r}"/><circle class="hub" cx="{x}" cy="{r}" r="{r * .48}"/>'
     side = ''.join([
-        shape('gear', 'M4.4 1.5V.2M4.95 1.45L4.45 .6M9.4 1.35V.37M8.85 1.35L9.35 .65'),
-        gear_wheel(4.4, .2), gear_wheel(9.4, .37),
-        shape('body', f'M8.1 2.74L9.25 2.95L12.2 {height - .06}Q12.3 {height} 12.45 {height}H13.15L13.3 {height - .15}L12.75 2.6Z'),
-        lines((12.72, 5.2, 11.95, 2.75), (9.25, 2.95, 12.85, 2.95)),
+        shape('gear', 'M4.1 1.5V.2M4.65 1.45L4.15 .6M9.1 1.35V.37M8.55 1.35L9.05 .65'),
+        gear_wheel(4.1, .2), gear_wheel(9.1, .37),
+        shape('body', f'M8.9 2.74Q9.7 2.8 10.2 3.12L12.35 4.42L12.4 4.55L13.05 {height - .08}Q13.15 {height} 13.3 {height}H13.95L13.6 2.6Z'),
+        lines((13.4, 4.9, 12.7, 2.8), (12.4, 4.55, 13.84, 4.4)),
         shape('body dark', 'M13.2 2.5L14.36 2.36V1.6L13.2 1.46Z'),
         lines((13.75, 2.43, 13.75, 1.53)),
-        shape('hull', 'M.65 1.95Q1.5 2.25 2.95 2.45L5.5 2.8Q7 2.82 9 2.76L12.6 2.62L13.35 2.5V1.45L12 1.3Q9 1.14 6.6 1.17Q5.8 1.2 5.35 1.36L3.4 1.45Q1.6 1.62 .65 1.95Z'),
-        shape('body', 'M12.1 2.68Q12.9 2.82 13.65 2.66V2.5L12.3 2.52Z'),
-        shape('glass', 'M2.95 2.45Q3.5 3 4.1 3.1Q4.8 3.12 5.5 2.8L4.9 2.56L3.2 2.4Z'),
-        lines((3.55, 2.87, 3.75, 2.46), (2.3, 2.37, 2.3, 1.56), (4.7, 2.5, 4.7, 1.42), (7.4, 2.8, 7.4, 1.62), (10.9, 2.68, 10.9, 1.62),
+        shape('hull', 'M.65 1.82Q1.5 2.12 2.9 2.36L5.3 2.79Q7 2.83 9 2.77L12.6 2.62L13.35 2.5V1.45L12 1.3Q9 1.14 6.6 1.17Q5.8 1.2 5.35 1.36L3.4 1.45Q1.6 1.55 .65 1.82Z'),
+        shape('body', 'M11.4 2.72Q12.9 2.94 14 2.8V2.6L11.8 2.6Z'),
+        shape('glass', 'M2.9 2.36Q3.4 2.8 4 2.95Q4.6 3.02 5.3 2.79L4.8 2.52L3.15 2.3Z'),
+        lines((3.45, 2.74, 3.65, 2.37), (2, 2.18, 2, 1.55), (4.7, 2.5, 4.7, 1.42), (7.4, 2.8, 7.4, 1.62), (10.9, 2.68, 10.9, 1.62),
               (5.3, 2.38, 8.6, 2.42), (8.6, 2.42, 12.2, 2.2), (6.4, 1.18, 6.4, 1.45)),
         shape('intake', 'M5.2 2.4Q5.5 1.95 5.42 1.35L5.28 1.38Q5.08 1.9 5.2 2.4Z'),
         shape('body dark', 'M4.8 1.92L5.18 2.25Q5.24 1.9 5.24 1.6Z'),
         shape('body', 'M5.85 2.2L6.8 2.34V2.24Z'),
         shape('body', f'M6.2 1.46Q8 1.66 10.5 1.6L{rear} 1.5L{tip_rear} 1.42L{tip_front} 1.4Z'),
-        shape('probe', 'M0 1.95H.65'),
+        shape('probe', 'M0 1.82H.65'),
     ])
     half = ''.join([
         shape('body dark', 'M13.2 0V.56L14.36 .42V0Z'),
@@ -317,8 +317,8 @@ def mirage2000_views():
     ])
     top = ''.join([
         pair(half, 'y'),
-        shape('body', 'M8.1 0L9.25 .07L12 .1L13.65 .16V-.16L12 -.1L9.25 -.07Z'),
-        shape('body', 'M9.25 0L12.3 .05L13.3 0L12.3 -.05Z'),
+        shape('body', 'M8.9 0L10.2 .07L12.4 .1L14 .16V-.16L12.4 -.1L10.2 -.07Z'),
+        shape('body', 'M10.2 0L13 .05L13.95 0L13 -.05Z'),
         shape('glass', 'M2.95 0Q3.1 .38 3.8 .43Q4.8 .4 5.5 0Q4.8 -.4 3.8 -.43Q3.1 -.38 2.95 0Z'),
         shape('panel', 'M3.65 -.42Q3.45 0 3.65 .42'), shape('probe', 'M0 0H.65'),
     ])
@@ -335,8 +335,8 @@ def mirage2000_views():
         shape('body', f'M-.08 2.7L-.04 {height}H.04L.08 2.7Z'), pair(half, 'x'),
         shape('gear', 'M0 1.3V.3'), pair(shape('tyre', 'M.04 .03Q.1 -.03 .16 .03V.37Q.1 .43 .04 .37Z'), 'x'),
         shape('hull', 'M0 1.17Q.66 1.2 .66 1.95Q.64 2.5 .4 2.68Q.2 2.8 0 2.8Q-.2 2.8 -.4 2.68Q-.64 2.5 -.66 1.95Q-.66 1.2 0 1.17Z'),
-        '<circle class="body" cy="1.95" r=".48"/>',
-        shape('glass', 'M-.4 2.52Q-.4 3.1 0 3.1Q.4 3.1 .4 2.52Q0 2.42 -.4 2.52Z'),
+        '<circle class="body" cy="1.85" r=".48"/>',
+        shape('glass', 'M-.42 2.46Q-.42 2.99 0 2.99Q.42 2.99 .42 2.46Q0 2.36 -.42 2.46Z'),
     ])
     return dict(name='Mirage 2000C', length=length, side=place(side, 1, -1, 0, 0), top=top, front=place(front, 1, -1, 0, 0))
 
@@ -355,21 +355,21 @@ def gripen_views():
     def gear_wheel(x, r):
         return f'<circle class="tyre" cx="{x}" cy="{r}" r="{r}"/><circle class="hub" cx="{x}" cy="{r}" r="{r * .48}"/>'
     side = ''.join([
-        shape('gear', 'M4.3 1.3V.2M4.9 1.2L4.35 .55M9.5 1.1V.33M8.9 1.1L9.45 .6'),
-        gear_wheel(4.3, .19), gear_wheel(9.5, .33),
-        shape('body', f'M8.6 2.42L9.7 2.62L12 {height - .05}Q12.08 {height} 12.2 {height}H12.95L13.03 {height - .12}L13.25 2.3Z'),
-        lines((12.5, 4.5, 12.3, 2.62), (9.7, 2.62, 13.21, 2.62)),
+        shape('gear', 'M3.55 1.3V.2M4.15 1.2L3.6 .55M8.75 1.1V.33M8.15 1.1L8.7 .6'),
+        gear_wheel(3.55, .19), gear_wheel(8.75, .33),
+        shape('body', f'M9.2 2.42L10.1 2.6L11.75 3.8L11.6 3.86V3.98L12 4.02L12.35 {height}H12.98L13.02 3.9L13.2 2.3Z'),
+        lines((12.55, 3.85, 12.4, 2.6), (10.1, 2.6, 13.17, 2.6), (11.75, 3.82, 13.03, 3.82), (12, 4.02, 13.01, 4.02)),
         shape('body dark', 'M13.05 2.22L14.1 2.07V1.3L13.05 1.14Z'),
         lines((13.55, 2.15, 13.55, 1.22)),
-        shape('hull', 'M0 1.7Q.9 2.02 2.65 2.2L5.6 2.5Q7.5 2.52 9.5 2.44L12.4 2.36L13.2 2.24V1.12L12 .98Q9 .86 6 .92L5.1 1.02L3 1.16Q1.1 1.36 0 1.7Z'),
+        shape('hull', 'M0 1.58Q.9 1.96 2.65 2.2L5.6 2.5Q7.5 2.52 9.5 2.44L12.4 2.36L13.2 2.24V1.12L12 .98Q9 .86 6 .92L5.1 1.02L3 1.16Q1.1 1.3 0 1.58Z'),
         shape('glass', 'M2.65 2.2Q3.3 2.76 4 2.88Q4.7 2.92 5.6 2.5L4.8 2.3L2.95 2.15Z'),
         lines((3.3, 2.62, 3.55, 2.2), (1.9, 2.12, 1.9, 1.29), (4.5, 2.24, 4.5, 1.06), (7.3, 2.5, 7.3, 1.75), (7.3, 1.5, 7.3, .9),
               (10.9, 2.4, 10.9, 1.75), (10.9, 1.5, 10.9, .93), (5.1, 2.06, 8.4, 2.1), (8.4, 2.1, 12.2, 2.05), (12, 1.9, 13.1, 1.85), (12, 1.45, 13.1, 1.45)),
         shape('intake', 'M4.8 2.06L5.1 2.06L5.22 1.02L5.02 1.04Z'),
-        shape('body', 'M5.05 2.2L6.3 2.34L7.05 2.3L6.8 2.2Z'),
+        shape('body', 'M5.05 2.1L6.3 2.28L7.05 2.24L6.8 2.1Z'),
         shape('body', f'M7.4 1.62Q9 1.76 11 1.72L{rear} 1.63L11 1.56Q9 1.53 7.4 1.62Z'),
         shape('body', 'M9.75 1.62L10.1 1.67H12.6V1.57H10.1Z'),
-        shape('probe', 'M-.8 1.7H0'),
+        shape('probe', 'M-.8 1.55L0 1.58'),
     ])
     half = ''.join([
         shape('body dark', 'M13.05 0V.54L14.1 .4V0Z'),
@@ -383,7 +383,7 @@ def gripen_views():
     ])
     top = ''.join([
         pair(half, 'y'),
-        shape('body', 'M8.6 0L9.7 .06L12.3 .1L13.25 .03V-.03L12.3 -.1L9.7 -.06Z'),
+        shape('body', 'M9.2 0L10.1 .06L12.4 .1L13.2 .03V-.03L12.4 -.1L10.1 -.06Z'),
         shape('glass', 'M2.65 0Q2.8 .36 3.6 .43Q4.7 .42 5.6 0Q4.7 -.42 3.6 -.43Q2.8 -.36 2.65 0Z'),
         shape('panel', 'M3.4 -.42Q3.2 0 3.4 .42'), shape('probe', 'M-.8 0H0'),
     ])
@@ -392,7 +392,7 @@ def gripen_views():
         shape('tyre', 'M1.1 .05Q1.2 -.05 1.3 .05V.61Q1.2 .71 1.1 .61Z'),
         shape('body', f'M.9 1.74L{tip} 1.64V1.59L.9 1.58Z'),
         shape('body', f'M{tip} 1.55H{half_span}V1.69H{tip}Z'),
-        shape('body', 'M.8 2.24L2.2 2.42V2.38L.8 2.14Z'),
+        shape('body', 'M.8 2.14L2.2 2.32V2.28L.8 2.04Z'),
         shape('body', 'M.4 2.2H1.02Q1.1 2.1 1.1 1.9V1.35Q1.08 1 .8 .95L.4 .92Z'),
         shape('intake', 'M.58 2.06H.94Q1.02 2.04 1.02 1.94V1.3Q1.02 1.08 .84 1.05H.58Z'),
     ])
@@ -400,7 +400,7 @@ def gripen_views():
         shape('body', f'M-.08 2.4L-.035 {height}H.035L.08 2.4Z'), pair(half, 'x'),
         shape('gear', 'M0 1.1V.3'), pair(shape('tyre', 'M.04 .03Q.1 -.03 .16 .03V.35Q.1 .41 .04 .35Z'), 'x'),
         shape('hull', 'M0 .92Q.6 .92 .6 1.6Q.6 2.2 .4 2.38Q.2 2.5 0 2.5Q-.2 2.5 -.4 2.38Q-.6 2.2 -.6 1.6Q-.6 .92 0 .92Z'),
-        '<circle class="body" cy="1.7" r=".44"/>',
+        '<circle class="body" cy="1.6" r=".44"/>',
         shape('glass', 'M-.4 2.26Q-.42 2.9 0 2.9Q.42 2.9 .4 2.26Q0 2.16 -.4 2.26Z'),
     ])
     return dict(name='JAS 39C Gripen', length=length, side=place(side, 1, -1, 0, 0), top=top, front=place(front, 1, -1, 0, 0))
@@ -408,10 +408,10 @@ def gripen_views():
 
 def rafale_views():
     # Own schematic in metres (x from the nose tip, z up). No drawing was traced.
-    # The wing is calculated from the published area; the 47 degree sweep and other details are approximate.
+    # The wing is calculated from the published area; the 42 degree sweep (judged from photos) and other details are approximate.
     length, half_span, height, area = 15.3, 10.9 / 2, 5.3, 45.7
     tip = half_span - .22  # the span includes the wingtip rails
-    lead = tip * tan(radians(47))
+    lead = tip * tan(radians(42))
     root = (area / tip + lead) / 2
     rear = 13.7  # straight trailing edge
     apex = round(rear - root, 3)
@@ -422,10 +422,10 @@ def rafale_views():
     side = ''.join([
         shape('gear', 'M4.8 1.5V.25M5.4 1.4L4.85 .65M10 1.3V.38M9.4 1.3L9.95 .7'),
         gear_wheel(4.8, .25), gear_wheel(10, .38),
-        shape('body', f'M7.6 2.8Q9.2 2.88 9.9 3.25L12.35 5.08Q12.6 {height} 12.85 {height}H13.95L14.02 5.1L13.75 2.6Z'),
-        shape('body', 'M12.25 4.78H14.2V5.02H12.35Z'),
-        lines((13.4, 4.78, 13.05, 2.95), (10, 3.3, 10.4, 2.75)),
-        shape('body dark', 'M14.2 2.42L15.3 2.26V1.52L14.2 1.4Z'),
+        shape('body', f'M8.2 2.82Q9.9 2.9 10.7 3.3L13.35 4.9L13.75 {height}H14.45L14.75 5.12L14.7 4.72L13.95 2.6Z'),
+        shape('body', 'M13.1 4.7H14.95V4.94H13.25Z'),
+        lines((14.1, 4.7, 13.3, 2.8), (10.7, 3.3, 11.1, 2.75)),
+        shape('body', 'M12.3 2.7H14.55V2.48H12.6Z'), shape('body dark', 'M14.2 2.42L15.3 2.26V1.52L14.2 1.4Z'),
         lines((14.75, 2.34, 14.75, 1.46)),
         shape('hull', 'M0 1.88Q1 2.3 2.55 2.5L5.3 2.86Q7.5 2.9 9.5 2.82L13.2 2.6L14.35 2.42V1.38L13 1.24Q10 1.12 7 1.14Q5.9 1.16 5.25 1.3L3.4 1.42Q1.2 1.56 0 1.88Z'),
         shape('glass', 'M2.55 2.5Q3.2 3.14 3.9 3.28Q4.6 3.32 5.3 2.86L4.6 2.6L2.8 2.44Z'),
@@ -449,8 +449,8 @@ def rafale_views():
     ])
     top = ''.join([
         pair(half, 'y'),
-        shape('body', 'M7.6 0L9.9 .08L13 .12L13.95 .05V-.05L13 -.12L9.9 -.08Z'),
-        shape('body', 'M12.25 -.1H14.2V.1H12.25Z'),
+        shape('body', 'M8.2 0L10.7 .08L13 .12H14.55V-.12H13L10.7 -.08Z'),
+        shape('body', 'M13.1 -.1H14.95V.1H13.1Z'),
         shape('glass', 'M2.55 0Q2.7 .4 3.5 .48Q4.5 .46 5.3 0Q4.5 -.46 3.5 -.48Q2.7 -.4 2.55 0Z'),
         shape('panel', 'M3.3 -.47Q3.1 0 3.3 .47'), shape('probe', 'M2.35 -.36L1.75 -.42H1.05'),
     ])
@@ -464,7 +464,7 @@ def rafale_views():
         shape('intake', 'M.5 1.32Q.9 1.18 1.1 1.5Q1.24 1.85 1.1 2.12Q.9 2.16 .76 2.02Q.66 1.6 .5 1.32Z'),
     ])
     front = ''.join([
-        shape('body', f'M-.1 2.75L-.04 {height}H.04L.1 2.75Z'), shape('body', 'M-.1 4.78H.1V5.02H-.1Z'),
+        shape('body', f'M-.1 2.75L-.04 {height}H.04L.1 2.75Z'), shape('body', 'M-.1 4.7H.1V4.94H-.1Z'),
         shape('gear', 'M0 1.3V.4'), pair(half, 'x'),
         pair(shape('tyre', 'M.05 .04Q.12 -.04 .19 .04V.46Q.12 .54 .05 .46Z'), 'x'),
         shape('hull', 'M0 1.36Q.42 1.4 .62 1.75Q.76 2.2 .5 2.6Q.3 2.86 0 2.86Q-.3 2.86 -.5 2.6Q-.76 2.2 -.62 1.75Q-.42 1.4 0 1.36Z'),
