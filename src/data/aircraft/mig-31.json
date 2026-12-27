@@ -1,0 +1,195 @@
+{
+  "id": "mig-31",
+  "name": {
+    "uk": "МіГ-31",
+    "en": "MiG-31"
+  },
+  "aliases": [
+    "Foxhound",
+    "MiG-31",
+    "МиГ-31"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Мікояна",
+    "en": "Mikoyan Design Bureau"
+  },
+  "role": "fighter",
+  "generation": "4",
+  "firstFlight": 1975,
+  "service": {
+    "from": 1981,
+    "to": null
+  },
+  "operators": [
+    "RU"
+  ],
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "Soloviev D-30F6",
+    "type": "turbofan"
+  },
+  "length": 22.69,
+  "span": 13.46,
+  "height": 6.15,
+  "wingArea": 61.6,
+  "emptyMass": 21820,
+  "maxTakeoffMass": 46200,
+  "maxSpeed": 3000,
+  "description": {
+    "uk": "Важкий двомісний перехоплювач, створений на основі МіГ-25. Призначений для великих швидкостей і висот.",
+    "en": "A heavy two-seat interceptor derived from the MiG-25, built for high speed and altitude."
+  },
+  "history": [
+    {
+      "year": 1975,
+      "text": {
+        "uk": "Перший політ прототипу Е-155МП, розвитку МіГ-25.",
+        "en": "First flight of the Ye-155MP prototype, a development of the MiG-25."
+      }
+    },
+    {
+      "year": 1979,
+      "text": {
+        "uk": "Починається серійне виробництво.",
+        "en": "Series production begins."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "МіГ-31 стає на службу. Він одним із перших у світі отримав радар із фазованою антенною решіткою.",
+        "en": "The MiG-31 enters service. It was among the first aircraft with a phased-array radar."
+      }
+    },
+    {
+      "year": 1994,
+      "text": {
+        "uk": "Завершується виробництво. Усього збудовано 519 літаків.",
+        "en": "Production ends. 519 aircraft were built in total."
+      }
+    },
+    {
+      "year": 2018,
+      "text": {
+        "uk": "З’являється МіГ-31К, носій балістичних ракет «Кинджал».",
+        "en": "The MiG-31K appears, a carrier of Kinzhal ballistic missiles."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-31",
+        "en": "MiG-31"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-31Б",
+        "en": "MiG-31B"
+      },
+      "text": {
+        "uk": "Версія 1990 року з новішою електронікою та дозаправленням у повітрі.",
+        "en": "The 1990 version with newer avionics and in-flight refuelling."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-31М",
+        "en": "MiG-31M"
+      },
+      "text": {
+        "uk": "Глибша модернізація 1980-х, до серії не дійшла.",
+        "en": "A deeper 1980s upgrade that never reached full production."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-31БМ",
+        "en": "MiG-31BM"
+      },
+      "text": {
+        "uk": "Російська модернізація МіГ-31Б.",
+        "en": "Russian upgrade of the MiG-31B."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-31К",
+        "en": "MiG-31K"
+      },
+      "text": {
+        "uk": "МіГ-31БМ, перероблений під ракети «Кинджал».",
+        "en": "A MiG-31BM converted to carry Kinzhal missiles."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mig-31-1.jpg",
+      "width": 960,
+      "height": 479,
+      "caption": {
+        "uk": "Радянський МіГ-31, 1987",
+        "en": "Soviet MiG-31, 1987"
+      },
+      "title": "MiG-31 in flight.jpg",
+      "author": "U.S. Department of Defense",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG-31_in_flight.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "height"
+  ],
+  "sources": [
+    {
+      "title": "Aerospaceweb: MiG-31",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mig31/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість; служба з 1983 року",
+        "en": "Dimensions, wing area, masses, speed; in service from 1983"
+      }
+    },
+    {
+      "title": "MILAVIA: MiG-31",
+      "url": "https://www.milavia.net/aircraft/mig-31/mig-31_specs.htm",
+      "note": {
+        "uk": "Ті самі габарити й маси",
+        "en": "The same dimensions and masses"
+      }
+    },
+    {
+      "title": "Wikipedia: MiG-31",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+      "note": {
+        "uk": "Роки, історія, модифікації; довжина 22,62 м, висота 6,456 м",
+        "en": "Years, history, variants; length 22.62 m, height 6.456 m"
+      }
+    },
+    {
+      "title": "Wikipedia: Fourth-generation fighter",
+      "url": "https://en.wikipedia.org/wiki/Fourth-generation_fighter",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

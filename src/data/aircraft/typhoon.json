@@ -1,0 +1,199 @@
+{
+  "id": "typhoon",
+  "name": {
+    "uk": "Eurofighter Typhoon",
+    "en": "Eurofighter Typhoon"
+  },
+  "aliases": [
+    "Тайфун",
+    "Єврофайтер",
+    "EF2000"
+  ],
+  "countries": [
+    "GB",
+    "DE",
+    "IT",
+    "ES"
+  ],
+  "manufacturer": {
+    "uk": "Eurofighter",
+    "en": "Eurofighter"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 1994,
+  "service": {
+    "from": 2003,
+    "to": null
+  },
+  "operators": [
+    "GB",
+    "DE",
+    "IT"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Eurojet EJ200",
+    "type": "turbofan"
+  },
+  "length": 15.96,
+  "span": 10.95,
+  "height": 5.28,
+  "wingArea": 51.2,
+  "emptyMass": 11000,
+  "maxTakeoffMass": 23500,
+  "maxSpeed": 2125,
+  "description": {
+    "uk": "Двомоторний багатоцільовий винищувач із трикутним крилом і переднім горизонтальним оперенням. Його створили разом чотири європейські країни.",
+    "en": "A twin-engine multirole fighter with a delta wing and canards, developed jointly by four European countries."
+  },
+  "history": [
+    {
+      "year": 1983,
+      "text": {
+        "uk": "П’ять європейських країн починають програму спільного винищувача.",
+        "en": "Five European countries start a joint fighter programme."
+      }
+    },
+    {
+      "year": 1985,
+      "text": {
+        "uk": "Франція виходить із програми, щоб зробити Rafale. Велика Британія, Німеччина, Італія та Іспанія продовжують разом.",
+        "en": "France leaves to build the Rafale. The UK, Germany, Italy and Spain continue together."
+      }
+    },
+    {
+      "year": 1994,
+      "text": {
+        "uk": "Перший політ, у Баварії.",
+        "en": "First flight, in Bavaria."
+      }
+    },
+    {
+      "year": 2003,
+      "text": {
+        "uk": "Typhoon стає на службу.",
+        "en": "The Typhoon enters service."
+      }
+    },
+    {
+      "year": 2011,
+      "text": {
+        "uk": "Уперше воює, в операції над Лівією.",
+        "en": "First sees combat, in the operation over Libya."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Typhoon",
+        "en": "Typhoon"
+      },
+      "text": {
+        "uk": "Одномісна версія.",
+        "en": "Single-seat version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Typhoon (двомісний)",
+        "en": "Typhoon (two-seat)"
+      },
+      "text": {
+        "uk": "Навчальна версія, яка може й воювати.",
+        "en": "Trainer version that is also combat capable."
+      }
+    },
+    {
+      "name": {
+        "uk": "Tranche 1",
+        "en": "Tranche 1"
+      },
+      "text": {
+        "uk": "Перша виробнича партія, з 2000 року. Далі можливості нарощували від партії до партії.",
+        "en": "The first production batch, from 2000. Later batches added capabilities step by step."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "typhoon-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Typhoon ВПС Великої Британії заходить на посадку, 2015",
+        "en": "British Typhoon on landing approach, 2015"
+      },
+      "title": "Eurofighter Typhoon FGR4 'ZJ914 - EB-G' (19806048123).jpg",
+      "author": "Alan Wilson",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurofighter_Typhoon_FGR4_%27ZJ914_-_EB-G%27_(19806048123).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "typhoon-2.jpg",
+      "width": 960,
+      "height": 468,
+      "caption": {
+        "uk": "Typhoon ВПС Німеччини на зльоті, 2019",
+        "en": "German Typhoon taking off, 2019"
+      },
+      "title": "Eurofighter Typhoon Gear-Up.jpg",
+      "author": "Falcon® Photography",
+      "url": "https://commons.wikimedia.org/wiki/File:Eurofighter_Typhoon_Gear-Up.jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "MILAVIA: Typhoon",
+      "url": "https://www.milavia.net/aircraft/typhoon/typhoon_specs.htm",
+      "note": {
+        "uk": "Габарити, швидкість; маси 10 995 і 23 000 кг",
+        "en": "Dimensions, speed; masses 10,995 and 23,000 kg"
+      }
+    },
+    {
+      "title": "Wikipedia: Typhoon",
+      "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "note": {
+        "uk": "Площа крила, маси, роки, історія, модифікації; швидкість 2495 км/год",
+        "en": "Wing area, masses, years, history, variants; speed 2,495 km/h"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Typhoon",
+      "url": "https://aerospaceweb.org/aircraft/fighter/typhoon/",
+      "note": {
+        "uk": "Довжина й висота; розмах 10,5 м",
+        "en": "Length and height; span 10.5 m"
+      }
+    },
+    {
+      "title": "Wikipedia: Fourth-generation fighter",
+      "url": "https://en.wikipedia.org/wiki/Fourth-generation_fighter",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

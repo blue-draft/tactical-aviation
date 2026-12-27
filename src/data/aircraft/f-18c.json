@@ -1,0 +1,231 @@
+{
+  "id": "f-18c",
+  "name": {
+    "uk": "F/A-18C Hornet",
+    "en": "F/A-18C Hornet"
+  },
+  "aliases": [
+    "Хорнет",
+    "F-18",
+    "Ф-18"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "McDonnell Douglas, Northrop",
+    "en": "McDonnell Douglas, Northrop"
+  },
+  "role": "multirole",
+  "generation": "4",
+  "firstFlight": 1978,
+  "service": {
+    "from": 1983,
+    "to": null
+  },
+  "operators": [
+    "US",
+    "ES",
+    "FI"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "General Electric F404-GE-402",
+    "type": "turbofan"
+  },
+  "length": 17.07,
+  "span": 11.43,
+  "height": 4.66,
+  "wingArea": 37.16,
+  "emptyMass": 10455,
+  "maxTakeoffMass": 25400,
+  "maxSpeed": 1915,
+  "description": {
+    "uk": "Двомоторний багатоцільовий винищувач, створений для авіаносців. Його впізнають за довгими напливами крила й нахиленими кілями.",
+    "en": "A twin-engine multirole fighter designed for aircraft carriers, recognised by its long leading-edge extensions and canted fins."
+  },
+  "history": [
+    {
+      "year": 1975,
+      "text": {
+        "uk": "ВМС США обирають проєкт на основі YF-17, який перед тим програв конкурс літаку YF-16.",
+        "en": "The US Navy chooses a design based on the YF-17, which had just lost a competition to the YF-16."
+      }
+    },
+    {
+      "year": 1978,
+      "text": {
+        "uk": "Перший політ F/A-18.",
+        "en": "First flight of the F/A-18."
+      }
+    },
+    {
+      "year": 1983,
+      "text": {
+        "uk": "Стає на службу в морській піхоті США, а за рік і у ВМС.",
+        "en": "Enters service with the US Marine Corps, and with the Navy a year later."
+      }
+    },
+    {
+      "year": 1986,
+      "text": {
+        "uk": "Уперше воює, у Лівії.",
+        "en": "First sees combat, over Libya."
+      }
+    },
+    {
+      "year": 1987,
+      "text": {
+        "uk": "Виробництво переходить на версію F/A-18C з новішою електронікою.",
+        "en": "Production switches to the F/A-18C, with newer avionics."
+      }
+    },
+    {
+      "year": 2019,
+      "text": {
+        "uk": "ВМС США знімають зі служби останні бойові Hornet цієї серії. Морська піхота літає на них далі.",
+        "en": "The US Navy retires its last fleet Hornets of this series. The Marine Corps flies on with them."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F/A-18A",
+        "en": "F/A-18A"
+      },
+      "text": {
+        "uk": "Перша одномісна версія.",
+        "en": "The first single-seat version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F/A-18B",
+        "en": "F/A-18B"
+      },
+      "text": {
+        "uk": "Двомісна версія F/A-18A.",
+        "en": "Two-seat version of the F/A-18A."
+      }
+    },
+    {
+      "name": {
+        "uk": "F/A-18C",
+        "en": "F/A-18C"
+      },
+      "text": {
+        "uk": "Одномісна версія з 1987 року: новіші радар, електроніка й ракети.",
+        "en": "Single-seat version from 1987, with newer radar, avionics and missiles."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F/A-18D",
+        "en": "F/A-18D"
+      },
+      "text": {
+        "uk": "Двомісна версія F/A-18C, навчальна або ударна.",
+        "en": "Two-seat version of the F/A-18C, for training or strike."
+      }
+    },
+    {
+      "name": {
+        "uk": "F/A-18E, F Super Hornet",
+        "en": "F/A-18E, F Super Hornet"
+      },
+      "text": {
+        "uk": "Значно перероблений літак, що зберіг назву й задум.",
+        "en": "An extensively redesigned aircraft that kept the name and concept."
+      }
+    },
+    {
+      "name": {
+        "uk": "EA-18G Growler",
+        "en": "EA-18G Growler"
+      },
+      "text": {
+        "uk": "Літак радіоелектронної боротьби на основі F/A-18F.",
+        "en": "Electronic warfare aircraft based on the F/A-18F."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-18c-1.jpg",
+      "width": 960,
+      "height": 612,
+      "caption": {
+        "uk": "F/A-18C ВПС Швейцарії на авіашоу RIAT, 2018",
+        "en": "Swiss F/A-18C at RIAT, 2018"
+      },
+      "title": "EGVA - McDonnell Douglas F A-18C Hornet - Swiss Air Force - J-5010 (43431238921).jpg",
+      "author": "Steve Lynes",
+      "url": "https://commons.wikimedia.org/wiki/File:EGVA_-_McDonnell_Douglas_F_A-18C_Hornet_-_Swiss_Air_Force_-_J-5010_(43431238921).jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-18c-2.jpg",
+      "width": 960,
+      "height": 609,
+      "caption": {
+        "uk": "F/A-18C ВПС Швейцарії сідає у Великій Британії, 2019",
+        "en": "Swiss F/A-18C landing in the UK, 2019"
+      },
+      "title": "Swiss Air Force F.A-18C Hornet arr 2019 RIAT Fairford 18July2019 arp.jpg",
+      "author": "Adrian Pingstone",
+      "url": "https://commons.wikimedia.org/wiki/File:Swiss_Air_Force_F.A-18C_Hornet_arr_2019_RIAT_Fairford_18July2019_arp.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-user-en"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxTakeoffMass"
+  ],
+  "sources": [
+    {
+      "title": "Aerospaceweb: F/A-18",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f18/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "MILAVIA: F/A-18",
+      "url": "https://www.milavia.net/aircraft/fa-18/fa-18_specs.htm",
+      "note": {
+        "uk": "Ті самі габарити й маси",
+        "en": "The same dimensions and masses"
+      }
+    },
+    {
+      "title": "Wikipedia: F/A-18",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+      "note": {
+        "uk": "Роки, історія, модифікації; злітна маса близько 23 540 кг, розмах 12,3 м з ракетами на кінцях крила",
+        "en": "Years, history, variants; take-off mass about 23,540 kg, span 12.3 m with wingtip missiles"
+      }
+    },
+    {
+      "title": "Wikipedia: Fourth-generation fighter",
+      "url": "https://en.wikipedia.org/wiki/Fourth-generation_fighter",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

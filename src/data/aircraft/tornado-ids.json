@@ -1,0 +1,208 @@
+{
+  "id": "tornado-ids",
+  "name": {
+    "uk": "Tornado IDS",
+    "en": "Tornado IDS"
+  },
+  "aliases": [
+    "Торнадо",
+    "Panavia Tornado",
+    "GR4"
+  ],
+  "countries": [
+    "GB",
+    "DE",
+    "IT"
+  ],
+  "manufacturer": {
+    "uk": "Panavia",
+    "en": "Panavia"
+  },
+  "role": "bomber",
+  "firstFlight": 1974,
+  "service": {
+    "from": 1979,
+    "to": null
+  },
+  "operators": [
+    "DE",
+    "IT",
+    "SA"
+  ],
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "Turbo-Union RB199-34R Mk 103",
+    "type": "turbofan"
+  },
+  "length": 16.72,
+  "span": 13.91,
+  "spanSwept": 8.6,
+  "height": 5.95,
+  "wingArea": 26.6,
+  "emptyMass": 13890,
+  "maxTakeoffMass": 27215,
+  "maxSpeed": 2337,
+  "description": {
+    "uk": "Спільний літак Великої Британії, Німеччини та Італії для ударів із малої висоти. Має змінну стрілоподібність крила, члени екіпажу сидять один за одним.",
+    "en": "A joint British, German and Italian aircraft for low-level strikes. It has a variable-sweep wing, and the crew sit one behind the other."
+  },
+  "history": [
+    {
+      "year": 1969,
+      "text": {
+        "uk": "Європейські країни засновують компанію Panavia, щоб разом створити один бойовий літак.",
+        "en": "European countries set up Panavia to develop one combat aircraft together."
+      }
+    },
+    {
+      "year": 1974,
+      "text": {
+        "uk": "Перший політ, у Німеччині.",
+        "en": "First flight, in Germany."
+      }
+    },
+    {
+      "year": 1979,
+      "text": {
+        "uk": "Перші серійні літаки отримують Велика Британія й Німеччина.",
+        "en": "The UK and Germany receive the first production aircraft."
+      }
+    },
+    {
+      "year": 1991,
+      "text": {
+        "uk": "Tornado Великої Британії, Італії та Саудівської Аравії беруть участь у війні в Перській затоці.",
+        "en": "British, Italian and Saudi Tornados take part in the Gulf War."
+      }
+    },
+    {
+      "year": 1998,
+      "text": {
+        "uk": "Останні серійні літаки отримує Саудівська Аравія.",
+        "en": "Saudi Arabia receives the last production aircraft."
+      }
+    },
+    {
+      "year": 2019,
+      "text": {
+        "uk": "Велика Британія знімає Tornado зі служби.",
+        "en": "The UK retires the Tornado."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Tornado IDS",
+        "en": "Tornado IDS"
+      },
+      "text": {
+        "uk": "Основна ударна версія. У Великій Британії мала позначення GR1.",
+        "en": "The main strike version. In the UK it was called the GR1."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Tornado GR4",
+        "en": "Tornado GR4"
+      },
+      "text": {
+        "uk": "Британська модернізація GR1.",
+        "en": "British upgrade of the GR1."
+      }
+    },
+    {
+      "name": {
+        "uk": "Tornado GR1A, GR4A",
+        "en": "Tornado GR1A, GR4A"
+      },
+      "text": {
+        "uk": "Розвідники без гармат.",
+        "en": "Reconnaissance versions without cannon."
+      }
+    },
+    {
+      "name": {
+        "uk": "Tornado ECR",
+        "en": "Tornado ECR"
+      },
+      "text": {
+        "uk": "Німецька й італійська версія для боротьби з радарами протиповітряної оборони.",
+        "en": "German and Italian version for suppressing air defence radars."
+      }
+    },
+    {
+      "name": {
+        "uk": "Tornado ADV",
+        "en": "Tornado ADV"
+      },
+      "text": {
+        "uk": "Перехоплювач для протиповітряної оборони, британські F2 та F3.",
+        "en": "Air defence interceptor, the British F2 and F3."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "tornado-ids-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Tornado IDS ВПС Німеччини, 2017",
+        "en": "German Tornado IDS, 2017"
+      },
+      "title": "Luftwaffe - Tornado IDS - 44+34.jpg",
+      "author": "Hossbrook",
+      "url": "https://commons.wikimedia.org/wiki/File:Luftwaffe_-_Tornado_IDS_-_44%2B34.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "tornado-ids-2.jpg",
+      "width": 960,
+      "height": 641,
+      "caption": {
+        "uk": "Tornado IDS ВПС Німеччини на Днях НАТО в Остраві, 2026",
+        "en": "German Tornado IDS at NATO Days in Ostrava, 2026"
+      },
+      "title": "Panavia Tornado IDS 45+20, German Air Force, NATO Days 2026, Ostrava, 20260919 1446 1425.jpg",
+      "author": "Jakub Hałun",
+      "url": "https://commons.wikimedia.org/wiki/File:Panavia_Tornado_IDS_45%2B20,_German_Air_Force,_NATO_Days_2026,_Ostrava,_20260919_1446_1425.jpg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "MILAVIA: Tornado",
+      "url": "https://www.milavia.net/aircraft/tornado/tornado_specs.htm",
+      "note": {
+        "uk": "Габарити, швидкість; злітна маса 27 961 кг",
+        "en": "Dimensions, speed; take-off mass 27,961 kg"
+      }
+    },
+    {
+      "title": "Wikipedia: Tornado",
+      "url": "https://en.wikipedia.org/wiki/Panavia_Tornado",
+      "note": {
+        "uk": "Площа крила, маси, роки, історія, модифікації; швидкість 2400 км/год",
+        "en": "Wing area, masses, years, history, variants; speed 2,400 km/h"
+      }
+    }
+  ]
+}

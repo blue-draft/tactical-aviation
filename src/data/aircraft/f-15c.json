@@ -1,0 +1,223 @@
+{
+  "id": "f-15c",
+  "name": {
+    "uk": "F-15C Eagle",
+    "en": "F-15C Eagle"
+  },
+  "aliases": [
+    "Орел",
+    "Ф-15"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "McDonnell Douglas",
+    "en": "McDonnell Douglas"
+  },
+  "role": "fighter",
+  "generation": "4",
+  "firstFlight": 1972,
+  "service": {
+    "from": 1976,
+    "to": null
+  },
+  "operators": [
+    "US",
+    "JP",
+    "SA"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Pratt & Whitney F100-PW-220",
+    "type": "turbofan"
+  },
+  "length": 19.43,
+  "span": 13.05,
+  "height": 5.63,
+  "wingArea": 56.48,
+  "emptyMass": 12975,
+  "maxTakeoffMass": 30845,
+  "maxSpeed": 2655,
+  "description": {
+    "uk": "Великий двомоторний винищувач для завоювання переваги в повітрі. F-15C є вдосконаленою одномісною версією.",
+    "en": "A large twin-engine air superiority fighter. The F-15C is the improved single-seat version."
+  },
+  "history": [
+    {
+      "year": 1969,
+      "text": {
+        "uk": "ВПС США обирають проєкт McDonnell Douglas для нового винищувача переваги в повітрі.",
+        "en": "The US Air Force selects the McDonnell Douglas design for a new air superiority fighter."
+      }
+    },
+    {
+      "year": 1972,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1976,
+      "text": {
+        "uk": "F-15 стає на службу у ВПС США.",
+        "en": "The F-15 enters service with the US Air Force."
+      }
+    },
+    {
+      "year": 1979,
+      "text": {
+        "uk": "Починається виробництво F-15C. Того ж року літак уперше воює, у складі ВПС Ізраїлю.",
+        "en": "Production of the F-15C begins. The aircraft first sees combat the same year, with the Israeli Air Force."
+      }
+    },
+    {
+      "year": 1991,
+      "text": {
+        "uk": "Бере участь у війні в Перській затоці.",
+        "en": "Takes part in the Gulf War."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-15A",
+        "en": "F-15A"
+      },
+      "text": {
+        "uk": "Перша одномісна версія, 1972–1979.",
+        "en": "The first single-seat version, 1972–1979."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-15B",
+        "en": "F-15B"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat trainer version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-15C",
+        "en": "F-15C"
+      },
+      "text": {
+        "uk": "Вдосконалена одномісна версія, 1979–1985.",
+        "en": "Improved single-seat version, 1979–1985."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-15J",
+        "en": "F-15J"
+      },
+      "text": {
+        "uk": "Версія для Японії, яку будувала компанія Mitsubishi.",
+        "en": "Version for Japan, built by Mitsubishi."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-15E Strike Eagle",
+        "en": "F-15E Strike Eagle"
+      },
+      "text": {
+        "uk": "Двомісна багатоцільова ударна версія з додатковими баками вздовж фюзеляжу.",
+        "en": "Two-seat multirole strike version with conformal fuel tanks."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-15EX",
+        "en": "F-15EX"
+      },
+      "text": {
+        "uk": "Сучасна версія на основі F-15E з цифровим керуванням.",
+        "en": "Modern version based on the F-15E, with digital flight controls."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-15c-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Чотири F-15C ВПС США, 1980-ті",
+        "en": "Four US Air Force F-15Cs, 1980s"
+      },
+      "title": "An air-to-air left side view of a formation of four 36th Tactical Fighter Wing F-15C Eagle aircraft armed with AIM-9 Sidewinder missiles DF-ST-87-11638.jpg",
+      "author": "SSgt David S. Nolan, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:An_air-to-air_left_side_view_of_a_formation_of_four_36th_Tactical_Fighter_Wing_F-15C_Eagle_aircraft_armed_with_AIM-9_Sidewinder_missiles_DF-ST-87-11638.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-15c-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "F-15C після зльоту в Нідерландах, вигляд знизу, 2016",
+        "en": "F-15C after take-off in the Netherlands, seen from below, 2016"
+      },
+      "title": "F-15C Massachusetts (26322038692).jpg",
+      "author": "Rob Schleiffert",
+      "url": "https://commons.wikimedia.org/wiki/File:F-15C_Massachusetts_(26322038692).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass"
+  ],
+  "sources": [
+    {
+      "title": "Aerospaceweb: F-15",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f15/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "MILAVIA: F-15",
+      "url": "https://www.milavia.net/aircraft/f-15/f-15_specs.htm",
+      "note": {
+        "uk": "Ті самі габарити й злітна маса",
+        "en": "The same dimensions and take-off mass"
+      }
+    },
+    {
+      "title": "Wikipedia: F-15",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "note": {
+        "uk": "Роки, історія, модифікації; маса порожнього близько 13 150 кг",
+        "en": "Years, history, variants; empty mass about 13,150 kg"
+      }
+    },
+    {
+      "title": "Wikipedia: Fourth-generation fighter",
+      "url": "https://en.wikipedia.org/wiki/Fourth-generation_fighter",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

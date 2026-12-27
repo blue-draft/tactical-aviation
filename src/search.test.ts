@@ -45,7 +45,7 @@ describe('фільтри літаків', () => {
 
   it('фільтрує за одним і кількома типами', () => {
     expect(ids({ roles: ['attack'] })).toEqual(['su-25'])
-    expect(ids({ roles: ['attack', 'bomber'] })).toEqual(['su-24m', 'su-25'])
+    expect(ids({ roles: ['attack', 'bomber'] })).toEqual(['su-24m', 'su-25', 'tornado-ids'])
   })
 
   it('«Зараз в Україні» не показує Gripen і Rafale', () => {

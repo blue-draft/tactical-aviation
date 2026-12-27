@@ -3,8 +3,22 @@ import { aircraft } from './index'
 
 const ids = (list: typeof aircraft) => list.map((a) => a.id).sort()
 
-it('завантажує всі вісім літаків', () => {
-  expect(ids(aircraft)).toEqual(['f-16a', 'jas-39c', 'mig-29', 'mirage-2000c', 'rafale-c', 'su-24m', 'su-25', 'su-27'])
+it('завантажує всі літаки', () => {
+  expect(ids(aircraft)).toEqual([
+    'f-15c',
+    'f-16a',
+    'f-18c',
+    'jas-39c',
+    'mig-29',
+    'mig-31',
+    'mirage-2000c',
+    'rafale-c',
+    'su-24m',
+    'su-25',
+    'su-27',
+    'tornado-ids',
+    'typhoon',
+  ])
 })
 
 it('на озброєнні України лише підтверджені типи', () => {

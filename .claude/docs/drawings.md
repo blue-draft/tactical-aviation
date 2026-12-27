@@ -63,3 +63,11 @@ Compared by eye with free Commons photos. Nothing was traced and the photos are 
 - Su-27: outline agrees with the photos, gear moved 0.8 m aft. Photos: `RIAT 2018 ... IMGP3375` and `IMGP3418` (orayan82, CC BY 2.0), `Air Tattoo International, RAF Boscombe Down - Su-27 - 130692.jpg` (Andrew Thomas, CC BY-SA 2.0).
 
 Closed by the user on 27 Dec 2026: wing angles, areas and gear dimensions without a published source are marked "≈" and not searched for further.
+
+## Stage 6, group 1
+
+F-15C, F/A-18C, Tornado IDS, Typhoon and MiG-31 are own schematics in metres, nothing traced. Dimensions are in `src/data/aircraft/<id>.json` with sources. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `AIM-9X F-15C 2002.JPEG` (public domain), `McDonnell Douglas F-A-18c Hornet - Swiss Air Force 2 (3735860820).jpg`, `Tornado gr4 za597 kemble arp.jpg` (Adrian Pingstone, public domain), `605745 German Air Force Eurofighter Typhoon lands at Eielson AFB, Alaska , USA (2012).jpg` (public domain) and `MiG-31 Take off.jpg` (Alexander Kopitar, CC BY-SA 4.0).
+
+- F/A-18C and Typhoon: the published span is measured over the wingtip rails or pods, so these are drawn as thin bars at the tips.
+- Tornado: the solid wing is at 25 degrees, the dashed one at 67. Length is taken with the nose probe.
+- MiG-31: the main wheels stand one behind the other and slightly offset; the height differs between sources (6.15 and 6.456 m).
