@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { AircraftDialog } from './components/AircraftDialog'
 import { LangMenu } from './components/LangMenu'
-import { Lineup } from './components/Lineup'
 import { Modal } from './components/Modal'
 import { Timeline } from './components/Timeline'
 import { Toolbar } from './components/Toolbar'
@@ -21,7 +21,9 @@ export function App() {
   const [lang, setLang] = useState(initialLang)
   const [showNote, setShowNote] = useState(false)
   const [filters, setFilters] = useState(noFilters)
+  const [selectedId, setSelectedId] = useState<string>()
   const t = messages[lang]
+  const selected = aircraft.find((a) => a.id === selectedId)
   const visible = filterAircraft(aircraft, filters)
 
   useEffect(() => {
@@ -64,9 +66,9 @@ export function App() {
               shown={visible.length}
               total={aircraft.length}
             />
-            <div ref={results}>
+            <div className="results" ref={results}>
               {visible.length > 0 ? (
-                <Timeline planes={visible} range={range} />
+                <Timeline planes={visible} range={range} onSelect={setSelectedId} />
               ) : (
                 <div className="empty">
                   <p>{t.nothingFound}</p>
@@ -77,12 +79,10 @@ export function App() {
               )}
             </div>
             <p className="muted">{t.timelineNote}</p>
-            <h2>{t.threeViews}</h2>
-            <Lineup />
-            <p className="muted">{t.scaleNote}</p>
           </div>
         </main>
       </div>
+      {selected && <AircraftDialog plane={selected} onClose={() => setSelectedId(undefined)} />}
       {showNote && (
         <Modal title={t.aboutDrawings} onClose={() => setShowNote(false)}>
           {t.drawingsNote.map((text) => (

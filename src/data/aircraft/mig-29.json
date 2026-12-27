@@ -22,6 +22,11 @@
     "from": 1983,
     "to": null
   },
+  "operators": [
+    "RU",
+    "IN",
+    "DZ"
+  ],
   "crew": 1,
   "engines": {
     "count": 2,
@@ -40,6 +45,7 @@
     "en": "A twin-engine tactical fighter. While taxiing, the main intakes are closed and air enters through openings on top of the wing root extensions."
   },
   "ukraine": {
+    "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
   "drawing": {

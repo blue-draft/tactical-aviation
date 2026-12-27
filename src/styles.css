@@ -74,7 +74,7 @@ body:has(dialog[open]) {
 
 .modal {
   box-sizing: border-box;
-  width: min(1000px, 100vw - 32px);
+  width: min(1160px, 100vw - 32px);
   max-width: none;
   max-height: calc(100dvh - 32px);
   padding: 0;
@@ -241,8 +241,7 @@ main {
 
 /* Дві сітки: велика на тлі сторінки (5 м), дрібна на панелях літаків (1 м). */
 .sheets::before,
-.timeline,
-.drawing {
+.timeline {
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
@@ -257,27 +256,64 @@ main {
   pointer-events: none;
 }
 
-.lineup-scroll {
-  overflow-x: auto;
-}
-
 .timeline,
-.drawing {
+.zoom-frame {
   border-radius: 10px;
   background-color: var(--sheet);
   box-shadow: inset 0 0 0 1px var(--line);
 }
 
-/* Панель із проміжком займає 40 м, тож усі вони однаково лежать на великій сітці. */
+/* Креслення в картці; ширину задає збільшення. */
 .drawing {
   display: block;
-  width: calc(var(--m) * 58);
-  height: calc(var(--m) * 37);
-  background-size: var(--m) var(--m);
 }
 
-.drawing + .drawing {
-  margin-top: calc(var(--m) * 3);
+.zoom {
+  position: relative;
+  container-type: inline-size;
+}
+
+.zoom-frame {
+  --frame: min(70dvh, 700px);
+  max-height: var(--frame);
+  overflow: auto;
+}
+
+.zoom-frame.zoomed {
+  cursor: grab;
+  user-select: none;
+}
+
+.zoom-frame.zoomed:active {
+  cursor: grabbing;
+}
+
+.zoom-buttons {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.zoom-buttons .button {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  font-size: 1.2rem;
+}
+
+.zoom-buttons output {
+  min-width: 3em;
+  text-align: center;
+}
+
+.mesh {
+  fill: none;
+  stroke: var(--grid);
 }
 
 :is(.drawing, .silhouette) :is(path, circle, ellipse) {
@@ -358,17 +394,8 @@ main {
 }
 
 .drawing text {
-  font-size: 1px;
+  font-size: var(--text);
   text-anchor: middle;
-}
-
-.drawing .small {
-  fill: var(--muted);
-  font-size: 0.75px;
-}
-
-.sheets h2 {
-  margin: 32px 0 16px;
 }
 
 /* Тримається під верхньою панеллю, доки на екрані шкала. */
@@ -426,9 +453,19 @@ main {
   text-align: center;
 }
 
-.plane-text .ukraine-mark {
-  margin-left: 6px;
-  color: light-dark(#0057b8, #ffd700);
+.drawing text.start {
+  text-anchor: start;
+}
+
+/* Не нижчі за екран: інакше короткий список зрушив би сторінку, а з нею й панель. */
+.results {
+  min-height: calc(100vh - 168px);
+  overflow-anchor: none;
+}
+
+.dialog-body .small-note {
+  margin-top: 8px;
+  font-size: 0.85rem;
 }
 
 .timeline-scroll {
@@ -483,16 +520,26 @@ main {
 /* Висота рядка в цілих метрах, тож колеса стоять на лінії сітки. */
 .plane-row {
   position: relative;
-  height: calc((var(--tall) + 2) * var(--t));
+  height: calc((var(--tall) + 3) * var(--t));
 }
 
 .plane {
   position: absolute;
-  top: calc(var(--t) * 1);
+  /* Від землі: довгий підпис росте вгору й не зсуває літак. */
+  bottom: var(--t);
   left: min(var(--start) * 100% - var(--lead) * var(--t), 100% - var(--w) * var(--t));
   display: flex;
   align-items: flex-end;
   gap: 16px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.plane:hover b {
+  text-decoration: underline;
 }
 
 .silhouette {
@@ -515,10 +562,10 @@ main {
   flex-direction: column;
   width: max-content;
   padding: 2px 6px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
   background: var(--sheet);
   font-size: 0.8rem;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 
 .plane-text b {
@@ -527,6 +574,15 @@ main {
 
 .plane-text span {
   color: var(--muted);
+}
+
+.plane-text .in-ukraine {
+  color: var(--ink);
+}
+
+.in-ukraine .tryzub {
+  margin-right: 2px;
+  color: light-dark(#0057b8, #ffd700);
 }
 
 /* Праворуч місця для підпису немає, тож він стоїть перед носом. */
@@ -541,7 +597,7 @@ main {
 .trials,
 .service {
   position: absolute;
-  top: calc((var(--tall) + 1) * var(--t));
+  top: calc((var(--tall) + 2) * var(--t));
   background: var(--brass);
 }
 

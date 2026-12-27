@@ -62,8 +62,10 @@ export const aircraftSchema = z
     generation: z.enum(['1', '2', '3', '4', '4+', '5']).optional(),
     /** Перший політ типу, разом із прототипом. */
     firstFlight: year,
-    /** Служба типу в будь-якій країні; `to: null` означає «дотепер». */
+    /** `from`: рік прийняття в основного оператора; `to: null` означає, що тип досі десь служить. */
     service: z.strictObject({ from: year, to: year.nullable() }),
+    /** До трьох основних операторів типу зараз, коди країн; Україну показує поле `ukraine`. */
+    operators: z.array(z.string().regex(/^[A-Z]{2}$/)).min(1).max(3),
     crew: z.number().int().min(1).max(4),
     engines: z.strictObject({
       count: z.number().int().min(1).max(4),
@@ -84,8 +86,8 @@ export const aircraftSchema = z
     /** Найбільша швидкість на будь-якій висоті. */
     maxSpeed: positive,
     description: text,
-    /** Тип зараз на озброєнні України. Лише факт і відкрите джерело, без кількості й підрозділів. */
-    ukraine: z.strictObject({ source: httpUrl }).optional(),
+    /** Тип зараз на озброєнні України. Лише рік, з якого служить, і відкрите джерело, без кількості й підрозділів. */
+    ukraine: z.strictObject({ from: year, source: httpUrl }).optional(),
     drawing,
     approximate: z.array(z.enum(approximable)),
     sources: z.array(source).min(1, 'Потрібне хоча б одне джерело'),
@@ -96,6 +98,9 @@ export const aircraftSchema = z
     if (a.service.from < a.firstFlight) fail('service', 'Служба почалася раніше за перший політ')
     if (a.service.to !== null && a.service.to < a.service.from) fail('service', 'Кінець служби раніше за початок')
     if (a.ukraine && a.service.to !== null) fail('ukraine', 'Літак на озброєнні, але службу позначено завершеною')
+    if (a.operators.includes('UA')) fail('operators', 'Україну показує окреме поле')
+    if (new Set(a.operators).size !== a.operators.length) fail('operators', 'Країну вказано двічі')
+    if (a.ukraine && a.ukraine.from < a.service.from) fail('ukraine', 'Служба в Україні раніша за службу типу')
     if (a.lengthWithProbe !== undefined && a.lengthWithProbe <= a.length)
       fail('lengthWithProbe', 'Зі штангою літак має бути довшим')
     if (a.spanSwept !== undefined && a.spanSwept >= a.span) fail('spanSwept', 'Складене крило має бути вужчим')

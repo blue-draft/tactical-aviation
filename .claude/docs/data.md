@@ -7,10 +7,12 @@ One JSON file per aircraft in `src/data/aircraft/<id>.json`, checked by `src/dat
 - `span` is the spread wing; `spanSwept` only for variable-sweep wings.
 - `service` covers the type in any country, `to: null` means still in service.
 - A value without a confirming source is approximate: list its field in `approximate`, the site shows "≈".
-- `ukraine` is only a public source that the type is in service. The schema rejects any other field.
+- `ukraine` is only the year the type entered Ukrainian service and a public source (year added at the user's request). Soviet types: 1992, when the Ukrainian Air Force was established. The timeline says "захищає небо з" with `service.from`, the year of the main operator. The schema rejects any other field.
 - `drawing.origin` is `own` (nothing traced) or `adapted` with title, author, URL, license, review date and changes.
 - `countries` uses ISO 3166-1 alpha-2 codes at the time of creation, `SU` for the USSR.
 - `firstFlight` is the first flight of the type, prototypes included; it matches `service`, which also covers the type. `maxSpeed` is the best speed at any altitude.
 - When sources disagree noticeably, pick the value that fits the drawn variant, mark it approximate and put the other values in the source `note`.
 - Choices made on 27 Dec 2026: Su-24M speed 1654 km/h (others give 2320 and 2560); Su-27 mass is for the Su-27S; F-16A span 10.0 m from the Pima museum, while the drawing gives 9.84 m.
 - Ukraine, checked 27 Dec 2026: F-16, Mirage 2000 (the 2000-5F, not the drawn 2000C), MiG-29, Su-24, Su-25 and Su-27 are in service. Gripen deliveries are expected in early 2027 and Rafale has no firm contract, so neither is marked; check again before publishing.
+- `operators`: up to three main current operators as country codes, shown on the timeline as a separate line (user's request). Ukraine has its own field. For Soviet types "захищає небо" names no country, so that the line never says it about Russia.
+- Su-27 operators leave out China: it moved to its own J-11 family, and Wikipedia lists only 32 two-seat Su-27UBK there (2022). The J-11 could be its own record in stage 6.

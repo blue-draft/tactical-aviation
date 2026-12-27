@@ -17,10 +17,10 @@ it.each([
 it('показує всі літаки з даних', () => {
   vi.stubGlobal('navigator', { languages: ['uk'] })
   const page = renderToStaticMarkup(<App />)
-  for (const a of aircraft) expect(page).toContain(`${a.name.uk}: `)
+  for (const a of aircraft) expect(page).toContain(`<b>${a.name.uk}</b>`)
 })
 
 it('кожна країна має назву обома мовами', () => {
-  const codes = aircraft.flatMap((a) => a.countries)
+  const codes = aircraft.flatMap((a) => [...a.countries, ...a.operators])
   for (const lang of langs) expect(Object.keys(messages[lang].countries)).toEqual(expect.arrayContaining(codes))
 })

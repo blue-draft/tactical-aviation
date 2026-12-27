@@ -20,6 +20,11 @@
     "from": 1974,
     "to": null
   },
+  "operators": [
+    "RU",
+    "IR",
+    "DZ"
+  ],
   "crew": 2,
   "engines": {
     "count": 2,
@@ -40,6 +45,7 @@
     "en": "A tactical bomber with a variable-sweep wing. The two crew members sit side by side."
   },
   "ukraine": {
+    "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
   "drawing": {

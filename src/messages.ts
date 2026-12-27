@@ -15,8 +15,7 @@ export interface Messages {
   roles: Record<Role, { one: string; many: string }>
   ukraineNow: string
   ukraineNowTitle: string
-  /** Позначка біля назви літака. */
-  inUkraine: string
+  inUkraine: (from: number) => string
   nothingFound: string
   showAll: string
   timeline: string
@@ -24,11 +23,18 @@ export interface Messages {
   timelineNote: string
   firstFlight: (year: string) => string
   service: (from: string, to: number | null) => string
-  /** Назви країн за кодом, на час створення літака. */
+  operators: (countries: string) => string
+  /** Назви країн за кодом. */
   countries: Record<string, string>
   threeViews: string
-  /** Пояснення під рядами креслень. */
-  scaleNote: string
+  sizes: (length: string, span: string, height: string) => string
+  withProbe: string
+  swept: string
+  zoom: string
+  zoomIn: string
+  zoomOut: string
+  /** Пояснення під кресленням у картці. */
+  gridNote: string
   metres: (n: number) => string
   close: string
   language: string
@@ -55,17 +61,44 @@ export const messages: Record<Lang, Messages> = {
     ukraineNow: 'Зараз в Україні',
     ukraineNowTitle:
       'Типи на озброєнні України за відкритими джерелами. Модифікація може відрізнятися від намальованої.',
-    inUkraine: 'Тип на озброєнні України',
+    inUkraine: (from) => `в Україні з ${from}`,
     nothingFound: 'Такого літака тут немає.',
     showAll: 'Показати всі',
     timeline: 'Літаки за роками',
     timelineNote:
-      'Ніс літака стоїть на році першого польоту. Тонка смуга: випробування, товста: служба, стрілка: служить досі. Клітинка: 1 м, людина: 1,8 м.',
+      'Ніс літака стоїть на році першого польоту. Тонка смуга: випробування, товста: служба, стрілка: літає досі. Клітинка: 1 м, людина: 1,8 м.',
     firstFlight: (year) => `перший політ ${year}`,
-    service: (from, to) => (to === null ? `служить з ${from}` : `служив ${from}–${to}`),
-    countries: { SU: 'СРСР', US: 'США', FR: 'Франція', SE: 'Швеція' },
-    threeViews: 'Збоку, зверху, спереду',
-    scaleNote: 'Клітинка: 1 м. Штрихом показано складене крило Су-24М.',
+    service: (from, to) => (to === null ? `захищає небо з ${from}` : `захищав небо ${from}–${to}`),
+    operators: (countries) => `основні оператори: ${countries}`,
+    countries: {
+      AE: 'ОАЕ',
+      BR: 'Бразилія',
+      DZ: 'Алжир',
+      EG: 'Єгипет',
+      FR: 'Франція',
+      IL: 'Ізраїль',
+      IN: 'Індія',
+      IR: 'Іран',
+      KP: 'КНДР',
+      KZ: 'Казахстан',
+      PE: 'Перу',
+      RU: 'Росія',
+      SE: 'Швеція',
+      SU: 'СРСР',
+      TR: 'Туреччина',
+      TW: 'Тайвань',
+      US: 'США',
+      UZ: 'Узбекистан',
+      ZA: 'ПАР',
+    },
+    threeViews: 'вигляд збоку, зверху і спереду',
+    sizes: (length, span, height) => `Довжина ${length}, розмах ${span}, висота ${height}`,
+    withProbe: 'зі штангою',
+    swept: 'складене',
+    zoom: 'Масштаб',
+    zoomIn: 'Збільшити',
+    zoomOut: 'Зменшити',
+    gridNote: 'Клітинка: 1 м. Людина: 1,8 м. Знак ≈ означає приблизне значення.',
     metres: (n) => `${n.toLocaleString('uk')} м`,
     close: 'Закрити',
     language: 'Мова',
@@ -93,17 +126,44 @@ export const messages: Record<Lang, Messages> = {
     ukraineNow: 'In Ukraine now',
     ukraineNowTitle:
       'Types in service with Ukraine according to public sources. The variant may differ from the one drawn.',
-    inUkraine: 'Type in service with Ukraine',
+    inUkraine: (from) => `in Ukraine since ${from}`,
     nothingFound: 'No such aircraft here.',
     showAll: 'Show all',
     timeline: 'Aircraft by year',
     timelineNote:
       'The nose of each aircraft is at the year of its first flight. Thin bar: trials, thick bar: service, arrow: still in service. Grid square: 1 m, person: 1.8 m.',
     firstFlight: (year) => `first flight ${year}`,
-    service: (from, to) => (to === null ? `in service since ${from}` : `in service ${from}–${to}`),
-    countries: { SU: 'USSR', US: 'USA', FR: 'France', SE: 'Sweden' },
-    threeViews: 'Side, top and front views',
-    scaleNote: 'Grid square: 1 m. The dashed line shows the swept wing of the Su-24M.',
+    service: (from, to) => (to === null ? `defending the skies since ${from}` : `defended the skies ${from}–${to}`),
+    operators: (countries) => `main operators: ${countries}`,
+    countries: {
+      AE: 'UAE',
+      BR: 'Brazil',
+      DZ: 'Algeria',
+      EG: 'Egypt',
+      FR: 'France',
+      IL: 'Israel',
+      IN: 'India',
+      IR: 'Iran',
+      KP: 'North Korea',
+      KZ: 'Kazakhstan',
+      PE: 'Peru',
+      RU: 'Russia',
+      SE: 'Sweden',
+      SU: 'USSR',
+      TR: 'Turkey',
+      TW: 'Taiwan',
+      US: 'USA',
+      UZ: 'Uzbekistan',
+      ZA: 'South Africa',
+    },
+    threeViews: 'side, top and front views',
+    sizes: (length, span, height) => `Length ${length}, span ${span}, height ${height}`,
+    withProbe: 'with probe',
+    swept: 'swept',
+    zoom: 'Zoom',
+    zoomIn: 'Zoom in',
+    zoomOut: 'Zoom out',
+    gridNote: 'Grid square: 1 m. Person: 1.8 m. The sign ≈ marks an approximate value.',
     metres: (n) => `${n.toLocaleString('en')} m`,
     close: 'Close',
     language: 'Language',

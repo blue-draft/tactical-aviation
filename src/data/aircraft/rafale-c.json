@@ -22,6 +22,11 @@
     "from": 2001,
     "to": null
   },
+  "operators": [
+    "FR",
+    "EG",
+    "IN"
+  ],
   "crew": 1,
   "engines": {
     "count": 2,

@@ -21,6 +21,11 @@
     "from": 1981,
     "to": null
   },
+  "operators": [
+    "RU",
+    "KP",
+    "PE"
+  ],
   "crew": 1,
   "engines": {
     "count": 2,
@@ -39,6 +44,7 @@
     "en": "A subsonic armoured attack aircraft for close air support. The wing is fixed and nearly straight."
   },
   "ukraine": {
+    "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
   "drawing": {

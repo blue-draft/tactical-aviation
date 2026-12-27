@@ -11,6 +11,7 @@ const valid = {
   role: 'bomber',
   firstFlight: 1970,
   service: { from: 1975, to: null },
+  operators: ['US', 'FR'],
   crew: 2,
   engines: { count: 2, name: 'X-1', type: 'turbojet' },
   length: 20,
@@ -22,7 +23,7 @@ const valid = {
   maxTakeoffMass: 40000,
   maxSpeed: 1500,
   description: { uk: 'Опис', en: 'Description' },
-  ukraine: { source: 'https://example.com/' },
+  ukraine: { from: 1992, source: 'https://example.com/' },
   drawing: { origin: 'own' },
   approximate: ['height'],
   sources: [{ title: 'Example', url: 'https://example.com/' }],
@@ -51,6 +52,9 @@ describe('схема літака', () => {
     ['служба раніше за перший політ', { service: { from: 1969, to: null } }, 'service'],
     ['кінець служби раніше за початок', { service: { from: 1975, to: 1974 }, ukraine: undefined }, 'service'],
     ['на озброєнні після кінця служби', { service: { from: 1975, to: 1990 } }, 'ukraine'],
+    ['в Україні раніше, ніж узагалі', { ukraine: { from: 1974, source: 'https://example.com/' } }, 'ukraine'],
+    ['Україна серед інших операторів', { operators: ['US', 'UA'] }, 'operators'],
+    ['країна-оператор двічі', { operators: ['US', 'US'] }, 'operators'],
     ['штанга не додає довжини', { lengthWithProbe: 20 }, 'lengthWithProbe'],
     ['складене крило ширше за розкладене', { spanSwept: 18 }, 'spanSwept'],
     ['висота в сантиметрах', { height: 600 }, 'height'],
@@ -64,7 +68,7 @@ describe('схема літака', () => {
     expect(problems(change)).toEqual([field])
   })
 
-  it('не приймає про Україну нічого, крім джерела', () => {
-    expect(problems({ ukraine: { source: 'https://example.com/', count: 1 } })).toEqual(['ukraine'])
+  it('не приймає про Україну нічого, крім року й джерела', () => {
+    expect(problems({ ukraine: { from: 1992, source: 'https://example.com/', count: 1 } })).toEqual(['ukraine'])
   })
 })

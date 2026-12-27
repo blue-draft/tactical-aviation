@@ -22,6 +22,11 @@
     "from": 1978,
     "to": null
   },
+  "operators": [
+    "US",
+    "IL",
+    "TR"
+  ],
   "crew": 1,
   "engines": {
     "count": 1,
@@ -40,7 +45,8 @@
     "en": "A light single-engine fighter with an intake under the fuselage and fly-by-wire controls. The F-16A is the first production single-seat version."
   },
   "ukraine": {
-    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+    "from": 2024,
+    "source": "https://www.president.gov.ua/en/news/volodimir-zelenskij-ce-dijsno-realnist-realnist-u-nashomu-ne-92505"
   },
   "drawing": {
     "origin": "adapted",
@@ -83,6 +89,14 @@
       "note": {
         "uk": "Роки, площа крила",
         "en": "Years, wing area"
+      }
+    },
+    {
+      "title": "Wikipedia: F-16 operators",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators",
+      "note": {
+        "uk": "Основні оператори",
+        "en": "Main operators"
       }
     }
   ]

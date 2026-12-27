@@ -22,6 +22,11 @@
     "from": 1984,
     "to": null
   },
+  "operators": [
+    "FR",
+    "AE",
+    "TW"
+  ],
   "crew": 1,
   "engines": {
     "count": 1,
@@ -40,7 +45,8 @@
     "en": "A single-engine delta-wing fighter without a horizontal tail. The Mirage 2000C is the single-seat air defence version."
   },
   "ukraine": {
-    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+    "from": 2025,
+    "source": "https://www.defensenews.com/global/europe/2025/02/06/ukraine-receives-first-mirage-2000-fighter-jets-from-france/"
   },
   "drawing": {
     "origin": "own"

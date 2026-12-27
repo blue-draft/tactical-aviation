@@ -22,6 +22,11 @@
     "from": 1997,
     "to": null
   },
+  "operators": [
+    "SE",
+    "BR",
+    "ZA"
+  ],
   "crew": 1,
   "engines": {
     "count": 1,

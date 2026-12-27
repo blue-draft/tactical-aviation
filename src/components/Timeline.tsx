@@ -21,7 +21,8 @@ const PERSON_ROOM = 2
 /** Висота силуетів за найвищим літаком; не залежить від пошуку. */
 const TALL = Math.ceil(Math.max(...aircraft.map((a) => a.height)))
 
-function Row({ plane, range }: { plane: Aircraft; range: YearRange }) {
+function Row(props: { plane: Aircraft; range: YearRange; onSelect: () => void }) {
+  const { plane, range, onSelect } = props
   const { lang, t } = useLang()
   const share = (year: number) => (year - range.from) / (range.to - range.from)
   const start = share(plane.firstFlight)
@@ -29,6 +30,7 @@ function Row({ plane, range }: { plane: Aircraft; range: YearRange }) {
   const width = lead + plane.length
   // Підпис стоїть за хвостом, а якщо праворуч немає місця, то перед носом.
   const labelLeft = start * MIN_WIDTH + plane.length * PX_PER_M + LABEL_WIDTH > MIN_WIDTH
+  const names = (codes: string[]) => codes.map((code) => t.countries[code] ?? code).join(', ')
   const mark = (field: ApproximableField) => (plane.approximate.includes(field) ? '≈' : '')
 
   return (
@@ -44,28 +46,34 @@ function Row({ plane, range }: { plane: Aircraft; range: YearRange }) {
         } as CSSProperties
       }
     >
-      <div className={labelLeft ? 'plane label-left' : 'plane'}>
+      <button
+        type="button"
+        className={labelLeft ? 'plane label-left' : 'plane'}
+        aria-haspopup="dialog"
+        onClick={onSelect}
+      >
         <svg className="silhouette" viewBox={`${-lead} ${-TALL} ${width} ${TALL}`} aria-hidden="true">
           <Person x={-lead + 0.6} y={0} />
           {drawings[plane.id]!.side}
         </svg>
-        <div className="plane-text">
-          <b>
-            {plane.name[lang]}
-            {plane.ukraine && (
-              <span className="ukraine-mark" role="img" aria-label={t.inUkraine} title={t.inUkraine}>
-                <Tryzub />
-              </span>
-            )}
-          </b>
-          <span>{plane.countries.map((code) => t.countries[code] ?? code).join(', ')}, {t.roles[plane.role].one}</span>
+        <span className="plane-text">
+          <b>{plane.name[lang]}</b>
+          <span>
+            {names(plane.countries)}, {t.roles[plane.role].one}
+          </span>
           <span>
             {t.firstFlight(mark('firstFlight') + plane.firstFlight)}
             {', '}
             {t.service(mark('service') + plane.service.from, plane.service.to)}
           </span>
-        </div>
-      </div>
+          <span>{t.operators(names(plane.operators))}</span>
+          {plane.ukraine && (
+            <span className="in-ukraine">
+              <Tryzub /> {t.inUkraine(plane.ukraine.from)}
+            </span>
+          )}
+        </span>
+      </button>
       <div className="trials" />
       <div className={plane.service.to === null ? 'service ongoing' : 'service'} />
     </li>
@@ -73,7 +81,12 @@ function Row({ plane, range }: { plane: Aircraft; range: YearRange }) {
 }
 
 /** Шкала років: ніс літака стоїть на році першого польоту, а смуга під колесами показує службу. */
-export function Timeline({ planes, range }: { planes: Aircraft[]; range: YearRange }) {
+export function Timeline(props: {
+  planes: Aircraft[]
+  range: YearRange
+  onSelect: (id: string) => void
+}) {
+  const { planes, range, onSelect } = props
   const { t } = useLang()
   const decades: number[] = []
   for (let y = Math.ceil(range.from / 10) * 10; y <= range.to; y += 10) decades.push(y)
@@ -96,7 +109,7 @@ export function Timeline({ planes, range }: { planes: Aircraft[]; range: YearRan
         </div>
         <ul className="plane-rows" aria-label={t.timeline}>
           {planes.map((plane) => (
-            <Row key={plane.id} plane={plane} range={range} />
+            <Row key={plane.id} plane={plane} range={range} onSelect={() => onSelect(plane.id)} />
           ))}
         </ul>
       </div>

@@ -36,9 +36,10 @@ export function filterAircraft(list: Aircraft[], { query, roles, onlyUkraine }: 
       ...a.aliases,
       a.manufacturer.uk,
       a.manufacturer.en,
-      ...langs.flatMap((lang) => a.countries.map((code) => messages[lang].countries[code] ?? code)),
+      ...langs.flatMap((lang) => [...a.countries, ...a.operators].map((code) => messages[lang].countries[code] ?? code)),
       String(a.firstFlight),
       String(a.service.from),
+      String(a.ukraine?.from ?? ''),
     ]
     return matches(fields, query)
   })

@@ -21,6 +21,11 @@
     "from": 1985,
     "to": null
   },
+  "operators": [
+    "RU",
+    "UZ",
+    "KZ"
+  ],
   "crew": 1,
   "engines": {
     "count": 2,
@@ -39,6 +44,7 @@
     "en": "A large long-range twin-engine fighter with fly-by-wire controls."
   },
   "ukraine": {
+    "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
   "drawing": {
