@@ -1,0 +1,194 @@
+{
+  "id": "su-34",
+  "name": {
+    "uk": "Су-34",
+    "en": "Su-34"
+  },
+  "aliases": [
+    "Fullback",
+    "Каченя",
+    "Su-34",
+    "Су-32"
+  ],
+  "countries": [
+    "SU",
+    "RU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Сухого",
+    "en": "Sukhoi Design Bureau"
+  },
+  "role": "bomber",
+  "firstFlight": 1990,
+  "service": {
+    "from": 2014,
+    "to": null
+  },
+  "operators": [
+    "RU",
+    "DZ"
+  ],
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "Saturn AL-31F",
+    "type": "turbofan"
+  },
+  "length": 23.34,
+  "span": 14.7,
+  "height": 6.09,
+  "wingArea": 62.04,
+  "emptyMass": 22500,
+  "maxTakeoffMass": 45100,
+  "maxSpeed": 1900,
+  "description": {
+    "uk": "Фронтовий бомбардувальник на основі Су-27. Має пласку носову частину, переднє горизонтальне оперення й кабіну, де екіпаж сидить поруч.",
+    "en": "A tactical bomber based on the Su-27. It has a flattened nose, canards and a cockpit where the crew sit side by side."
+  },
+  "history": [
+    {
+      "year": 1990,
+      "text": {
+        "uk": "Перший політ прототипу.",
+        "en": "First flight of the prototype."
+      }
+    },
+    {
+      "year": 1994,
+      "text": {
+        "uk": "Перший політ літака серійного зразка.",
+        "en": "First flight of an aircraft built to production standard."
+      }
+    },
+    {
+      "year": 2006,
+      "text": {
+        "uk": "Росія замовляє перші серійні літаки.",
+        "en": "Russia orders the first production aircraft."
+      }
+    },
+    {
+      "year": 2014,
+      "text": {
+        "uk": "Су-34 стає на службу в Росії.",
+        "en": "The Su-34 enters Russian service."
+      }
+    },
+    {
+      "year": 2015,
+      "text": {
+        "uk": "Бере участь у російській операції в Сирії.",
+        "en": "Takes part in the Russian operation in Syria."
+      }
+    },
+    {
+      "year": 2026,
+      "text": {
+        "uk": "Уперше підтверджено, що літаки отримав Алжир.",
+        "en": "Deliveries to Algeria are confirmed for the first time."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Су-34",
+        "en": "Su-34"
+      },
+      "text": {
+        "uk": "Основна серійна версія.",
+        "en": "The main production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Су-34М",
+        "en": "Su-34M"
+      },
+      "text": {
+        "uk": "Модернізована версія.",
+        "en": "Upgraded version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-34Е",
+        "en": "Su-34E"
+      },
+      "text": {
+        "uk": "Експортна версія.",
+        "en": "Export version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "su-34-1.jpg",
+      "width": 960,
+      "height": 624,
+      "caption": {
+        "uk": "Су-34 на авіасалоні МАКС, вигляд згори, 2015",
+        "en": "Su-34 at the MAKS air show, seen from above, 2015"
+      },
+      "title": "MAKS2015part1-10 (cropped).jpg",
+      "author": "Vitaly V. Kuzmin",
+      "url": "https://commons.wikimedia.org/wiki/File:MAKS2015part1-10_(cropped).jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "su-34-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Ранній Су-34 на авіасалоні в Парижі, 1995",
+        "en": "Early Su-34 at the Paris Air Show, 1995"
+      },
+      "title": "Su-34 Paris 1995.jpg",
+      "author": "Ministerie van Defensie",
+      "url": "https://commons.wikimedia.org/wiki/File:Su-34_Paris_1995.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "height",
+    "emptyMass"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Su-34",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-34",
+      "note": {
+        "uk": "Габарити, маси, роки, історія, модифікації, оператори; двигуни вказано як АЛ-31ФМ1",
+        "en": "Dimensions, masses, years, history, variants, operators; engines given as AL-31FM1"
+      }
+    },
+    {
+      "title": "MILAVIA: Su-34",
+      "url": "https://www.milavia.net/aircraft/su-34/su-34_specs.htm",
+      "note": {
+        "uk": "Довжина, розмах, злітна маса, швидкість, двигуни; висота 6,5 м",
+        "en": "Length, span, take-off mass, speed, engines; height 6.5 m"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Su-34",
+      "url": "https://aerospaceweb.org/aircraft/bomber/su34/",
+      "note": {
+        "uk": "Площа крила; довжина 25,22 м (ймовірно, зі штангою), висота 6,2 м",
+        "en": "Wing area; length 25.22 m (probably with the probe), height 6.2 m"
+      }
+    }
+  ]
+}

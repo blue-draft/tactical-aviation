@@ -79,3 +79,12 @@ MiG-21bis, F-4E, Mirage IIIE and F-14A are own schematics in metres, nothing tra
 - MiG-21bis: length 14.1 m is without the nose probe (MILAVIA; Wikipedia says 14.7). The probe is drawn shorter than the real one, because no source for the length with it was found.
 - F-4E: the outer wing panels are raised 12 degrees and the tailplane droops 23 degrees (Wikipedia).
 - F-14A: the solid wing is at 20 degrees, the dashed one at 68.
+
+## Stage 6, group 3
+
+A-10A, Jaguar S, F-111F and Su-34 are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `A10WarthogFront.jpg` (Steelerdon, CC BY 3.0), `Jaguar.sideon.arp.jpg` (public domain), `Jaguar GR1 XX975.jpg` (Kevan Dickin, CC BY 4.0), `F-111A Wing Sweep Sequence.jpg` (public domain) and `Russian Air Force Sukhoi Su-34 Beltyukov-1.jpg` (CC BY-SA 3.0).
+
+- A-10A: the nose gear really stands to the right of the centre line.
+- Jaguar: length is taken with the nose probe.
+- F-111F: the solid wing is at 16 degrees, the dashed one at 72.5; the intakes are under the wing, so the top view does not show them.
+- Su-34: height differs between sources (6.09, 6.2 and 6.5 m).

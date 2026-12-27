@@ -144,6 +144,7 @@ export const messages: Record<Lang, Messages> = {
     operators: (countries) => `основні оператори: ${countries}`,
     countries: {
       AE: 'ОАЕ',
+      AU: 'Австралія',
       BR: 'Бразилія',
       DE: 'Німеччина',
       DZ: 'Алжир',
@@ -279,6 +280,7 @@ export const messages: Record<Lang, Messages> = {
     operators: (countries) => `main operators: ${countries}`,
     countries: {
       AE: 'UAE',
+      AU: 'Australia',
       BR: 'Brazil',
       DE: 'Germany',
       DZ: 'Algeria',

@@ -1,0 +1,230 @@
+{
+  "id": "f-111f",
+  "name": {
+    "uk": "F-111F Aardvark",
+    "en": "F-111F Aardvark"
+  },
+  "aliases": [
+    "Aardvark",
+    "Трубкозуб",
+    "Ф-111",
+    "F-111"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "General Dynamics",
+    "en": "General Dynamics"
+  },
+  "role": "bomber",
+  "firstFlight": 1964,
+  "service": {
+    "from": 1967,
+    "to": 2010
+  },
+  "operators": [
+    "US",
+    "AU"
+  ],
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "Pratt & Whitney TF30-P-100",
+    "type": "turbofan"
+  },
+  "length": 22.4,
+  "span": 19.2,
+  "spanSwept": 9.74,
+  "height": 5.22,
+  "wingArea": 48.79,
+  "emptyMass": 21537,
+  "maxTakeoffMass": 45360,
+  "maxSpeed": 2655,
+  "description": {
+    "uk": "Важкий літак для ударів із малої висоти за будь-якої погоди. Це перший серійний літак зі змінною стрілоподібністю крила, екіпаж сидить поруч.",
+    "en": "A heavy aircraft for low-level strikes in any weather. It was the first production aircraft with a variable-sweep wing, and the crew sit side by side."
+  },
+  "history": [
+    {
+      "year": 1964,
+      "text": {
+        "uk": "Перший політ F-111A.",
+        "en": "First flight of the F-111A."
+      }
+    },
+    {
+      "year": 1967,
+      "text": {
+        "uk": "F-111 стає на службу у ВПС США.",
+        "en": "The F-111 enters service with the US Air Force."
+      }
+    },
+    {
+      "year": 1968,
+      "text": {
+        "uk": "Перші бойові вильоти, у В’єтнамі.",
+        "en": "First combat missions, in Vietnam."
+      }
+    },
+    {
+      "year": 1973,
+      "text": {
+        "uk": "Перші F-111C отримує Австралія.",
+        "en": "Australia receives its first F-111Cs."
+      }
+    },
+    {
+      "year": 1986,
+      "text": {
+        "uk": "F-111F завдають удару по Лівії.",
+        "en": "F-111Fs strike Libya."
+      }
+    },
+    {
+      "year": 1996,
+      "text": {
+        "uk": "США знімають зі служби F-111F, а за два роки й останні EF-111A.",
+        "en": "The US retires the F-111F, and the last EF-111As two years later."
+      }
+    },
+    {
+      "year": 2010,
+      "text": {
+        "uk": "Австралія знімає зі служби останні F-111C.",
+        "en": "Australia retires the last F-111Cs."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-111A",
+        "en": "F-111A"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-111B",
+        "en": "F-111B"
+      },
+      "text": {
+        "uk": "Палубний перехоплювач для ВМС США, у серію не пішов.",
+        "en": "Carrier interceptor for the US Navy, never put into full production."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-111C",
+        "en": "F-111C"
+      },
+      "text": {
+        "uk": "Версія для Австралії з довшим крилом.",
+        "en": "Version for Australia with a longer wing."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-111D, F-111E",
+        "en": "F-111D, F-111E"
+      },
+      "text": {
+        "uk": "Проміжні версії з новою електронікою та повітрозабірниками.",
+        "en": "Intermediate versions with new avionics and intakes."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-111F",
+        "en": "F-111F"
+      },
+      "text": {
+        "uk": "Остання ударна версія з потужнішими двигунами.",
+        "en": "The final strike version, with more powerful engines."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "FB-111A",
+        "en": "FB-111A"
+      },
+      "text": {
+        "uk": "Стратегічний бомбардувальник.",
+        "en": "Strategic bomber."
+      }
+    },
+    {
+      "name": {
+        "uk": "EF-111A Raven",
+        "en": "EF-111A Raven"
+      },
+      "text": {
+        "uk": "Літак радіоелектронної боротьби.",
+        "en": "Electronic warfare aircraft."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-111f-1.jpg",
+      "width": 960,
+      "height": 649,
+      "caption": {
+        "uk": "F-111 ВПС США з розкладеним крилом, 1989",
+        "en": "US Air Force F-111 with its wings spread, 1989"
+      },
+      "title": "AFR F-111 air to air refueling.jpg",
+      "author": "MSgt Patrick Nugent, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:AFR_F-111_air_to_air_refueling.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-111f-2.jpg",
+      "width": 960,
+      "height": 570,
+      "caption": {
+        "uk": "F-111 ВПС Австралії, 2006",
+        "en": "Australian F-111s, 2006"
+      },
+      "title": "Australian F-111s.jpg",
+      "author": "MSgt Kevin J. Gruenwald, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Australian_F-111s.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Aerospaceweb: F-111",
+      "url": "https://aerospaceweb.org/aircraft/bomber/f111/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: F-111",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
+      "note": {
+        "uk": "Ті самі габарити, роки, історія, модифікації; площа крила 61,07 м²",
+        "en": "The same dimensions, years, history, variants; wing area 61.07 m²"
+      }
+    }
+  ]
+}

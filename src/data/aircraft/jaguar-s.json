@@ -1,0 +1,212 @@
+{
+  "id": "jaguar-s",
+  "name": {
+    "uk": "Jaguar S",
+    "en": "Jaguar S"
+  },
+  "aliases": [
+    "Ягуар",
+    "SEPECAT Jaguar",
+    "Jaguar GR1",
+    "Shamsher"
+  ],
+  "countries": [
+    "GB",
+    "FR"
+  ],
+  "manufacturer": {
+    "uk": "SEPECAT",
+    "en": "SEPECAT"
+  },
+  "role": "attack",
+  "firstFlight": 1968,
+  "service": {
+    "from": 1973,
+    "to": null
+  },
+  "operators": [
+    "IN"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Rolls-Royce/Turbomeca Adour Mk 104",
+    "type": "turbofan"
+  },
+  "length": 16.83,
+  "span": 8.69,
+  "height": 4.89,
+  "wingArea": 24.18,
+  "emptyMass": 7000,
+  "maxTakeoffMass": 15700,
+  "maxSpeed": 1700,
+  "description": {
+    "uk": "Спільний британсько-французький штурмовик із крилом угорі фюзеляжу й високим шасі. Jaguar S є одномісною версією для Великої Британії.",
+    "en": "A joint British and French attack aircraft with a high wing and tall landing gear. The Jaguar S is the single-seat version for the UK."
+  },
+  "history": [
+    {
+      "year": 1968,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1973,
+      "text": {
+        "uk": "Перші літаки отримує Франція.",
+        "en": "France receives the first aircraft."
+      }
+    },
+    {
+      "year": 1977,
+      "text": {
+        "uk": "Уперше воює: французькі Jaguar у Мавританії.",
+        "en": "First sees combat: French Jaguars in Mauritania."
+      }
+    },
+    {
+      "year": 1979,
+      "text": {
+        "uk": "Перші літаки отримує Індія, спершу позичені у Великої Британії.",
+        "en": "India receives its first aircraft, at first on loan from the UK."
+      }
+    },
+    {
+      "year": 1991,
+      "text": {
+        "uk": "Британські та французькі Jaguar воюють у Перській затоці.",
+        "en": "British and French Jaguars fight in the Gulf War."
+      }
+    },
+    {
+      "year": 2005,
+      "text": {
+        "uk": "Франція знімає Jaguar зі служби, а за два роки і Велика Британія. Літає лише Індія, а до 2014 року ще й Оман.",
+        "en": "France retires the Jaguar, and the UK follows two years later. India flies on, as did Oman until 2014."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Jaguar A",
+        "en": "Jaguar A"
+      },
+      "text": {
+        "uk": "Одномісна версія для Франції.",
+        "en": "Single-seat version for France."
+      }
+    },
+    {
+      "name": {
+        "uk": "Jaguar S (GR1)",
+        "en": "Jaguar S (GR1)"
+      },
+      "text": {
+        "uk": "Одномісна версія для Великої Британії.",
+        "en": "Single-seat version for the UK."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Jaguar B, E",
+        "en": "Jaguar B, E"
+      },
+      "text": {
+        "uk": "Двомісні навчальні версії для Великої Британії та Франції.",
+        "en": "Two-seat trainers for the UK and France."
+      }
+    },
+    {
+      "name": {
+        "uk": "Jaguar IS",
+        "en": "Jaguar IS"
+      },
+      "text": {
+        "uk": "Одномісна версія для Індії, частину збудовано там же.",
+        "en": "Single-seat version for India, partly built there."
+      }
+    },
+    {
+      "name": {
+        "uk": "Jaguar M",
+        "en": "Jaguar M"
+      },
+      "text": {
+        "uk": "Палубний прототип для ВМС Франції, у серію не пішов.",
+        "en": "Carrier prototype for the French Navy, never put into production."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "jaguar-s-1.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": {
+        "uk": "Jaguar A ВПС Франції над Адріатичним морем, 2003",
+        "en": "French Jaguar A over the Adriatic Sea, 2003"
+      },
+      "title": "French Jaguar A of EC 1-7 Provence in flight over the Adriatic Sea, 8 April 2003 (DF-SD-05-05511).jpg",
+      "author": "TSgt Mike Buytas, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:French_Jaguar_A_of_EC_1-7_Provence_in_flight_over_the_Adriatic_Sea,_8_April_2003_(DF-SD-05-05511).jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "jaguar-s-2.jpg",
+      "width": 960,
+      "height": 626,
+      "caption": {
+        "uk": "Jaguar ВПС Індії в польоті, 2004",
+        "en": "Indian Jaguar in flight, 2004"
+      },
+      "title": "IAF Jaguar.jpg",
+      "author": "SSgt Mathew Hannen, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:IAF_Jaguar.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-DVIC"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass"
+  ],
+  "sources": [
+    {
+      "title": "Aerospaceweb: Jaguar",
+      "url": "https://aerospaceweb.org/aircraft/attack/jaguar/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "MILAVIA: Jaguar",
+      "url": "https://www.milavia.net/aircraft/jaguar/jaguar_specs.htm",
+      "note": {
+        "uk": "Ті самі габарити, злітна маса й швидкість",
+        "en": "The same dimensions, take-off mass and speed"
+      }
+    },
+    {
+      "title": "Wikipedia: Jaguar",
+      "url": "https://en.wikipedia.org/wiki/SEPECAT_Jaguar",
+      "note": {
+        "uk": "Роки, історія, модифікації, оператори; маса порожнього залежить від версії",
+        "en": "Years, history, variants, operators; empty mass depends on the version"
+      }
+    }
+  ]
+}

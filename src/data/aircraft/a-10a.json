@@ -1,0 +1,195 @@
+{
+  "id": "a-10a",
+  "name": {
+    "uk": "A-10A Thunderbolt II",
+    "en": "A-10A Thunderbolt II"
+  },
+  "aliases": [
+    "Warthog",
+    "Бородавочник",
+    "А-10",
+    "A-10"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Fairchild Republic",
+    "en": "Fairchild Republic"
+  },
+  "role": "attack",
+  "firstFlight": 1972,
+  "service": {
+    "from": 1977,
+    "to": null
+  },
+  "operators": [
+    "US"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "General Electric TF34-GE-100",
+    "type": "turbofan"
+  },
+  "length": 16.26,
+  "span": 17.53,
+  "height": 4.47,
+  "wingArea": 47,
+  "emptyMass": 11321,
+  "maxTakeoffMass": 22680,
+  "maxSpeed": 706,
+  "description": {
+    "uk": "Броньований штурмовик, створений навколо 30-мм гармати. Має пряме крило, а двигуни стоять високо над хвостовою частиною.",
+    "en": "An armoured attack aircraft built around a 30 mm cannon. It has a straight wing, with the engines mounted high above the rear fuselage."
+  },
+  "history": [
+    {
+      "year": 1972,
+      "text": {
+        "uk": "Перший політ прототипу YA-10.",
+        "en": "First flight of the YA-10 prototype."
+      }
+    },
+    {
+      "year": 1977,
+      "text": {
+        "uk": "A-10 стає на службу у ВПС США.",
+        "en": "The A-10 enters service with the US Air Force."
+      }
+    },
+    {
+      "year": 1984,
+      "text": {
+        "uk": "Завершується виробництво. Усього збудовано 716 літаків.",
+        "en": "Production ends. 716 aircraft were built in total."
+      }
+    },
+    {
+      "year": 1991,
+      "text": {
+        "uk": "Воює у Перській затоці.",
+        "en": "Fights in the Gulf War."
+      }
+    },
+    {
+      "year": 2005,
+      "text": {
+        "uk": "Починається модернізація до версії A-10C, яка триває до 2011 року.",
+        "en": "The upgrade to the A-10C begins and lasts until 2011."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "A-10A",
+        "en": "A-10A"
+      },
+      "text": {
+        "uk": "Одномісна серійна версія.",
+        "en": "Single-seat production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "OA-10A",
+        "en": "OA-10A"
+      },
+      "text": {
+        "uk": "A-10A для наведення інших літаків із повітря.",
+        "en": "A-10A used for airborne forward air control."
+      }
+    },
+    {
+      "name": {
+        "uk": "YA-10B",
+        "en": "YA-10B"
+      },
+      "text": {
+        "uk": "Двомісний дослідний літак для ночі й поганої погоди, один екземпляр.",
+        "en": "Two-seat experimental aircraft for night and bad weather, one built."
+      }
+    },
+    {
+      "name": {
+        "uk": "A-10C",
+        "en": "A-10C"
+      },
+      "text": {
+        "uk": "Модернізований A-10A із сучасною електронікою та високоточною зброєю.",
+        "en": "Upgraded A-10A with modern avionics and precision weapons."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "a-10a-1.jpg",
+      "width": 960,
+      "height": 652,
+      "caption": {
+        "uk": "A-10 ВПС США в польоті, 2011",
+        "en": "US Air Force A-10 in flight, 2011"
+      },
+      "title": "Fairchild Republic A-10 Thunderbolt II - 32156159151.jpg",
+      "author": "MSgt William Greer, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Fairchild_Republic_A-10_Thunderbolt_II_-_32156159151.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "a-10a-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "A-10A на авіашоу RIAT, 2005",
+        "en": "A-10A at RIAT, 2005"
+      },
+      "title": "Thunderbolt.a10.fairford.arp.jpg",
+      "author": "Adrian Pingstone",
+      "url": "https://commons.wikimedia.org/wiki/File:Thunderbolt.a10.fairford.arp.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-user"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass",
+    "maxTakeoffMass"
+  ],
+  "sources": [
+    {
+      "title": "MILAVIA: A-10",
+      "url": "https://www.milavia.net/aircraft/a-10/a-10_specs.htm",
+      "note": {
+        "uk": "Габарити, маси, швидкість",
+        "en": "Dimensions, masses, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: A-10",
+      "url": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+      "note": {
+        "uk": "Площа крила, роки, історія, модифікації",
+        "en": "Wing area, years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: A-10",
+      "url": "https://aerospaceweb.org/aircraft/attack/a10/",
+      "note": {
+        "uk": "Ті самі габарити; маса порожнього 12 700 кг, злітна 23 585 кг",
+        "en": "The same dimensions; empty mass 12,700 kg, take-off mass 23,585 kg"
+      }
+    }
+  ]
+}
