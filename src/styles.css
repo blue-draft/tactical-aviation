@@ -89,15 +89,23 @@ body:has(dialog[open]) {
 }
 
 .dialog-body {
-  padding: 20px 24px;
+  --side: 24px;
+  padding: 0 var(--side) 24px;
 }
 
+/* Не прокручується: завжди видно, про який літак мова, і можна закрити. */
 .dialog-body header {
+  position: sticky;
+  z-index: 2;
+  top: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 16px;
+  margin: 0 calc(-1 * var(--side)) 16px;
+  padding: 12px var(--side);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
 }
 
 .dialog-body header button {
@@ -727,16 +735,7 @@ h3 {
   }
 
   .dialog-body {
-    padding: 0 16px 24px;
-  }
-
-  /* Кнопка закриття завжди під рукою. */
-  .dialog-body header {
-    position: sticky;
-    z-index: 1;
-    top: 0;
-    padding: 10px 0;
-    background: var(--bg);
+    --side: 16px;
   }
 
   .dialog-body header button {
