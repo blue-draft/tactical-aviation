@@ -1,0 +1,203 @@
+{
+  "id": "tejas-mk1",
+  "name": {
+    "uk": "Tejas Mk 1",
+    "en": "Tejas Mk 1"
+  },
+  "aliases": [
+    "LCA",
+    "Теджас",
+    "Tejas"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "manufacturer": {
+    "uk": "HAL",
+    "en": "HAL"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 2001,
+  "service": {
+    "from": 2015,
+    "to": null
+  },
+  "operators": [
+    "IN"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "General Electric F404-GE-IN20",
+    "type": "turbofan"
+  },
+  "length": 13.2,
+  "span": 8.2,
+  "height": 4.4,
+  "wingArea": 38.4,
+  "emptyMass": 6560,
+  "maxTakeoffMass": 13500,
+  "maxSpeed": 1920,
+  "description": {
+    "uk": "Індійський легкий винищувач із трикутним крилом і без горизонтального хвоста. Один із найменших сучасних бойових літаків.",
+    "en": "An Indian light fighter with a delta wing and no horizontal tail. One of the smallest modern combat aircraft."
+  },
+  "history": [
+    {
+      "year": 1990,
+      "text": {
+        "uk": "Визначено остаточний проєкт: малий безхвостий літак із трикутним крилом.",
+        "en": "The design is settled: a small tailless delta."
+      }
+    },
+    {
+      "year": 2001,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2012,
+      "text": {
+        "uk": "Перший політ палубного прототипу.",
+        "en": "First flight of the naval prototype."
+      }
+    },
+    {
+      "year": 2015,
+      "text": {
+        "uk": "Tejas стає на службу у ВПС Індії.",
+        "en": "The Tejas enters service with the Indian Air Force."
+      }
+    },
+    {
+      "year": 2023,
+      "text": {
+        "uk": "Палубний прототип уперше сідає на авіаносець.",
+        "en": "The naval prototype makes its first carrier landing."
+      }
+    },
+    {
+      "year": 2024,
+      "text": {
+        "uk": "Перший політ серійного Mk 1A.",
+        "en": "First flight of a production Mk 1A."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Tejas Mk 1",
+        "en": "Tejas Mk 1"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Tejas Mk 1A",
+        "en": "Tejas Mk 1A"
+      },
+      "text": {
+        "uk": "Поліпшена версія з новим радаром.",
+        "en": "Improved version with a new radar."
+      }
+    },
+    {
+      "name": {
+        "uk": "Tejas Navy",
+        "en": "Tejas Navy"
+      },
+      "text": {
+        "uk": "Палубні прототипи.",
+        "en": "Carrier prototypes."
+      }
+    },
+    {
+      "name": {
+        "uk": "Tejas Mk 2",
+        "en": "Tejas Mk 2"
+      },
+      "text": {
+        "uk": "Більша версія з потужнішим двигуном і переднім оперенням, у розробці.",
+        "en": "Larger version with a more powerful engine and canards, in development."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "tejas-mk1-1.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": {
+        "uk": "Tejas на посадці з гальмівним парашутом, 2017",
+        "en": "Tejas landing with a brake parachute, 2017"
+      },
+      "title": "IAF Tejas landing (33068021935).jpg",
+      "author": "Venkat Mangudi",
+      "url": "https://commons.wikimedia.org/wiki/File:IAF_Tejas_landing_(33068021935).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "tejas-mk1-2.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": {
+        "uk": "Tejas у польоті, 2017",
+        "en": "Tejas in flight, 2017"
+      },
+      "title": "KH-2013 IAF Tejas 2 (33026195996).jpg",
+      "author": "Venkat Mangudi",
+      "url": "https://commons.wikimedia.org/wiki/File:KH-2013_IAF_Tejas_2_(33026195996).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Tejas",
+      "url": "https://en.wikipedia.org/wiki/HAL_Tejas",
+      "note": {
+        "uk": "Габарити, площа крила, маси, роки, історія, модифікації",
+        "en": "Dimensions, wing area, masses, years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: LCA",
+      "url": "https://aerospaceweb.org/aircraft/fighter/lca/",
+      "note": {
+        "uk": "Ті самі габарити, швидкість; маси 5500 і 12 500 кг",
+        "en": "The same dimensions, speed; masses of 5,500 and 12,500 kg"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

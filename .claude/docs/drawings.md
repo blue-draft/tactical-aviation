@@ -95,3 +95,10 @@ F-22A, F-35A, J-20 and Su-57 are own schematics in metres, nothing traced. The s
 
 - J-20 and Su-57: there are no official dimensions, so every number is marked approximate.
 - Su-57: the length is without the probe that prototypes carried.
+
+## Stage 6, group 5
+
+J-10C, JF-17, Tejas Mk 1, KF-21 and F-2A are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `PLAAF J-10B with PL-12 and PL-8B at ZhuHai Air Show 2018.jpg` (CC0), `JF-17 block 1 front view.jpg` (CC BY-SA 4.0), `Hyakuri F-2.JPG` (CC BY-SA 3.0) and `2024-09-25 KF-21 Boramae 001.jpg` (a scale model, CC BY-SA 4.0).
+
+- J-10C: all numbers are approximate; the masses are those of the J-10A.
+- F-2A: sources disagree on the height (4.69, 4.97 and 5.0 m); 4.97 m is drawn. The span includes the wingtip launchers.

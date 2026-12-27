@@ -1,0 +1,174 @@
+{
+  "id": "kf-21",
+  "name": {
+    "uk": "KF-21 Boramae",
+    "en": "KF-21 Boramae"
+  },
+  "aliases": [
+    "KF-X",
+    "Борамае",
+    "KF-21"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "manufacturer": {
+    "uk": "KAI",
+    "en": "KAI"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 2022,
+  "service": {
+    "from": 2026,
+    "to": null
+  },
+  "operators": [
+    "KR"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "General Electric F414-GE-400K",
+    "type": "turbofan"
+  },
+  "length": 16.9,
+  "span": 11.2,
+  "height": 4.7,
+  "wingArea": 46.5,
+  "emptyMass": 11800,
+  "maxTakeoffMass": 25600,
+  "maxSpeed": 2200,
+  "description": {
+    "uk": "Двомоторний винищувач, який Південна Корея розробила сама. Формою схожий на літаки п’ятого покоління, але озброєння несе зовні.",
+    "en": "A twin-engine fighter developed by South Korea. It is shaped like a fifth-generation aircraft but carries its weapons outside."
+  },
+  "history": [
+    {
+      "year": 2010,
+      "text": {
+        "uk": "До програми долучається Індонезія.",
+        "en": "Indonesia joins the programme."
+      }
+    },
+    {
+      "year": 2021,
+      "text": {
+        "uk": "Публіці показують перший прототип.",
+        "en": "The first prototype is shown to the public."
+      }
+    },
+    {
+      "year": 2022,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2024,
+      "text": {
+        "uk": "Починається серійне виробництво.",
+        "en": "Production begins."
+      }
+    },
+    {
+      "year": 2026,
+      "text": {
+        "uk": "ВПС Південної Кореї отримують перший серійний літак.",
+        "en": "The South Korean Air Force receives the first production aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "KF-21 Block I",
+        "en": "KF-21 Block I"
+      },
+      "text": {
+        "uk": "Перша версія, насамперед для повітряного бою.",
+        "en": "The first version, mainly for air combat."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "KF-21 Block II",
+        "en": "KF-21 Block II"
+      },
+      "text": {
+        "uk": "Повний набір завдань, також удари по землі.",
+        "en": "Full range of tasks, including ground attack."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "kf-21-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "KF-21 на виставці ADEX у Сеулі, 2023",
+        "en": "KF-21 at the Seoul ADEX show, 2023"
+      },
+      "title": "KF21ADEX-20.10.2023 1.jpg",
+      "author": "AnShmat",
+      "url": "https://commons.wikimedia.org/wiki/File:KF21ADEX-20.10.2023_1.jpg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "kf-21-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Прототипи KF-21 на складанні, 2021",
+        "en": "KF-21 prototypes on the assembly line, 2021"
+      },
+      "title": "KF21-4.jpg",
+      "author": "KF-21A",
+      "url": "https://commons.wikimedia.org/wiki/File:KF21-4.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: KF-21",
+      "url": "https://en.wikipedia.org/wiki/KAI_KF-21_Boramae",
+      "note": {
+        "uk": "Габарити, площа крила, маси, роки, історія, модифікації; швидкість подано як 2200 км/год і 1,81 Маха",
+        "en": "Dimensions, wing area, masses, years, history, variants; the speed is given as 2,200 km/h and Mach 1.81"
+      }
+    },
+    {
+      "title": "The Aviationist",
+      "url": "https://theaviationist.com/2026/09/23/first-production-kf-21-boramae-delivered-to-rokaf/",
+      "note": {
+        "uk": "Передача першого серійного літака у вересні 2026",
+        "en": "Delivery of the first production aircraft in September 2026"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": "j-10c",
+  "name": {
+    "uk": "J-10C",
+    "en": "J-10C"
+  },
+  "aliases": [
+    "Vigorous Dragon",
+    "Цзянь-10",
+    "Firebird",
+    "J-10"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "manufacturer": {
+    "uk": "Chengdu",
+    "en": "Chengdu"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 1998,
+  "service": {
+    "from": 2004,
+    "to": null
+  },
+  "operators": [
+    "CN",
+    "PK"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Shenyang WS-10B",
+    "type": "turbofan"
+  },
+  "length": 16.9,
+  "span": 9.8,
+  "height": 5.7,
+  "wingArea": 37,
+  "emptyMass": 9750,
+  "maxTakeoffMass": 18500,
+  "maxSpeed": 1912,
+  "description": {
+    "uk": "Одномоторний винищувач із трикутним крилом і переднім горизонтальним оперенням. J-10C має новий радар і повітрозабірник без рухомих частин.",
+    "en": "A single-engine fighter with a delta wing and canards. The J-10C has a new radar and an intake without moving parts."
+  },
+  "history": [
+    {
+      "year": 1984,
+      "text": {
+        "uk": "Китай обирає проєкт інституту з Ченду.",
+        "en": "China selects the design of the Chengdu institute."
+      }
+    },
+    {
+      "year": 1998,
+      "text": {
+        "uk": "Перший політ J-10.",
+        "en": "First flight of the J-10."
+      }
+    },
+    {
+      "year": 2004,
+      "text": {
+        "uk": "J-10 стає на службу у ВПС Китаю.",
+        "en": "The J-10 enters service with the Chinese Air Force."
+      }
+    },
+    {
+      "year": 2013,
+      "text": {
+        "uk": "Перший політ J-10C.",
+        "en": "First flight of the J-10C."
+      }
+    },
+    {
+      "year": 2018,
+      "text": {
+        "uk": "J-10C стає на бойову службу.",
+        "en": "The J-10C enters combat service."
+      }
+    },
+    {
+      "year": 2022,
+      "text": {
+        "uk": "Пакистан отримує перші експортні J-10CE.",
+        "en": "Pakistan receives the first export J-10CEs."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "J-10A",
+        "en": "J-10A"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "J-10S",
+        "en": "J-10S"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    },
+    {
+      "name": {
+        "uk": "J-10B",
+        "en": "J-10B"
+      },
+      "text": {
+        "uk": "Новий легший повітрозабірник.",
+        "en": "New, lighter intake."
+      }
+    },
+    {
+      "name": {
+        "uk": "J-10C",
+        "en": "J-10C"
+      },
+      "text": {
+        "uk": "Новий радар і китайський двигун.",
+        "en": "New radar and a Chinese engine."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "J-10CE",
+        "en": "J-10CE"
+      },
+      "text": {
+        "uk": "Експортна версія J-10C.",
+        "en": "Export version of the J-10C."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "j-10c-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "J-10C на авіашоу, 2025",
+        "en": "J-10C at an air show, 2025"
+      },
+      "title": "J-10C 20250921.jpg",
+      "author": "颐园居",
+      "url": "https://commons.wikimedia.org/wiki/File:J-10C_20250921.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "j-10c-2.jpg",
+      "width": 960,
+      "height": 637,
+      "caption": {
+        "uk": "J-10CE на авіасалоні в Чжухаї, 2024",
+        "en": "J-10CE at the Zhuhai air show, 2024"
+      },
+      "title": "J-10CE for Pakistan air force in Zhuhai airshow 2024.jpg",
+      "author": "Z3144228",
+      "url": "https://commons.wikimedia.org/wiki/File:J-10CE_for_Pakistan_air_force_in_Zhuhai_airshow_2024.jpg",
+      "license": {
+        "name": "CC0 1.0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "length",
+    "span",
+    "height",
+    "wingArea",
+    "emptyMass",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: J-10",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "note": {
+        "uk": "Габарити, площа крила, швидкість 1,8 Маха, роки, історія, модифікації, оператори",
+        "en": "Dimensions, wing area, Mach 1.8 speed, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: J-10",
+      "url": "https://aerospaceweb.org/aircraft/fighter/j10/",
+      "note": {
+        "uk": "Маси ранньої версії J-10A; для J-10C їх не оприлюднено",
+        "en": "Masses of the early J-10A; none are published for the J-10C"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

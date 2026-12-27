@@ -1,0 +1,197 @@
+{
+  "id": "jf-17",
+  "name": {
+    "uk": "JF-17 Thunder",
+    "en": "JF-17 Thunder"
+  },
+  "aliases": [
+    "FC-1",
+    "Xiaolong",
+    "Тандер",
+    "JF-17"
+  ],
+  "countries": [
+    "PK",
+    "CN"
+  ],
+  "manufacturer": {
+    "uk": "PAC, Chengdu",
+    "en": "PAC, Chengdu"
+  },
+  "role": "multirole",
+  "generation": "4",
+  "firstFlight": 2003,
+  "service": {
+    "from": 2007,
+    "to": null
+  },
+  "operators": [
+    "PK",
+    "AZ",
+    "NG"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Klimov RD-93MA",
+    "type": "turbofan"
+  },
+  "length": 14.33,
+  "span": 9.44,
+  "height": 4.57,
+  "wingArea": 24.43,
+  "emptyMass": 7965,
+  "maxTakeoffMass": 13500,
+  "maxSpeed": 1910,
+  "description": {
+    "uk": "Легкий і недорогий винищувач, який Пакистан і Китай створили разом. Основний літак пакистанських ВПС.",
+    "en": "A light, affordable fighter developed jointly by Pakistan and China. It is the backbone of the Pakistan Air Force."
+  },
+  "history": [
+    {
+      "year": 1995,
+      "text": {
+        "uk": "Пакистан і Китай домовляються про спільну розробку.",
+        "en": "Pakistan and China agree on joint development."
+      }
+    },
+    {
+      "year": 2003,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2006,
+      "text": {
+        "uk": "Літає прототип зі зміненими повітрозабірниками й кілем.",
+        "en": "A prototype with redesigned intakes and fin flies."
+      }
+    },
+    {
+      "year": 2007,
+      "text": {
+        "uk": "Перші літаки отримують ВПС Пакистану.",
+        "en": "The Pakistan Air Force receives its first aircraft."
+      }
+    },
+    {
+      "year": 2021,
+      "text": {
+        "uk": "Літак стає на службу в Нігерії.",
+        "en": "The aircraft enters service in Nigeria."
+      }
+    },
+    {
+      "year": 2023,
+      "text": {
+        "uk": "ВПС Пакистану отримують перші JF-17 Block 3.",
+        "en": "The Pakistan Air Force receives its first JF-17 Block 3s."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "JF-17 Block 1",
+        "en": "JF-17 Block 1"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "JF-17 Block 2",
+        "en": "JF-17 Block 2"
+      },
+      "text": {
+        "uk": "Більше композитів у конструкції.",
+        "en": "More composites in the airframe."
+      }
+    },
+    {
+      "name": {
+        "uk": "JF-17B",
+        "en": "JF-17B"
+      },
+      "text": {
+        "uk": "Двомісна версія.",
+        "en": "Two-seat version."
+      }
+    },
+    {
+      "name": {
+        "uk": "JF-17 Block 3",
+        "en": "JF-17 Block 3"
+      },
+      "text": {
+        "uk": "Новий радар і потужніший двигун.",
+        "en": "New radar and a more powerful engine."
+      },
+      "drawn": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "jf-17-1.jpg",
+      "width": 960,
+      "height": 638,
+      "caption": {
+        "uk": "JF-17 на авіасалоні в Ле-Бурже, 2015",
+        "en": "JF-17 at the Le Bourget air show, 2015"
+      },
+      "title": "13-143 JF-17 PAKISTAN AIR FORCE LBG (18888092161).jpg",
+      "author": "Eric Salard",
+      "url": "https://commons.wikimedia.org/wiki/File:13-143_JF-17_PAKISTAN_AIR_FORCE_LBG_(18888092161).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "jf-17-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "JF-17 на авіасалоні, 2019",
+        "en": "JF-17 at an air show, 2019"
+      },
+      "title": "Pakistan Air Force, 12-139, Chengdu JF-17 Thunder (49579395248).jpg",
+      "author": "Anna Zvereva",
+      "url": "https://commons.wikimedia.org/wiki/File:Pakistan_Air_Force,_12-139,_Chengdu_JF-17_Thunder_(49579395248).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: JF-17",
+      "url": "https://en.wikipedia.org/wiki/CAC/PAC_JF-17_Thunder",
+      "note": {
+        "uk": "Габарити, площа крила, маси, роки, історія, модифікації, оператори; швидкість подано і як 1,6, і як 1,8 Маха",
+        "en": "Dimensions, wing area, masses, years, history, variants, operators; the speed is given as both Mach 1.6 and Mach 1.8"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

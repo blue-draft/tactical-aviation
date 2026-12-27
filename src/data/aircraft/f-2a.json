@@ -1,0 +1,177 @@
+{
+  "id": "f-2a",
+  "name": {
+    "uk": "F-2A",
+    "en": "F-2A"
+  },
+  "aliases": [
+    "Viper Zero",
+    "Ф-2",
+    "Mitsubishi F-2"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "manufacturer": {
+    "uk": "Mitsubishi, Lockheed Martin",
+    "en": "Mitsubishi, Lockheed Martin"
+  },
+  "role": "multirole",
+  "generation": "4",
+  "firstFlight": 1995,
+  "service": {
+    "from": 2000,
+    "to": null
+  },
+  "operators": [
+    "JP"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "General Electric F110-IHI-129",
+    "type": "turbofan"
+  },
+  "length": 15.52,
+  "span": 11.125,
+  "height": 4.97,
+  "wingArea": 34.84,
+  "emptyMass": 9527,
+  "maxTakeoffMass": 22100,
+  "maxSpeed": 2124,
+  "description": {
+    "uk": "Японський винищувач на основі F-16 із на чверть більшим крилом. Один із перших винищувачів із радаром на активній фазованій решітці.",
+    "en": "A Japanese fighter based on the F-16 with a wing a quarter larger. One of the first fighters with an active electronically scanned array radar."
+  },
+  "history": [
+    {
+      "year": 1987,
+      "text": {
+        "uk": "Японія і США оголошують про спільний проєкт.",
+        "en": "Japan and the USA announce the joint project."
+      }
+    },
+    {
+      "year": 1995,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2000,
+      "text": {
+        "uk": "F-2 стає на службу в Японії.",
+        "en": "The F-2 enters Japanese service."
+      }
+    },
+    {
+      "year": 2011,
+      "text": {
+        "uk": "Передано останній серійний літак. Разом із прототипами збудовано 98.",
+        "en": "The last production aircraft is delivered. 98 were built, including prototypes."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "XF-2",
+        "en": "XF-2"
+      },
+      "text": {
+        "uk": "Прототипи.",
+        "en": "Prototypes."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-2A",
+        "en": "F-2A"
+      },
+      "text": {
+        "uk": "Одномісна версія.",
+        "en": "Single-seat version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-2B",
+        "en": "F-2B"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-2a-1.jpg",
+      "width": 960,
+      "height": 680,
+      "caption": {
+        "uk": "F-2 у польоті",
+        "en": "F-2 in flight"
+      },
+      "title": "Mitsubishi F-2.jpg",
+      "author": "航空自衛隊 (JASDF)",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_F-2.jpg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-2a-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "F-2A на рулінні, 2010",
+        "en": "F-2A taxiing, 2010"
+      },
+      "title": "F-2A (53-8535) at Tsuiki.jpg",
+      "author": "Jerry Gunner",
+      "url": "https://commons.wikimedia.org/wiki/File:F-2A_(53-8535)_at_Tsuiki.jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "height"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: F-2",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_F-2",
+      "note": {
+        "uk": "Довжина, розмах із пусковими на кінцях крила, площа крила, маси, швидкість, роки, історія, модифікації",
+        "en": "Length, span over the wingtip launchers, wing area, masses, speed, years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-2",
+      "url": "https://aerospaceweb.org/aircraft/fighter/fsx/",
+      "note": {
+        "uk": "Висота (інші джерела подають 4,69 м), ті самі габарити й маси",
+        "en": "Height (other sources give 4.69 m), the same dimensions and masses"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}
