@@ -1,4 +1,4 @@
-"""Trial comparison: F-16A, Su-25, MiG-29 and Su-27 at one scale.
+"""Trial comparison: F-16A, Su-25, MiG-29, Su-27 and Su-24 at one scale.
 
 Run: python3 trial/compare.py  ->  trial/compare.html
 Every view is returned in metres: nose at x = 0, ground (or the axis in the top view) at y = 0.
@@ -6,7 +6,7 @@ Every view is returned in metres: nose at x = 0, ground (or the axis in the top 
 from pathlib import Path
 
 import f16
-from f16 import lines, shape
+from f16 import f16_views, lines, pair, shape, views, wheel
 
 
 def place(content, sx, sy, x0, y0):
@@ -21,59 +21,56 @@ def both(half, sx, sy, x0, y0, flip):
     return a + b
 
 
-def f16_views():
-    k = 1 / f16.K
-    return dict(name='F-16A', length=15.06,
-                side=place(f16.side, k, k, 677, 1471),
-                top=place(f16.top, -k, k, f16.NOSE, 821),
-                front=place(f16.front, k, k, 1551, 650))
-
-
 def mig29_views():
-    # Traced from "Mikoyan MiG-29 3-view.svg" by Kaboldy, Wikimedia Commons, CC BY-SA 3.0.
-    k = 17.32 / 1482
+    # Illustration coordinates, scaled to the museum dimensions in credits.html.
     side = ''.join([
-        shape('gear', 'M648 290V392M640 285L615 330M960 335V384M930 335L958 375'),
-        '<circle class="tyre" cx="648" cy="394" r="24"/><circle class="hub" cx="648" cy="394" r="11"/>',
-        '<circle class="tyre" cx="960" cy="384" r="34"/><circle class="hub" cx="960" cy="384" r="16"/>',
-        shape('body dark', 'M1300 262H1385V318L1313 320H1300Z'),
-        shape('body', 'M125 265Q195 222 270 216L372 190L450 148Q500 135 580 149L820 192L1000 214L1055 218L1200 232L1325 240L1313 262V319L1250 321L820 341L780 344Q735 345 712 334L605 267L622 279L460 282L300 294L200 293Q170 290 125 272Z'),
-        shape('body', 'M1055 218L1157 190L1346 17L1392 37L1386 98L1394 104L1388 203L1378 207L1385 250H1325L1200 245Z'),
-        shape('glass', 'M372 190L450 148Q500 135 580 149V172L460 188Q410 197 385 194Z'),
-        lines((446, 150, 456, 187), (270, 216, 290, 293), (395, 199, 395, 285), (510, 182, 510, 280), (605, 267, 712, 267),
-              (727, 176, 727, 312), (820, 192, 820, 238), (820, 262, 820, 341), (1015, 272, 1015, 333), (1250, 262, 1250, 321),
-              (1157, 190, 1200, 186), (1200, 186, 1325, 186), (1349, 98, 1325, 207), (1349, 98, 1386, 98), (1313, 50, 1200, 160)),
-        shape('intake', 'M605 267L622 268L716 326L712 334Z'),
-        shape('body', 'M787 250Q800 240 830 240Q1000 231 1130 245L1213 262L1195 269H1150Z'),
-        shape('body', 'M1225 257Q1260 250 1330 256L1508 268L1411 269L1250 263Z'),
-        shape('probe', 'M26 281L125 268'),
+        shape('gear', 'M226 198L236 284M235 272L270 204M531 201L548 277L584 206'),
+        wheel(236, 16), wheel(548, 23),
+        shape('body', 'M602 154L809 0H865L912 137L948 157Z'),
+        lines((748, 111, 828, 17), (828, 17, 871, 17), (748, 111, 902, 111)),
+        shape('intake', 'M841 137L947 146V209L847 213Z'),
+        shape('hull', 'M20 183Q67 150 150 142L216 128Q318 111 476 134L790 137L881 131V215L686 219L556 235L349 228L294 189L135 197Z'),
+        shape('glass', 'M162 140Q204 86 270 107L330 127L230 128Z'),
+        shape('body', 'M291 181L503 182L700 210L563 235L339 230Z'),
+        shape('intake', 'M290 181L325 190L349 229L334 229Z'),
+        shape('body', 'M166 162Q316 140 490 149L751 166L522 173Z'),
+        shape('body', 'M760 163L889 154L1000 171L894 177Z'),
+        shape('probe', 'M0 184L22 183'),
+        lines((133, 145, 143, 196), (244, 103, 252, 126), (387, 190, 413, 232),
+              (560, 187, 595, 209), (737, 181, 735, 217), (909, 145, 909, 210)),
     ])
-    top_half = ''.join([
-        shape('body dark', 'M1262 766H1385V851H1262Z'),
-        shape('body', 'M1235 726L1408 576Q1430 557 1450 557L1508 573L1503 578L1431 734L1384 740L1300 760Z'),
-        shape('body', 'M790 742L1085 420Q1105 401 1130 400H1209L1152 735V760H800Z'),
-        shape('hull', 'M125 884V879Q180 852 270 848L395 842L510 810L640 770L730 752Q770 743 800 742L880 740L1152 735L1318 725L1384 745L1310 764L1262 768V851L1325 856L1352 862V884'),
-        lines((1063, 465, 850, 742), (1060, 462, 1200, 462), (1175, 465, 1095, 735), (1130, 575, 1190, 575), (1450, 576, 1330, 717),
-              (1408, 576, 1505, 576), (270, 848, 270, 884), (395, 842, 395, 862), (820, 742, 820, 884), (905, 740, 905, 850),
-              (620, 850, 905, 853), (905, 853, 1262, 851), (1170, 737, 1170, 851), (632, 796, 731, 796), (632, 840, 731, 840),
-              (632, 796, 632, 840), (657, 796, 657, 840), (681, 796, 681, 840), (706, 796, 706, 840), (731, 796, 731, 840)),
-        shape('body', 'M1000 741L1157 738L1346 719L1396 722L1388 740L1300 746Z'),
+    half = ''.join([
+        shape('body', 'M712 65L930 205L1000 197L922 70Z'),
+        shape('body', 'M182 27Q295 58 371 109L614 300H682L693 127L850 83Z'),
+        lines((399, 110, 623, 287), (652, 300, 654, 131), (654, 131, 698, 131),
+              (655, 211, 688, 211), (786, 97, 950, 199)),
+        shape('intake', 'M842 20H947V84H842Z'),
+        shape('hull', 'M226 22L390 95L683 104L862 90V12H520Z'),
+        shape('body', 'M601 83L809 107L917 99L793 82Z'),
+        lines((418, 73, 799, 62), (754, 23, 754, 89)),
     ])
-    glass = shape('glass', 'M380 884V864Q400 853 450 851Q530 848 572 855Q580 870 580 884Q580 898 572 913Q530 920 450 917Q400 915 380 904Z')
-    top = both(top_half, k, k, 26, 884, 'y') + place(glass + lines((450, 851, 450, 917)) + shape('probe', 'M26 884H125'), k, k, 26, 884)
-    # The reference shows the front view lying on its side: here a point is (lateral, height).
-    front_half = ''.join([
-        shape('gear', 'M760 1620L753 1535M884 1625V1515'),
-        shape('tyre', 'M740 1512Q740 1499 753 1499Q766 1499 766 1512V1556Q766 1569 753 1569Q740 1569 740 1556Z'),
-        shape('tyre', 'M865 1499H878V1540Q872 1548 865 1540Z'),
-        shape('body', 'M558 1644L600 1643L724 1649V1658L650 1652Z'),
-        shape('body', 'M746 1674L732 1674L719 1891L724 1885Z'),
-        shape('hull', 'M884 1771Q851 1768 848 1728L845 1700L838 1694L770 1683L738 1676L550 1666L430 1655L398 1648V1644L463 1646L738 1660L757 1650Q766 1590 790 1580Q818 1562 848 1578Q858 1600 857 1623H884'),
-        shape('intake', 'M796 1587L845 1582L849 1622L803 1629Z'),
+    plan = ''.join([
+        pair(half, 'y'),
+        shape('hull', 'M20 0Q79 -32 165 -33L420 -51Q531 -44 673 -15L806 -10V10L673 15Q531 44 420 51L165 33Q79 32 20 0Z'),
+        shape('glass', 'M162 0Q210 -45 282 -20L330 0L282 20Q210 45 162 0Z'),
+        lines((131, -31, 131, 31), (251, -26, 251, 26), (447, -46, 447, 46)),
+        shape('probe', 'M0 0H20'),
     ])
-    front_mid = shape('glass', 'M850 1728Q860 1722 884 1721Q908 1722 918 1728Q914 1768 884 1771Q854 1768 850 1728Z') + '<circle class="body" cx="884" cy="1660" r="37"/>'
-    front = both(front_half, k, -k, 884, 1499, 'x') + place(front_mid, k, -k, 884, 1499)
-    return dict(name='МіГ-29', length=17.32, side=place(side, k, k, 26, 418), top=top, front=front)
+    half = ''.join([
+        shape('gear', 'M68 216L91 278L101 204'),
+        shape('tyre', 'M81 300V260Q91 249 101 260V300Z'),
+        shape('body', 'M68 178L101 0H106L89 159L207 172Z'),
+        shape('body', 'M0 143L105 150L300 179V185L104 170L85 225H26L14 181Z'),
+        shape('intake', 'M27 174H94L83 214H38Z'),
+    ])
+    front = ''.join([
+        pair(half, 'x'), shape('glass', 'M-29 155Q-28 102 0 102Q28 102 29 155Z'),
+        shape('hull', 'M-88 151Q0 104 88 151L40 166Q0 204 -40 166Z'),
+        '<ellipse class="body" cy="166" rx="32" ry="30"/>',
+        shape('gear', 'M0 197V282'),
+        pair(shape('tyre', 'M2 300V273Q8 265 14 273V300Z'), 'x'),
+    ])
+    return views('МіГ-29', 17.32, 11.36, 4.73, side, plan, front)
 
 
 def su27_views():
@@ -203,35 +200,106 @@ def su25_views():
     return dict(name='Су-25', length=15.53, side=parked, top=top, front=front)
 
 
+def su24_views():
+    # Schematic positions. Only the two spans, overall length and height are sourced.
+    span = 17.64
+    folded = 300 * 10.37 / span
+    side = ''.join([
+        shape('gear', 'M206 220L211 284M210 270L252 211M562 218L524 277L509 215'),
+        wheel(211, 16), wheel(524, 23),
+        shape('body', 'M655 128L896 0H948L926 39L887 139Z'),
+        lines((817, 88, 909, 16), (909, 16, 932, 16), (817, 88, 904, 88)),
+        shape('body', 'M762 189L911 208L798 245Z'),
+        shape('intake', 'M906 140H981V211H914Z'),
+        shape('hull', 'M29 193L148 146L223 108Q238 101 287 109L411 123H850L947 135V218L661 231H225L137 222Z'),
+        shape('glass', 'M151 146L223 108L252 110L264 141Z'),
+        lines((190, 126, 199, 144), (138, 153, 137, 222), (302, 114, 299, 229),
+              (480, 169, 480, 223), (772, 137, 772, 223), (918, 141, 918, 218)),
+        shape('intake', 'M338 151H370L350 216H316Z'),
+        shape('body', 'M363 151L660 148L820 166L347 216Z'),
+        shape('body', 'M371 146Q528 134 742 152L601 159L391 156Z'),
+        shape('body', 'M787 168L957 161L1000 168L925 174Z'),
+        shape('probe', 'M0 195L31 193'),
+    ])
+    plan_half = ''.join([
+        shape('body', 'M769 38L938 158L1000 151L941 23Z'),
+        shape('body', 'M474 69L598 295Q603 300 613 300H665L657 57Z'),
+        shape('body', 'M320 37L515 102L664 73L685 31Z'),
+        lines((515, 109, 612, 285), (638, 94, 642, 298), (640, 210, 662, 210),
+              (828, 67, 965, 153)),
+        shape('dash', f'M515 102L886 {folded}H943L657 60'),
+        shape('intake', 'M894 3H981V35H896Z'),
+        shape('hull', 'M29 0Q106 30 210 34H348L366 51L862 48L946 39V0'),
+        shape('intake', 'M320 35L353 52H366L339 35Z'),
+        lines((138, 0, 138, 30), (290, 0, 290, 34), (411, 30, 878, 30),
+              (734, 0, 734, 49), (914, 4, 914, 42)),
+    ])
+    plan = ''.join([
+        pair(plan_half, 'y'),
+        shape('body', 'M632 0L894 -6L958 0L894 6Z'),
+        shape('glass', 'M151 0Q166 -27 221 -28L266 -25V25L221 28Q166 27 151 0Z'),
+        lines((151, 0, 266, 0), (224, -27, 224, 27)),
+        shape('probe', 'M0 0H29'),
+    ])
+    front_half = ''.join([
+        shape('gear', 'M30 211L64 279L55 198'),
+        shape('tyre', 'M55 300V264Q64 249 73 264V300Z'),
+        shape('body', 'M22 148L155 160L300 165L300 171L115 174L53 185L25 202Z'),
+        shape('hull', 'M0 127L58 143L55 210Q43 231 0 231'),
+        shape('intake', 'M32 151L55 154L53 199L32 207Z'),
+    ])
+    front = ''.join([
+        shape('body', 'M-6 126L-2 0H2L6 126Z'),
+        pair(front_half, 'x'),
+        shape('glass', 'M-29 149L-24 119Q0 96 24 119L29 149Z'),
+        lines((0, 109, 0, 149)),
+        '<ellipse class="body" cy="182" rx="31" ry="37"/>',
+        shape('gear', 'M0 230V287'),
+        pair(shape('tyre', 'M2 300V275Q8 264 14 275V300Z'), 'x'),
+    ])
+    return dict(views('Су-24', 22.53, span, 6.19, side, plan, front), approx='≈ ')
+
+
 def at(content, x, y):
     return f'<g transform="translate({x} {y})">{content}</g>'
 
 
-planes = [f16_views(), su25_views(), mig29_views(), su27_views()]
-x, out = 3.5, []
-for p in planes:
-    middle = x + p['length'] / 2
-    out += [at(p['side'], x, 8), at(p['top'], x, 19.5), at(p['front'], middle, 36),
-            f'<path class="dim" d="M{x} 8.8H{x + p["length"]}M{x} 8.5V9.1M{x + p["length"]} 8.5V9.1"/>',
-            f'<text x="{middle}" y="10.2">{p["name"]}: {str(p["length"]).replace(".", ",")} м</text>']
-    x += p['length'] + 2.2
-width = x
-person = '<g class="person"><circle cy="-1.65" r=".15"/><path d="M0-1.47c.3 0 .32.15.32.35v.5h-.1V0h-.44v-.62h-.1v-.5c0-.2.02-.35.32-.35z"/></g>'
-out += [f'<path class="ground" d="M0 8H{width}M0 36H{width}"/>', at(person, 1.3, 8), at(person, 1.3, 36), '<text class="small" x="1.3" y="9.1">1,8 м</text>']
+PERSON = '<g class="person"><circle cy="-1.65" r=".15"/><path d="M0-1.47c.3 0 .32.15.32.35v.5h-.1V0h-.44v-.62h-.1v-.5c0-.2.02-.35.32-.35z"/></g>'
+WIDTH = 58
+
+
+def sheet(planes):
+    """One row of aircraft: side, top and front views. All sheets have the same width, so the scale is the same."""
+    x, out = 3.5, []
+    for p in planes:
+        middle = x + p['length'] / 2
+        out += [at(p['side'], x, 8), at(p['top'], x, 20.1), at(p['front'], middle, 36),
+                f'<path class="dim" d="M{x} 8.8H{x + p["length"]}M{x} 8.5V9.1M{x + p["length"]} 8.5V9.1"/>',
+                f'<text x="{middle}" y="10.2">{p["name"]}: {p.get("approx", "")}{str(p["length"]).replace(".", ",")} м</text>']
+        x += p['length'] + 2.2
+    names = ', '.join(p['name'] for p in planes)
+    return (f'<svg viewBox="0 .5 {WIDTH} 36.500" role="img" aria-label="{names} в одному масштабі"><rect y=".5" width="{WIDTH}" height="36.500" fill="url(#g)"/>'
+            f'<path class="ground" d="M0 8H{WIDTH}M0 36H{WIDTH}"/>{at(PERSON, 1.3, 8)}{at(PERSON, 1.3, 36)}<text class="small" x="1.3" y="9.1">1,8 м</text>'
+            f'{"".join(out)}</svg>')
+
+
+sheets = sheet([f16_views(), su25_views(), mig29_views()]) + sheet([su27_views(), su24_views()])
 
 css = f16.css.replace('font-size:.62px', 'font-size:1px').replace('font-size:.45px', 'font-size:.75px') + '''
 svg path,svg circle,svg ellipse{vector-effect:non-scaling-stroke}
 .body,.hull,.glass,.intake,.tyre,.hub{stroke-width:1}svg rect{vector-effect:non-scaling-stroke}.panel{stroke-width:.7}.probe{stroke-width:1.5}.gear{stroke-width:3}
-.dim,.ground{stroke-width:1.2}#g path{stroke-width:1}ellipse.body,circle.body{fill:#8d96a0}.note{margin:12px 0 0;font-size:.85rem;max-width:1100px}a{color:#b8923e}'''
+.dim,.ground{stroke-width:1.2}svg #g path{stroke-width:.04;vector-effect:none}ellipse.body,circle.body{fill:#8d96a0}.dash{fill:none;stroke:#e6e3dc;stroke-width:1;stroke-dasharray:6 5}svg{margin-bottom:16px;max-height:none}.note{margin:12px 0 0;font-size:.85rem;max-width:1100px}a{color:#b8923e}'''
 page = f'''<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Проба: чотири літаки</title><style>{css}</style>
-<h1>F-16A, Су-25, МіГ-29 і Су-27 в одному масштабі</h1><p>Проба. Клітинка: 1 м.</p>
-<svg viewBox="0 -.2 {width} 36.8" role="img" aria-label="Чотири літаки в одному масштабі">
-<defs><pattern id="g" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1"/></pattern></defs>
-<rect y="-.2" width="{width}" height="36.8" fill="url(#g)"/>{''.join(out)}</svg>
-<p class="note">Креслення є нашою спрощеною інтерпретацією за матеріалами з відкритого доступу. Це не технічна документація: частина деталей і розмірів приблизна.
-Сайт не пов'язаний із виробниками літаків.<br>
-Основа контурів, спрощено й перемальовано: F-16A – <a href="https://webarchive.library.unt.edu/eot2008/20080917103911/http://www.dfrc.nasa.gov/gallery/Graphics/F-16A/index.html">NASA</a>, суспільне надбання;
-МіГ-29 і Су-25 – Kaboldy (<a href="https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-29_3-view.svg">МіГ-29</a>, <a href="https://commons.wikimedia.org/wiki/File:Suchoi_Su-25.svg">Су-25</a>), <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, наші контури МіГ-29 і Су-25 доступні за тією самою ліцензією;
-Су-27 – <a href="https://commons.wikimedia.org/wiki/File:Sukhoi_Su-27_3-view_line_drawing.svg">Malyszkz</a> за кресленням Армії США, суспільне надбання.</p></html>'''
-Path(__file__).with_name('compare.html').write_text(page, encoding='utf-8')
+<title>Проба: п'ять літаків</title><style>{css}</style>
+<h1>П'ять літаків в одному масштабі</h1><p>Проба. Клітинка: 1 м. Штрихом показано складене крило Су-24.</p>
+<svg width="0" height="0" style="position:absolute"><defs><pattern id="g" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1"/></pattern></defs></svg>
+{sheets}
+<p class="note"><a href="credits.html">Джерела та авторські права</a> · Спрощені ілюстрації для порівняння. Частина деталей приблизна.<br>
+F-16A — спрощено за <a href="credits.html#f16">кресленням Марека Цела</a> (CC0).<br>
+Власні схеми за довідковими габаритами —
+<a href="credits.html#mig29">МіГ-29</a> та <a href="credits.html#su24">Су-24</a>.<br>
+Су-25 — адаптація <a href="https://commons.wikimedia.org/wiki/File:Suchoi_Su-25.svg">креслення Kaboldy</a>
+за <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
+Су-27 — <a href="credits.html#su27">Malyszkz за кресленням Армії США</a>.</p></html>'''
+if __name__ == '__main__':
+    Path(__file__).with_name('compare.html').write_text(page, encoding='utf-8')

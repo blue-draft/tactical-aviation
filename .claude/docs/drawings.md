@@ -1,23 +1,34 @@
 # Reference drawings
 
-Checked on 2026-12-24. We trace our own simplified outlines; these are only references. Every published drawing names its reference, author and license.
+## Source policy
+
+Prefer CC0, verified public domain or explicitly permitted NASA material. Next use CC BY or CC BY-SA with documented provenance. If provenance is unclear, draw independently using published dimensions. Web research is text-only. Distinguish photo descriptions from visual inspection. Use local user-supplied, freely licensed photos for visual checks when available. Credit every reference, including photos.
+
+For each asset record title, author, original URL, license and link, date reviewed and changes. Keep the public credits in [trial/credits.html](../../trial/credits.html) with links from each trial. Distinguish candidates from sources actually used. Preserve credit and changes, and share adaptations of CC BY-SA 3.0 works under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Check third-party rights under the [NASA guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/). US federal public domain status is territorial.
+
+## Review on 2026-12-27
+
+Step 1.1 replaced all three views of MiG-29 and Su-24 with original schematic paths. The F-16A was first replaced the same way, but the shape was wrong (swept trailing edges), so with the user's permission it was redrawn from a CC0 drawing. See [credits](../../trial/credits.html) for dimensional sources, authors and license links. Only text metadata was reviewed for the six photographs. No photos were copied or traced. Detail proportions are approximate and still need visual verification in 1.5. The Su-25 and Su-27 drawings are unchanged.
+
+### Superseded references retained for provenance
+
+These notes concern earlier trial files only. Do not republish old exports as the new drawings.
+
+- F-16A. The [archived Dryden page](https://webarchive.library.unt.edu/eot2008/20080917103911/http://www.dfrc.nasa.gov/gallery/Graphics/F-16A/index.html) lists "F-16A 3-View line art", Feb 1998, EG-0034-01, and the EPS header names NASA Dryden. NASA now shows the same number under [F-16 AFTI](https://www.nasa.gov/image-article/f-16-afti/). No explicit license was seen next to the file. It was replaced by [Marek Cel's F-16A three-view](https://commons.wikimedia.org/wiki/File:Lockheed_F-16A_Fighting_Falcon_3-view_line_drawing.svg) ([CC0](https://creativecommons.org/publicdomain/zero/1.0/)).
+- MiG-29. Kaboldy also cites Airwar. The relationship to the cited drawing could not be established. The [Army alternative](https://commons.wikimedia.org/wiki/File:Mikoyan_MiG-29_3-view_line_drawing.png) also has a historical usage warning.
+- Su-24. Both Goebel silhouettes are public domain. The [additional Army drawing](https://commons.wikimedia.org/wiki/File:Sukhoi_Su-24_3-view_line_drawing.png) carries an old usage warning. Individual contributions could not be reliably separated, so the entire set was replaced.
+
+## Drawing notes
 
 | Aircraft | Reference | License | Notes |
 |---|---|---|---|
-| F-16A | NASA Dryden EG-0034-01 (UNT web archive, `dfrc.nasa.gov/gallery/Graphics/F-16A`) | public domain | Excellent, gear down. Traced in `trial/f16.py`. |
-| MiG-29 | Commons `Mikoyan MiG-29 3-view.svg`, Kaboldy, own work | CC BY-SA 3.0 / GFDL | Excellent; length, span and height agree with the published 17.32, 11.36 and 4.73 m. Gear shown only as wheel circles and a ground line. Traced in `trial/compare.py`. |
+| F-16A | Commons [Lockheed F-16A Fighting Falcon 3-view line drawing.svg](https://commons.wikimedia.org/wiki/File:Lockheed_F-16A_Fighting_Falcon_3-view_line_drawing.svg), Marek Cel, own work, 2019 | CC0 1.0 | Redrawn with simplification in `trial/f16.py`, shared by both trials. One uniform scale from the length 15.02 m; height 5.09 m ([Pima museum](https://pimaair.org/museum-aircraft/general-dynamics-f-16a_1), an F-16A). Span comes out 9.84 m, the museum gives 10.0 m, other sources 9.45 m. Wheels were raised to the published height; struts are approximate. |
+| MiG-29 | Polish Air Force Museum, exhibit 4109 | Original schematic | 17.32 × 11.36 × 4.73 m. Gear down. |
 | Su-25 | Commons `Suchoi Su-25.svg`, Kaboldy, own work | CC BY-SA 3.0 | Excellent; the length sets the scale, span comes out 14.6 m (published 14.36). Drawn along the fuselage: the parked aircraft sits 5.5° nose up, and with that tilt the height is 4.64 m (published 4.80). Traced in `trial/compare.py`. |
 | Su-27 | Commons `Sukhoi Su-27 3-view line drawing.svg`, Malyszkz, after a US Army drawing | public domain (PD-USGov-Military-Army) | Good, but the "top" view is from below and the front view is stretched vertically. Traced in `trial/compare.py`; gear, canopy and fins in the top view are approximate. |
-| Su-24 | Commons `Sukhoi Su-24 3-view line drawing.png`, US Army | public domain | Only 574×385, seen from below, no gear. The weakest one; look for a second reference. |
-| Mirage 2000C | Commons `Dassault Mirage 2000C 3-view line drawing.gif`, Henrickson | GFDL / CC BY-SA 3.0 as uploaded | Retraced from airwar.ru, so the right to license it is doubtful. Do not trace it; find another reference or work from free photos and published dimensions. |
-| Rafale | Commons `Dassault Rafale 3-view line drawing.svg`, Kaboldy, own work | CC BY-SA 3.0 | Not traced yet. |
-| Gripen | Commons `Saab JAS 39 Gripen 3-view.svg` | check on the file page | Not traced yet. |
+| Su-24 | Hindustan comparative table and International Directory of Military Aircraft 1996–97 | Original schematic | Su-24M proxy. Approximate length 22.53 m and height 6.19 m. Spans 17.64 and 10.37 m. Resolve differing length conventions and heights in step 1.5. |
+| Mirage 2000C | Commons [Dassault Mirage 2000C 3-view line drawing.gif](https://commons.wikimedia.org/wiki/File:Dassault_Mirage_2000C_3-view_line_drawing.gif), Henrickson | GFDL / CC BY-SA 3.0 as uploaded | Retraced from airwar.ru, so the right to license it is doubtful. Exclude this tracing. Draw independently from free photos and published dimensions. |
+| Rafale B | Commons [Dassault Rafale 3-view line drawing.svg](https://commons.wikimedia.org/wiki/File:Dassault_Rafale_3-view_line_drawing.svg), Kaboldy, own work | CC BY-SA 3.0 | Not traced yet. |
+| Gripen | Commons [Saab JAS 39 Gripen 3-view.svg](https://commons.wikimedia.org/wiki/File:Saab_JAS_39_Gripen_3-view.svg), Kaboldy | CC BY-SA 3.0 / GFDL | Unused. The underlying source field contains a placeholder. Verify before tracing. |
 
-- An outline traced from a CC BY-SA drawing is a derivative: publish it under CC BY-SA with credit.
-- The NASA archive has dozens of US aircraft (F-4, F-5A, F-14A, F-15A, F-18A, F-100, F-104, F-86F, P-51D and more) in public domain, useful for the later history part.
 - Commons limits automated requests: one at a time, with a pause.
-
-## Open questions about the F-16
-
-- Span: the drawing gives about 9.4 m, published 9.96 m; probably the published value includes wingtip missiles.
-- Height: the drawing gives about 5.3 m, published about 4.9 m; probably the gear is drawn too long.
