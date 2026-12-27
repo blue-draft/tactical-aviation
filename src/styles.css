@@ -235,6 +235,7 @@ main {
   /* Пікселів на метр; ціле число, щоб лінії сітки були чіткі. */
   --m: max(14px, round(down, min(100cqw - 32px, 1168px) / 58, 1px));
   position: relative;
+  max-width: calc(var(--m) * 58);
   margin-top: 16px;
 }
 
@@ -368,6 +369,66 @@ main {
 
 .sheets h2 {
   margin: 32px 0 16px;
+}
+
+/* Тримається під верхньою панеллю, доки на екрані шкала. */
+.toolbar {
+  position: sticky;
+  z-index: 1;
+  top: 56px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 0 -16px;
+  padding: 12px 16px;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.toolbar input {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 1rem;
+  text-overflow: ellipsis;
+}
+
+.filters {
+  display: flex;
+  flex: 1 0 100%;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.filter-group {
+  display: flex;
+  gap: 8px;
+}
+
+.toolbar .button {
+  flex: none;
+  white-space: nowrap;
+}
+
+.toolbar .button[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--brass) 25%, var(--panel));
+}
+
+.empty {
+  padding: 48px 0;
+  text-align: center;
+}
+
+.plane-text .ukraine-mark {
+  margin-left: 6px;
+  color: light-dark(#0057b8, #ffd700);
 }
 
 .timeline-scroll {
@@ -529,5 +590,12 @@ main {
   .dialog-body header button {
     width: 44px;
     height: 44px;
+  }
+
+  /* Фільтри в один рядок, гортаються вбік. */
+  .filters {
+    flex: 0 0 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
   }
 }

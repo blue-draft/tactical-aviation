@@ -1,3 +1,5 @@
+import type { Role } from './data/schema'
+
 export const langs = ['uk', 'en'] as const
 export type Lang = (typeof langs)[number]
 
@@ -6,6 +8,17 @@ export interface Messages {
   title: string
   lead: string
   inProgress: string
+  search: string
+  searchPlaceholder: string
+  shown: (n: number, total: number) => string
+  roleFilter: string
+  roles: Record<Role, { one: string; many: string }>
+  ukraineNow: string
+  ukraineNowTitle: string
+  /** Позначка біля назви літака. */
+  inUkraine: string
+  nothingFound: string
+  showAll: string
   timeline: string
   /** Пояснення під шкалою. */
   timelineNote: string
@@ -29,6 +42,22 @@ export const messages: Record<Lang, Messages> = {
     title: 'Тактична авіація',
     lead: 'Літаки в одному масштабі',
     inProgress: 'Сайт у розробці.',
+    search: 'Пошук літака',
+    searchPlaceholder: 'Назва, виробник, країна або рік',
+    shown: (n, total) => `Показано ${n} з ${total}`,
+    roleFilter: 'Тип літака',
+    roles: {
+      fighter: { one: 'винищувач', many: 'Винищувачі' },
+      multirole: { one: 'багатоцільовий винищувач', many: 'Багатоцільові' },
+      attack: { one: 'штурмовик', many: 'Штурмовики' },
+      bomber: { one: 'фронтовий бомбардувальник', many: 'Бомбардувальники' },
+    },
+    ukraineNow: 'Зараз в Україні',
+    ukraineNowTitle:
+      'Типи на озброєнні України за відкритими джерелами. Модифікація може відрізнятися від намальованої.',
+    inUkraine: 'Тип на озброєнні України',
+    nothingFound: 'Такого літака тут немає.',
+    showAll: 'Показати всі',
     timeline: 'Літаки за роками',
     timelineNote:
       'Ніс літака стоїть на році першого польоту. Тонка смуга: випробування, товста: служба, стрілка: служить досі. Клітинка: 1 м, людина: 1,8 м.',
@@ -51,6 +80,22 @@ export const messages: Record<Lang, Messages> = {
     title: 'Tactical Aviation',
     lead: 'Aircraft at one scale',
     inProgress: 'The site is under construction.',
+    search: 'Search aircraft',
+    searchPlaceholder: 'Name, manufacturer, country or year',
+    shown: (n, total) => `Showing ${n} of ${total}`,
+    roleFilter: 'Aircraft type',
+    roles: {
+      fighter: { one: 'fighter', many: 'Fighters' },
+      multirole: { one: 'multirole fighter', many: 'Multirole' },
+      attack: { one: 'attack aircraft', many: 'Attack aircraft' },
+      bomber: { one: 'tactical bomber', many: 'Bombers' },
+    },
+    ukraineNow: 'In Ukraine now',
+    ukraineNowTitle:
+      'Types in service with Ukraine according to public sources. The variant may differ from the one drawn.',
+    inUkraine: 'Type in service with Ukraine',
+    nothingFound: 'No such aircraft here.',
+    showAll: 'Show all',
     timeline: 'Aircraft by year',
     timelineNote:
       'The nose of each aircraft is at the year of its first flight. Thin bar: trials, thick bar: service, arrow: still in service. Grid square: 1 m, person: 1.8 m.',

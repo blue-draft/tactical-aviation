@@ -8,6 +8,7 @@ const httpUrl = z.url({ protocol: /^https?$/ })
 const year = z.number().int().min(1935).max(2100)
 
 export const roles = ['fighter', 'multirole', 'attack', 'bomber'] as const
+export type Role = (typeof roles)[number]
 
 /** Поля, які можна позначити як приблизні; на сайті біля них стоїть «≈». */
 export const approximable = [

@@ -1,8 +1,10 @@
 import type { CSSProperties } from 'react'
+import { aircraft } from '../data'
 import type { Aircraft, ApproximableField } from '../data/schema'
 import { drawings } from '../drawings'
 import { useLang } from '../i18n'
 import { Person } from './Person'
+import { Tryzub } from './Tryzub'
 
 export interface YearRange {
   from: number
@@ -16,8 +18,10 @@ const MIN_WIDTH = 912
 const LABEL_WIDTH = 260
 /** Місце перед носом для людини, метри. */
 const PERSON_ROOM = 2
+/** Висота силуетів за найвищим літаком; не залежить від пошуку. */
+const TALL = Math.ceil(Math.max(...aircraft.map((a) => a.height)))
 
-function Row({ plane, range, tall }: { plane: Aircraft; range: YearRange; tall: number }) {
+function Row({ plane, range }: { plane: Aircraft; range: YearRange }) {
   const { lang, t } = useLang()
   const share = (year: number) => (year - range.from) / (range.to - range.from)
   const start = share(plane.firstFlight)
@@ -41,13 +45,20 @@ function Row({ plane, range, tall }: { plane: Aircraft; range: YearRange; tall: 
       }
     >
       <div className={labelLeft ? 'plane label-left' : 'plane'}>
-        <svg className="silhouette" viewBox={`${-lead} ${-tall} ${width} ${tall}`} aria-hidden="true">
+        <svg className="silhouette" viewBox={`${-lead} ${-TALL} ${width} ${TALL}`} aria-hidden="true">
           <Person x={-lead + 0.6} y={0} />
           {drawings[plane.id]!.side}
         </svg>
         <div className="plane-text">
-          <b>{plane.name[lang]}</b>
-          <span>{plane.countries.map((code) => t.countries[code] ?? code).join(', ')}</span>
+          <b>
+            {plane.name[lang]}
+            {plane.ukraine && (
+              <span className="ukraine-mark" role="img" aria-label={t.inUkraine} title={t.inUkraine}>
+                <Tryzub />
+              </span>
+            )}
+          </b>
+          <span>{plane.countries.map((code) => t.countries[code] ?? code).join(', ')}, {t.roles[plane.role].one}</span>
           <span>
             {t.firstFlight(mark('firstFlight') + plane.firstFlight)}
             {', '}
@@ -67,11 +78,10 @@ export function Timeline({ planes, range }: { planes: Aircraft[]; range: YearRan
   const decades: number[] = []
   for (let y = Math.ceil(range.from / 10) * 10; y <= range.to; y += 10) decades.push(y)
   const left = (y: number) => `${((y - range.from) / (range.to - range.from)) * 100}%`
-  const tall = Math.ceil(Math.max(...planes.map((p) => p.height)))
 
   return (
     <div className="timeline-scroll">
-      <div className="timeline" style={{ '--tall': tall } as CSSProperties}>
+      <div className="timeline" style={{ '--tall': TALL } as CSSProperties}>
         <div className="axis-years" aria-hidden="true">
           {decades.map((y) => (
             <span key={y} style={{ left: left(y) }}>
@@ -86,7 +96,7 @@ export function Timeline({ planes, range }: { planes: Aircraft[]; range: YearRan
         </div>
         <ul className="plane-rows" aria-label={t.timeline}>
           {planes.map((plane) => (
-            <Row key={plane.id} plane={plane} range={range} tall={tall} />
+            <Row key={plane.id} plane={plane} range={range} />
           ))}
         </ul>
       </div>
