@@ -1,3 +1,4 @@
+import { MAX_COMPARED } from '../compare'
 import type { Aircraft } from '../data/schema'
 import { facts } from '../facts'
 import { useLang } from '../i18n'
@@ -9,13 +10,34 @@ import { ThreeViews } from './ThreeViews'
 import { Zoom } from './Zoom'
 
 /** Картка літака. */
-export function AircraftDialog({ plane, onClose }: { plane: Aircraft; onClose: () => void }) {
+export function AircraftDialog(props: {
+  plane: Aircraft
+  compared: boolean
+  /** Уже обрано найбільшу кількість літаків. */
+  compareFull: boolean
+  onToggleCompare: () => void
+  onClose: () => void
+}) {
+  const { plane, compared, compareFull, onToggleCompare, onClose } = props
   const { lang, t } = useLang()
   return (
     <Modal title={plane.name[lang]} onClose={onClose}>
       <Zoom>{(scale) => <ThreeViews plane={plane} scale={scale} />}</Zoom>
       <p className="muted small-note">{t.gridNote}</p>
       <p>{plane.description[lang]}</p>
+
+      <button
+        type="button"
+        className="button compare-toggle"
+        disabled={compareFull && !compared}
+        onClick={onToggleCompare}
+      >
+        {compared
+          ? t.removeFromCompare
+          : compareFull
+            ? t.compareFull(MAX_COMPARED)
+            : t.addToCompare}
+      </button>
 
       <h3>{t.photosTitle}</h3>
       <Photos photos={plane.photos} />

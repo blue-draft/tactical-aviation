@@ -3,11 +3,14 @@ import { messages, type FactKey, type Lang } from './messages'
 
 const KMH_TO_MS = 3.6
 
+/** Українською чотиризначні числа пишуть без пробілу: 7070, але 16 055. */
+export const formatNumber = (n: number, lang: Lang) =>
+  n.toLocaleString(lang, { useGrouping: lang === 'en' || n >= 10_000 })
+
 /** Рядки таблиці характеристик, готові до показу; порожні поля пропущено. */
 export function facts(a: Aircraft, lang: Lang): { key: FactKey; value: string }[] {
   const t = messages[lang]
-  // Українською чотиризначні числа пишуть без пробілу: 7070, але 16 055.
-  const number = (n: number) => n.toLocaleString(lang, { useGrouping: lang === 'en' || n >= 10_000 })
+  const number = (n: number) => formatNumber(n, lang)
   const mark = (field: ApproximableField) => (a.approximate.includes(field) ? '≈' : '')
   const names = (codes: string[]) => codes.map((code) => t.countries[code] ?? code).join(', ')
   const measured = (field: ApproximableField & keyof Aircraft, unit: string) => {

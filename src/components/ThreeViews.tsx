@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react'
 import type { Aircraft, ApproximableField } from '../data/schema'
 import { drawings } from '../drawings'
 import { useLang } from '../i18n'
+import { Mesh } from './Mesh'
 import { Person } from './Person'
 
 const MARGIN = 20
@@ -53,9 +54,7 @@ export function ThreeViews({ plane, scale }: { plane: Aircraft; scale: number })
   const y1 = Math.ceil(axis + span / 2 + 1)
   const aspect = (x1 - x0) / (y1 - y0)
   // Сітка виходить за межі креслення, щоб заповнити вікно іншої форми.
-  let mesh = ''
-  for (let x = x0 - MARGIN; x <= x1 + MARGIN; x++) mesh += `M${x} ${y0 - MARGIN}V${y1 + MARGIN}`
-  for (let y = y0 - MARGIN; y <= y1 + MARGIN; y++) mesh += `M${x0 - MARGIN} ${y}H${x1 + MARGIN}`
+  const mesh = { x0: x0 - MARGIN, x1: x1 + MARGIN, y0: y0 - MARGIN, y1: y1 + MARGIN }
 
   return (
     <svg
@@ -76,7 +75,7 @@ export function ThreeViews({ plane, scale }: { plane: Aircraft; scale: number })
         size('height', height),
       )}`}
     >
-      <path className="mesh" d={mesh} />
+      <Mesh {...mesh} />
       <path className="ground" d={`M${x0 - MARGIN} 0H${x1 + MARGIN}`} />
       <Person x={-probe - 1.5} y={0} />
       {side}

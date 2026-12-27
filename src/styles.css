@@ -754,6 +754,179 @@ h3 {
   content: '';
 }
 
+.compare-toggle {
+  margin-top: 20px;
+}
+
+.compare-bar {
+  position: sticky;
+  z-index: 2;
+  bottom: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.compare-bar ul {
+  display: flex;
+  flex: 1 1 280px;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 0;
+  padding: 0;
+  color: var(--ink);
+  list-style: none;
+}
+
+.compare-bar li button {
+  padding: 4px 6px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.compare-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 16px;
+}
+
+.compare-controls .button[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--brass) 25%, var(--panel));
+}
+
+/* Клітинки однакової ширини, а аркуші однакових меж: масштаб спільний. */
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.compare-grid figure {
+  margin: 0;
+}
+
+.compare-grid figcaption {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.compare-sheet {
+  box-sizing: border-box;
+  width: 100%;
+  max-height: 75dvh;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--sheet);
+}
+
+.tint-0 {
+  --tint: light-dark(#1f6fd6, #5aa2ff);
+}
+
+.tint-1 {
+  --tint: light-dark(#d0660a, #ff9d42);
+}
+
+.tint-2 {
+  --tint: light-dark(#0b8a68, #35d0a5);
+}
+
+.tint-3 {
+  --tint: light-dark(#b8338a, #f277c2);
+}
+
+/* Два шари: спершу суцільні напівпрозорі плями, над ними контури всіх літаків. */
+.tint-fill {
+  opacity: 0.28;
+}
+
+.tint-fill :is(path, circle, ellipse) {
+  stroke: none;
+}
+
+.tint-fill :is(.body, .hull, .glass, .intake, .tyre, .hub) {
+  fill: var(--tint);
+}
+
+.tint-line :is(path, circle, ellipse) {
+  fill: none;
+  stroke: none;
+}
+
+.tint-line .body.dark {
+  fill: none;
+}
+
+.tint-line :is(.body, .hull, .glass, .tyre, .probe, .dash) {
+  stroke: var(--tint);
+  stroke-width: 1.4;
+}
+
+.compare-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin: 12px 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+  list-style: none;
+}
+
+.compare-legend li::before {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+  border-radius: 3px;
+  background: var(--tint);
+  vertical-align: -1px;
+  content: '';
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin-top: 8px;
+}
+
+table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+th,
+td {
+  padding: 7px 16px 7px 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: baseline;
+}
+
+tbody th {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+td small {
+  display: block;
+  color: var(--muted);
+}
+
 /* Телефон. Межа та сама, що й NARROW у media.ts. */
 @media (max-width: 700px) {
   .modal {
@@ -771,6 +944,29 @@ h3 {
   .dialog-body header button {
     width: 44px;
     height: 44px;
+  }
+
+  .compare-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Таблиця гортається вбік, назви рядків лишаються на місці. */
+  table {
+    min-width: 0;
+    font-size: 0.85rem;
+  }
+
+  th,
+  td {
+    min-width: 120px;
+    padding-right: 10px;
+  }
+
+  :is(tbody th, thead td) {
+    position: sticky;
+    left: 0;
+    min-width: 92px;
+    background: var(--bg);
   }
 
   /* Фільтри в один рядок, гортаються вбік. */

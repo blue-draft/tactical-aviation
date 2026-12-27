@@ -1,9 +1,12 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { AircraftDialog } from './components/AircraftDialog'
+import { CompareBar } from './components/CompareBar'
+import { CompareDialog } from './components/CompareDialog'
 import { LangMenu } from './components/LangMenu'
 import { Modal } from './components/Modal'
 import { Timeline } from './components/Timeline'
 import { Toolbar } from './components/Toolbar'
+import { MAX_COMPARED } from './compare'
 import { aircraft } from './data'
 import { initialLang, LangContext, saveLang } from './i18n'
 import { messages, type Lang } from './messages'
@@ -22,8 +25,11 @@ export function App() {
   const [showNote, setShowNote] = useState(false)
   const [filters, setFilters] = useState(noFilters)
   const [selectedId, setSelectedId] = useState<string>()
+  const [comparedIds, setComparedIds] = useState<string[]>([])
+  const [showCompare, setShowCompare] = useState(false)
   const t = messages[lang]
   const selected = aircraft.find((a) => a.id === selectedId)
+  const compared = comparedIds.map((id) => aircraft.find((a) => a.id === id)!)
   const visible = filterAircraft(aircraft, filters)
 
   useEffect(() => {
@@ -39,6 +45,12 @@ export function App() {
     const hidden = bar.getBoundingClientRect().bottom - list.getBoundingClientRect().top
     if (hidden > 1) window.scrollBy({ top: -hidden, behavior: 'instant' })
   }, [filters])
+
+  const toggleCompared = (id: string) =>
+    setComparedIds((ids) => {
+      if (ids.includes(id)) return ids.filter((other) => other !== id)
+      return ids.length < MAX_COMPARED ? [...ids, id] : ids
+    })
 
   const changeLang = (next: Lang) => {
     saveLang(next)
@@ -80,9 +92,29 @@ export function App() {
             </div>
             <p className="muted">{t.timelineNote}</p>
           </div>
+          {compared.length > 0 && (
+            <CompareBar
+              planes={compared}
+              onRemove={toggleCompared}
+              onClear={() => setComparedIds([])}
+              onCompare={() => setShowCompare(true)}
+            />
+          )}
         </main>
       </div>
-      {selected && <AircraftDialog plane={selected} onClose={() => setSelectedId(undefined)} />}
+      {selected && (
+        <AircraftDialog
+          plane={selected}
+          compared={comparedIds.includes(selected.id)}
+          compareFull={comparedIds.length >= MAX_COMPARED}
+          onToggleCompare={() => {
+            toggleCompared(selected.id)
+            setSelectedId(undefined)
+          }}
+          onClose={() => setSelectedId(undefined)}
+        />
+      )}
+      {showCompare && <CompareDialog planes={compared} onClose={() => setShowCompare(false)} />}
       {showNote && (
         <Modal title={t.aboutDrawings} onClose={() => setShowNote(false)}>
           {t.drawingsNote.map((text) => (

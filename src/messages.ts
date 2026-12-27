@@ -1,4 +1,5 @@
 import type { Aircraft, Role } from './data/schema'
+import type { View } from './drawings/drawing'
 
 export const langs = ['uk', 'en'] as const
 export type Lang = (typeof langs)[number]
@@ -67,6 +68,26 @@ export interface Messages {
   /** Пояснення під домовленостями. */
   ordersNote: string
   source: string
+  addToCompare: string
+  removeFromCompare: string
+  compareFull: (max: number) => string
+  comparison: string
+  compareTitle: string
+  addOneMore: string
+  clear: string
+  compare: (n: number) => string
+  remove: (name: string) => string
+  viewChoice: string
+  views: Record<View, string>
+  layoutChoice: string
+  sideBySide: string
+  overlay: string
+  /** Пояснення під кресленнями порівняння. */
+  compareHint: string
+  differenceNote: (name: string) => string
+  same: string
+  /** Знак відсотка разом із пробілом, якщо він потрібен. */
+  percent: string
   photosTitle: string
   photo: string
   photoChanges: string
@@ -159,6 +180,24 @@ export const messages: Record<Lang, Messages> = {
     order: (count, agreed, from, to) => `${ukPlanes(count)}. Домовленість: ${agreed}, поставки: ${span(from, to)}.`,
     ordersNote: 'Ці літаки ще не на службі в Україні. Строки можуть змінитися. Перевірено 27.12.2026.',
     source: 'Джерело',
+    addToCompare: 'Додати до порівняння',
+    removeFromCompare: 'Прибрати з порівняння',
+    compareFull: (max) => `Уже обрано ${max} літаки`,
+    comparison: 'Порівняння',
+    compareTitle: 'Порівняння літаків',
+    addOneMore: 'Додайте ще один літак',
+    clear: 'Очистити',
+    compare: (n) => `Порівняти (${n})`,
+    remove: (name) => `Прибрати ${name}`,
+    viewChoice: 'Вид',
+    views: { side: 'Збоку', front: 'Спереду', top: 'Зверху' },
+    layoutChoice: 'Розташування',
+    sideBySide: 'Поруч',
+    overlay: 'Накласти',
+    compareHint: 'Масштаб однаковий для всіх. Клітинка: 1 м. На видах збоку і спереду стоїть людина 1,8 м.',
+    differenceNote: (name) => `Дрібним: різниця з першим літаком, ${name}.`,
+    same: 'однаково',
+    percent: '\u00a0%',
     photosTitle: 'Фото',
     photo: 'Фото',
     photoChanges: 'зменшено й кадровано',
@@ -266,6 +305,24 @@ export const messages: Record<Lang, Messages> = {
       `${count} aircraft. Agreed: ${agreed}, deliveries: ${span(from, to)}.`,
     ordersNote: 'These aircraft are not yet in Ukrainian service. Dates may change. Checked 27 Dec 2026.',
     source: 'Source',
+    addToCompare: 'Add to comparison',
+    removeFromCompare: 'Remove from comparison',
+    compareFull: (max) => `${max} aircraft already selected`,
+    comparison: 'Comparison',
+    compareTitle: 'Aircraft comparison',
+    addOneMore: 'Add one more aircraft',
+    clear: 'Clear',
+    compare: (n) => `Compare (${n})`,
+    remove: (name) => `Remove ${name}`,
+    viewChoice: 'View',
+    views: { side: 'Side', front: 'Front', top: 'Top' },
+    layoutChoice: 'Layout',
+    sideBySide: 'Side by side',
+    overlay: 'Overlay',
+    compareHint: 'The scale is the same for all. Grid: 1 m. The person in the side and front views is 1.8 m tall.',
+    differenceNote: (name) => `Small print: difference from the first aircraft, ${name}.`,
+    same: 'same',
+    percent: '%',
     photosTitle: 'Photos',
     photo: 'Photo',
     photoChanges: 'resized and cropped',
