@@ -3,6 +3,8 @@ import { aircraftSchema } from './schema'
 
 const event = (year: number) => ({ year, text: { uk: 'Подія', en: 'Event' } })
 
+const variant = (name: string, more = {}) => ({ name: { uk: name, en: name }, text: { uk: 'Опис', en: 'Text' }, ...more })
+
 /** Вигаданий літак: перевіряємо правила, а не факти. */
 const valid = {
   id: 'test-1a',
@@ -26,6 +28,7 @@ const valid = {
   maxSpeed: 1500,
   description: { uk: 'Опис', en: 'Description' },
   history: [event(1965), event(1970), event(1975)],
+  variants: [variant('А', { drawn: true }), variant('Б')],
   ukraine: { from: 1992, source: 'https://example.com/' },
   drawing: { origin: 'own' },
   approximate: ['height'],
@@ -59,6 +62,7 @@ describe('схема літака', () => {
     ['Україна серед інших операторів', { operators: ['US', 'UA'] }, 'operators'],
     ['країна-оператор двічі', { operators: ['US', 'US'] }, 'operators'],
     ['події не за роками', { history: [event(1970), event(1965), event(1975)] }, 'history'],
+    ['не вказано, що намальовано', { variants: [variant('А'), variant('Б')] }, 'variants'],
     ['штанга не додає довжини', { lengthWithProbe: 20 }, 'lengthWithProbe'],
     ['складене крило ширше за розкладене', { spanSwept: 18 }, 'spanSwept'],
     ['висота в сантиметрах', { height: 600 }, 'height'],

@@ -649,6 +649,30 @@ h3 {
   margin: 0;
 }
 
+/* Описи довші за числа, тому колонок менше. */
+.variants {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+}
+
+.variants dt {
+  color: inherit;
+  font-weight: 600;
+}
+
+.variants small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.sources {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
 /* Події на вертикальній лінії, як роки на шкалі. */
 .history {
   max-width: 75ch;

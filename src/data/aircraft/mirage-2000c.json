@@ -86,6 +86,76 @@
         "uk": "Перші Mirage 2000-5F прибувають в Україну.",
         "en": "The first Mirage 2000-5Fs arrive in Ukraine."
       }
+    },
+    {
+      "year": 2026,
+      "text": {
+        "uk": "З’являється перше відео, на якому український Mirage 2000 скидає керовані бомби AASM Hammer.",
+        "en": "The first video appears of a Ukrainian Mirage 2000 dropping AASM Hammer guided bombs."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Mirage 2000C",
+        "en": "Mirage 2000C"
+      },
+      "text": {
+        "uk": "Перша серійна одномісна версія для протиповітряної оборони.",
+        "en": "The first production single-seat version, for air defence."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Mirage 2000B",
+        "en": "Mirage 2000B"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat trainer version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage 2000N",
+        "en": "Mirage 2000N"
+      },
+      "text": {
+        "uk": "Двомісна ударна версія, носій ядерної зброї. Знята зі служби 2018 року.",
+        "en": "Two-seat nuclear strike version. Retired in 2018."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage 2000D",
+        "en": "Mirage 2000D"
+      },
+      "text": {
+        "uk": "Ударна версія для звичайного озброєння, створена на основі 2000N.",
+        "en": "Conventional attack version developed from the 2000N."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage 2000-5F",
+        "en": "Mirage 2000-5F"
+      },
+      "text": {
+        "uk": "Глибоко оновлена версія з новим радаром і кабіною, на службі з 1997 року. Саме вона служить в Україні.",
+        "en": "A deeply upgraded version with a new radar and cockpit, in service from 1997. This is the one that serves in Ukraine."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage 2000-9",
+        "en": "Mirage 2000-9"
+      },
+      "text": {
+        "uk": "Експортна версія для ОАЕ.",
+        "en": "Export version for the UAE."
+      }
     }
   ],
   "ukraine": {
@@ -121,6 +191,14 @@
       "note": {
         "uk": "Роки, площа крила 41 м²",
         "en": "Years, wing area 41 m²"
+      }
+    },
+    {
+      "title": "Militarnyi: Mirage 2000, AASM Hammer",
+      "url": "https://militarnyi.com/en/news/ukraine-begins-using-mirage-2000-fighter-jets-for-airstrikes-on-russian-forces/",
+      "note": {
+        "uk": "AASM Hammer на українських Mirage 2000, лютий 2026",
+        "en": "AASM Hammer on Ukrainian Mirage 2000s, February 2026"
       }
     }
   ]

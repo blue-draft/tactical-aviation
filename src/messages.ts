@@ -58,6 +58,13 @@ export interface Messages {
   gridNote: string
   metres: (n: number) => string
   historyTitle: string
+  variantsTitle: string
+  /** Позначка намальованої модифікації. */
+  drawn: string
+  sourcesTitle: string
+  ownDrawing: string
+  adaptedDrawing: string
+  ukraineSource: string
   factsTitle: string
   facts: Record<FactKey, string>
   engineTypes: Record<Aircraft['engines']['type'], string>
@@ -129,6 +136,12 @@ export const messages: Record<Lang, Messages> = {
     gridNote: 'Клітинка: 1 м. Людина: 1,8 м. Знак ≈ означає приблизне значення.',
     metres: (n) => `${n.toLocaleString('uk')} м`,
     historyTitle: 'Історія',
+    variantsTitle: 'Основні модифікації',
+    drawn: 'на кресленні',
+    sourcesTitle: 'Джерела й авторські права',
+    ownDrawing: 'Креслення: власна схема за опублікованими габаритами, чужих креслень не обводили.',
+    adaptedDrawing: 'Креслення перемальовано за вільним джерелом:',
+    ukraineSource: 'служба в Україні',
     factsTitle: 'Характеристики',
     facts: {
       role: 'Тип',
@@ -220,6 +233,12 @@ export const messages: Record<Lang, Messages> = {
     gridNote: 'Grid square: 1 m. Person: 1.8 m. The sign ≈ marks an approximate value.',
     metres: (n) => `${n.toLocaleString('en')} m`,
     historyTitle: 'History',
+    variantsTitle: 'Main variants',
+    drawn: 'drawn here',
+    sourcesTitle: 'Sources and credits',
+    ownDrawing: 'Drawing: our own schematic based on published dimensions, not traced from other drawings.',
+    adaptedDrawing: 'Drawing adapted from a free source:',
+    ukraineSource: 'service in Ukraine',
     factsTitle: 'Characteristics',
     facts: {
       role: 'Type',

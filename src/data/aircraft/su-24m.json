@@ -90,8 +90,71 @@
     {
       "year": 2023,
       "text": {
-        "uk": "Українські Су-24М пристосовують до західних крилатих ракет Storm Shadow.",
-        "en": "Ukrainian Su-24Ms are adapted to carry Western Storm Shadow cruise missiles."
+        "uk": "Міністр оборони України показує Су-24 із британськими крилатими ракетами Storm Shadow. Пілони для них узяли зі списаних літаків Tornado.",
+        "en": "Ukraine’s defence minister shows a Su-24 with British Storm Shadow cruise missiles. Their pylons came from retired Tornado aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Су-24",
+        "en": "Su-24"
+      },
+      "text": {
+        "uk": "Перша серійна версія, 1971–1983.",
+        "en": "The first production version, 1971–1983."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-24М",
+        "en": "Su-24M"
+      },
+      "text": {
+        "uk": "Вдосконалена версія з дозаправленням у повітрі.",
+        "en": "Improved version with in-flight refuelling."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Су-24МК",
+        "en": "Su-24MK"
+      },
+      "text": {
+        "uk": "Експортна версія Су-24М.",
+        "en": "Export version of the Su-24M."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-24МР",
+        "en": "Su-24MR"
+      },
+      "text": {
+        "uk": "Розвідник із камерами й радаром бокового огляду, без гармати.",
+        "en": "Reconnaissance version with cameras and a side-looking radar, without the cannon."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-24МП",
+        "en": "Su-24MP"
+      },
+      "text": {
+        "uk": "Літак радіоелектронної розвідки.",
+        "en": "Electronic intelligence version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-24М2",
+        "en": "Su-24M2"
+      },
+      "text": {
+        "uk": "Російська модернізація Су-24М із новою навігацією.",
+        "en": "Russian upgrade of the Su-24M with a new navigation system."
       }
     }
   ],
@@ -130,6 +193,22 @@
       "note": {
         "uk": "Довжина 24,59 м, злітна маса; швидкість 2560 км/год",
         "en": "Length 24.59 m, maximum take-off mass; speed 2,560 km/h"
+      }
+    },
+    {
+      "title": "The Aviationist: Su-24, Storm Shadow",
+      "url": "https://theaviationist.com/2023/05/25/ukrainian-su-24-armed-with-storm-shadow",
+      "note": {
+        "uk": "Storm Shadow на українському Су-24, травень 2023",
+        "en": "Storm Shadow on a Ukrainian Su-24, May 2023"
+      }
+    },
+    {
+      "title": "Kyiv Post: Su-24M, Storm Shadow",
+      "url": "https://www.kyivpost.com/post/36968",
+      "note": {
+        "uk": "Пілони від Tornado GR4",
+        "en": "Pylons from the Tornado GR4"
       }
     }
   ]

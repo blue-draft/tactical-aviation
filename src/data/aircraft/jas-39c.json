@@ -89,6 +89,69 @@
       }
     }
   ],
+  "variants": [
+    {
+      "name": {
+        "uk": "JAS 39A",
+        "en": "JAS 39A"
+      },
+      "text": {
+        "uk": "Перша одномісна версія. Частину літаків перероблено на 39C.",
+        "en": "The first single-seat version. Some were upgraded to the 39C."
+      }
+    },
+    {
+      "name": {
+        "uk": "JAS 39B",
+        "en": "JAS 39B"
+      },
+      "text": {
+        "uk": "Двомісна версія 39A, довша на 0,66 м і без гармати.",
+        "en": "Two-seat version of the 39A, 0.66 m longer and without the cannon."
+      }
+    },
+    {
+      "name": {
+        "uk": "JAS 39C",
+        "en": "JAS 39C"
+      },
+      "text": {
+        "uk": "Одномісна версія, сумісна зі стандартами НАТО, з дозаправленням у повітрі.",
+        "en": "NATO-compatible single-seat version with in-flight refuelling."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "JAS 39D",
+        "en": "JAS 39D"
+      },
+      "text": {
+        "uk": "Двомісна версія 39C.",
+        "en": "Two-seat version of the 39C."
+      }
+    },
+    {
+      "name": {
+        "uk": "JAS 39E",
+        "en": "JAS 39E"
+      },
+      "text": {
+        "uk": "Нове покоління: потужніший двигун, радар AESA, більше пального. Замовили Швеція й Бразилія.",
+        "en": "The new generation: a more powerful engine, an AESA radar and more fuel. Ordered by Sweden and Brazil."
+      }
+    },
+    {
+      "name": {
+        "uk": "JAS 39F",
+        "en": "JAS 39F"
+      },
+      "text": {
+        "uk": "Двомісна версія 39E для Бразилії.",
+        "en": "Two-seat version of the 39E for Brazil."
+      }
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

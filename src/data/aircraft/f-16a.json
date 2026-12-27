@@ -88,6 +88,69 @@
       }
     }
   ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-16A",
+        "en": "F-16A"
+      },
+      "text": {
+        "uk": "Перша серійна одномісна версія.",
+        "en": "The first production single-seat version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-16B",
+        "en": "F-16B"
+      },
+      "text": {
+        "uk": "Двомісна версія F-16A.",
+        "en": "Two-seat version of the F-16A."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-16AM",
+        "en": "F-16AM"
+      },
+      "text": {
+        "uk": "F-16A після модернізації MLU з новішою електронікою. Такі літаки мали, зокрема, Данія й Нідерланди.",
+        "en": "An F-16A after the Mid-Life Update, with newer avionics. Operators included Denmark and the Netherlands."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-16C, F-16D",
+        "en": "F-16C, F-16D"
+      },
+      "text": {
+        "uk": "Одномісна й двомісна версії з 1984 року: новий радар і кабіна, робота за будь-якої погоди.",
+        "en": "Single-seat and two-seat versions from 1984: new radar and cockpit, all-weather capability."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-16E, F-16F",
+        "en": "F-16E, F-16F"
+      },
+      "text": {
+        "uk": "Версії для ОАЕ з новішим радаром і баками, що прилягають до фюзеляжу.",
+        "en": "Versions for the UAE with a newer radar and conformal fuel tanks."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-16V",
+        "en": "F-16V"
+      },
+      "text": {
+        "uk": "Сучасна версія, яку представили 2012 року, з радаром AESA.",
+        "en": "A modern version unveiled in 2012, with an AESA radar."
+      }
+    }
+  ],
   "ukraine": {
     "from": 2024,
     "source": "https://www.president.gov.ua/en/news/volodimir-zelenskij-ce-dijsno-realnist-realnist-u-nashomu-ne-92505"

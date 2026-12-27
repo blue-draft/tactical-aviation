@@ -2,6 +2,7 @@ import type { Aircraft } from '../data/schema'
 import { facts } from '../facts'
 import { useLang } from '../i18n'
 import { Modal } from './Modal'
+import { Sources } from './Sources'
 import { ThreeViews } from './ThreeViews'
 import { Zoom } from './Zoom'
 
@@ -33,6 +34,22 @@ export function AircraftDialog({ plane, onClose }: { plane: Aircraft; onClose: (
           </li>
         ))}
       </ol>
+
+      <h3>{t.variantsTitle}</h3>
+      <dl className="facts variants">
+        {plane.variants.map(({ name, text, drawn }) => (
+          <div key={name.en}>
+            <dt>
+              {name[lang]}
+              {drawn && <small>{t.drawn}</small>}
+            </dt>
+            <dd>{text[lang]}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <h3>{t.sourcesTitle}</h3>
+      <Sources plane={plane} />
     </Modal>
   )
 }

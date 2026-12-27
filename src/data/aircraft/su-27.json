@@ -82,8 +82,81 @@
     {
       "year": 2023,
       "text": {
-        "uk": "Стає відомо, що українські Су-27 навчилися нести західні керовані бомби.",
-        "en": "It becomes known that Ukrainian Su-27s have been adapted to carry Western guided bombs."
+        "uk": "На українських Су-27 уперше показують американські керовані планерувальні бомби JDAM-ER.",
+        "en": "Ukrainian Su-27s are first shown with American JDAM-ER guided glide bombs."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Су-27 (Су-27С)",
+        "en": "Su-27 (Su-27S)"
+      },
+      "text": {
+        "uk": "Перша серійна одномісна версія.",
+        "en": "The first production single-seat version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Су-27П",
+        "en": "Su-27P"
+      },
+      "text": {
+        "uk": "Версія для протиповітряної оборони, без озброєння для наземних цілей.",
+        "en": "Air defence version, without ground attack equipment."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-27УБ",
+        "en": "Su-27UB"
+      },
+      "text": {
+        "uk": "Двомісна навчально-бойова версія.",
+        "en": "Two-seat combat trainer."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-33",
+        "en": "Su-33"
+      },
+      "text": {
+        "uk": "Палубна версія зі складаним крилом, спершу Су-27К.",
+        "en": "Carrier version with folding wings, first called the Su-27K."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-30",
+        "en": "Su-30"
+      },
+      "text": {
+        "uk": "Двомісна версія, що виросла в окрему родину багатоцільових літаків.",
+        "en": "A two-seat version that grew into its own family of multirole aircraft."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-34",
+        "en": "Su-34"
+      },
+      "text": {
+        "uk": "Ударна версія, у якій екіпаж сидить поруч.",
+        "en": "Strike version with side-by-side seats."
+      }
+    },
+    {
+      "name": {
+        "uk": "J-11",
+        "en": "J-11"
+      },
+      "text": {
+        "uk": "Китайська версія на основі Су-27СК.",
+        "en": "Chinese version based on the Su-27SK."
       }
     }
   ],
@@ -125,6 +198,14 @@
       "note": {
         "uk": "Маси Су-27С, швидкість; служба з 1984 року",
         "en": "Su-27S masses, speed; in service from 1984"
+      }
+    },
+    {
+      "title": "The Aviationist: Su-27, JDAM-ER",
+      "url": "https://theaviationist.com/2023/08/24/jdam-er-su-27",
+      "note": {
+        "uk": "JDAM-ER на українському Су-27, серпень 2023",
+        "en": "JDAM-ER on a Ukrainian Su-27, August 2023"
       }
     }
   ]

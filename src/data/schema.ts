@@ -88,6 +88,8 @@ export const aircraftSchema = z
     description: text,
     /** Головні події за роками. Без перебігу нинішніх бойових дій. */
     history: z.array(z.strictObject({ year, text })).min(3),
+    /** Головні модифікації; drawn позначає ту, яку намальовано. */
+    variants: z.array(z.strictObject({ name: text, text, drawn: z.literal(true).optional() })).min(2),
     /** Тип зараз на озброєнні України. Лише рік, з якого служить, і відкрите джерело, без кількості й підрозділів. */
     ukraine: z.strictObject({ from: year, source: httpUrl }).optional(),
     drawing,
@@ -102,6 +104,7 @@ export const aircraftSchema = z
     if (a.ukraine && a.service.to !== null) fail('ukraine', 'Літак на озброєнні, але службу позначено завершеною')
     if (a.history.some((event, i) => i > 0 && event.year <= a.history[i - 1]!.year))
       fail('history', 'Події мають іти за роками, по одній на рік')
+    if (a.variants.filter((v) => v.drawn).length !== 1) fail('variants', 'Намальованою має бути рівно одна модифікація')
     if (a.operators.includes('UA')) fail('operators', 'Україну показує окреме поле')
     if (new Set(a.operators).size !== a.operators.length) fail('operators', 'Країну вказано двічі')
     if (a.ukraine && a.ukraine.from < a.service.from) fail('ukraine', 'Служба в Україні раніша за службу типу')

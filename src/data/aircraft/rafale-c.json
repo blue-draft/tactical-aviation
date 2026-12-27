@@ -88,6 +88,49 @@
       }
     }
   ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Rafale A",
+        "en": "Rafale A"
+      },
+      "text": {
+        "uk": "Демонстратор технологій, перший політ 1986 року.",
+        "en": "Technology demonstrator, first flown in 1986."
+      }
+    },
+    {
+      "name": {
+        "uk": "Rafale B",
+        "en": "Rafale B"
+      },
+      "text": {
+        "uk": "Двомісна версія для Повітряних сил Франції.",
+        "en": "Two-seat version for the French Air Force."
+      }
+    },
+    {
+      "name": {
+        "uk": "Rafale C",
+        "en": "Rafale C"
+      },
+      "text": {
+        "uk": "Одномісна версія для Повітряних сил Франції.",
+        "en": "Single-seat version for the French Air Force."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Rafale M",
+        "en": "Rafale M"
+      },
+      "text": {
+        "uk": "Палубна версія з міцнішим планером, довшою носовою стійкою й гаком. Важча приблизно на 500 кг.",
+        "en": "Carrier version with a stronger airframe, longer nose gear and a tailhook. About 500 kg heavier."
+      }
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

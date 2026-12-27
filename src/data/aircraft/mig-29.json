@@ -86,6 +86,83 @@
         "uk": "У Львові починають модернізувати українські МіГ-29, щоб вони працювали й по наземних цілях.",
         "en": "A plant in Lviv starts upgrading Ukrainian MiG-29s so that they can also engage ground targets."
       }
+    },
+    {
+      "year": 2023,
+      "text": {
+        "uk": "На українських МіГ-29 уперше показують американські керовані планерувальні бомби JDAM-ER.",
+        "en": "Ukrainian MiG-29s are first shown with American JDAM-ER guided glide bombs."
+      }
+    },
+    {
+      "year": 2024,
+      "text": {
+        "uk": "З’являються перші фото українського МіГ-29 із французькою керованою бомбою AASM Hammer.",
+        "en": "The first photos appear of a Ukrainian MiG-29 with a French AASM Hammer guided bomb."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-29 (9.12)",
+        "en": "MiG-29 (9.12)"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-29 (9.13)",
+        "en": "MiG-29 (9.13)"
+      },
+      "text": {
+        "uk": "Версія 1986 року з більшим паливним баком. Її впізнають за вищим «горбом» за кабіною.",
+        "en": "The 1986 version with a larger fuel tank, recognised by the taller spine behind the cockpit."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-29УБ",
+        "en": "MiG-29UB"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія без радара.",
+        "en": "Two-seat trainer without a radar."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-29К",
+        "en": "MiG-29K"
+      },
+      "text": {
+        "uk": "Палубна версія.",
+        "en": "Carrier version."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-29М",
+        "en": "MiG-29M"
+      },
+      "text": {
+        "uk": "Багатоцільова версія зі зміненим планером.",
+        "en": "Multirole version with a modified airframe."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-29МУ1, МУ2",
+        "en": "MiG-29MU1, MU2"
+      },
+      "text": {
+        "uk": "Українські модернізації. МУ2 розрахована на роботу по наземних цілях.",
+        "en": "Ukrainian upgrades. The MU2 focuses on ground targets."
+      }
     }
   ],
   "ukraine": {
@@ -121,6 +198,22 @@
       "note": {
         "uk": "Перший політ; злітна маса 18 000 кг",
         "en": "First flight; maximum take-off mass 18,000 kg"
+      }
+    },
+    {
+      "title": "The War Zone: MiG-29, JDAM-ER",
+      "url": "https://www.twz.com/mig-29-fulcrums-are-ukraines-jdam-er-bomb-trucks",
+      "note": {
+        "uk": "JDAM-ER на українських МіГ-29, липень 2023",
+        "en": "JDAM-ER on Ukrainian MiG-29s, July 2023"
+      }
+    },
+    {
+      "title": "The Aviationist: MiG-29, AASM Hammer",
+      "url": "https://theaviationist.com/2024/03/18/french-aasm-hammer-bomb-spotted-on-ukrainian-mig-29/",
+      "note": {
+        "uk": "AASM Hammer на українському МіГ-29, березень 2024",
+        "en": "AASM Hammer on a Ukrainian MiG-29, March 2024"
       }
     }
   ]

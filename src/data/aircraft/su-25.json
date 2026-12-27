@@ -80,6 +80,69 @@
       }
     }
   ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Су-25",
+        "en": "Su-25"
+      },
+      "text": {
+        "uk": "Базова одномісна версія, яку будували в Тбілісі.",
+        "en": "The basic single-seat version, built in Tbilisi."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Су-25К",
+        "en": "Su-25K"
+      },
+      "text": {
+        "uk": "Експортна версія.",
+        "en": "Export version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-25УБ",
+        "en": "Su-25UB"
+      },
+      "text": {
+        "uk": "Двомісна навчально-бойова версія, перший політ 1985 року.",
+        "en": "Two-seat combat trainer, first flown in 1985."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-25Т",
+        "en": "Su-25T"
+      },
+      "text": {
+        "uk": "Протитанкова версія. На місці другої кабіни стоїть електроніка.",
+        "en": "Anti-tank version. Avionics take the place of the second cockpit."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-25СМ",
+        "en": "Su-25SM"
+      },
+      "text": {
+        "uk": "Російська модернізація з новим прицільно-навігаційним комплексом.",
+        "en": "Russian upgrade with a new navigation and attack system."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-25М1",
+        "en": "Su-25M1"
+      },
+      "text": {
+        "uk": "Українська модернізація із супутниковою навігацією та новою радіостанцією.",
+        "en": "Ukrainian upgrade with satellite navigation and a new radio."
+      }
+    }
+  ],
   "ukraine": {
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
