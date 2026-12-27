@@ -1,0 +1,77 @@
+{
+  "id": "mirage-2000c",
+  "name": {
+    "uk": "Mirage 2000C",
+    "en": "Mirage 2000C"
+  },
+  "aliases": [
+    "Міраж 2000",
+    "Dassault Mirage 2000"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "manufacturer": {
+    "uk": "Dassault Aviation",
+    "en": "Dassault Aviation"
+  },
+  "role": "fighter",
+  "generation": "4",
+  "firstFlight": 1978,
+  "service": {
+    "from": 1984,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "SNECMA M53-P2",
+    "type": "turbofan"
+  },
+  "length": 14.36,
+  "span": 9.13,
+  "height": 5.2,
+  "wingArea": 41,
+  "emptyMass": 7500,
+  "maxTakeoffMass": 17000,
+  "maxSpeed": 2338,
+  "description": {
+    "uk": "Одномоторний винищувач із трикутним крилом без горизонтального оперення. Mirage 2000C є одномісною версією для протиповітряної оборони.",
+    "en": "A single-engine delta-wing fighter without a horizontal tail. The Mirage 2000C is the single-seat air defence version."
+  },
+  "ukraine": {
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+  },
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "wingArea"
+  ],
+  "sources": [
+    {
+      "title": "MILAVIA: Mirage 2000",
+      "url": "https://milavia.net/aircraft/mirage2000/mirage2000_specs.htm",
+      "note": {
+        "uk": "Габарити, маси, двигун, швидкість",
+        "en": "Dimensions, masses, engine, speed"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Mirage 2000",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mirage2000/",
+      "note": {
+        "uk": "Габарити; площа крила 41,98 м²",
+        "en": "Dimensions; wing area 41.98 m²"
+      }
+    },
+    {
+      "title": "Wikipedia: Mirage 2000",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+      "note": {
+        "uk": "Роки, площа крила 41 м²",
+        "en": "Years, wing area 41 m²"
+      }
+    }
+  ]
+}

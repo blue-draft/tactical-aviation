@@ -1,0 +1,84 @@
+{
+  "id": "jas-39c",
+  "name": {
+    "uk": "JAS 39C Gripen",
+    "en": "JAS 39C Gripen"
+  },
+  "aliases": [
+    "Гріпен",
+    "Saab 39"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "manufacturer": {
+    "uk": "Saab",
+    "en": "Saab"
+  },
+  "role": "multirole",
+  "generation": "4",
+  "firstFlight": 1988,
+  "service": {
+    "from": 1997,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Volvo RM12",
+    "type": "turbofan"
+  },
+  "length": 14.1,
+  "lengthWithProbe": 14.9,
+  "span": 8.4,
+  "height": 4.5,
+  "wingArea": 30,
+  "emptyMass": 6800,
+  "maxTakeoffMass": 14000,
+  "maxSpeed": 2125,
+  "description": {
+    "uk": "Легкий одномоторний винищувач із трикутним крилом і переднім горизонтальним оперенням. Розрахований на короткі смуги й ділянки доріг.",
+    "en": "A light single-engine fighter with a delta wing and canards, designed for short runways and road strips."
+  },
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "lengthWithProbe",
+    "wingArea"
+  ],
+  "sources": [
+    {
+      "title": "Saab: Gripen C foldout",
+      "url": "https://www.saab.com/globalassets/products/aeronautics/gripen-c-series/gripen_c-foldout.pdf",
+      "note": {
+        "uk": "Довжина 14,1 м, розмах, висота",
+        "en": "Length 14.1 m, span, height"
+      }
+    },
+    {
+      "title": "Saab: Gripen C factsheet",
+      "url": "https://www.saab.com/globalassets/products/aeronautics/gripen-c-series/gripen_c_factsheet.pdf",
+      "note": {
+        "uk": "Повна довжина 14,9 м; різницю відносимо до носової штанги",
+        "en": "Overall length 14.9 m; we attribute the difference to the nose probe"
+      }
+    },
+    {
+      "title": "Wikipedia: JAS 39 Gripen",
+      "url": "https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen",
+      "note": {
+        "uk": "Роки, маси, двигун, площа крила 30 м²",
+        "en": "Years, masses, engine, wing area 30 m²"
+      }
+    },
+    {
+      "title": "Aerospaceweb: JAS 39",
+      "url": "https://aerospaceweb.org/aircraft/fighter/gripen/",
+      "note": {
+        "uk": "Швидкість, рік прийняття; площа крила 25,54 м²",
+        "en": "Speed, year of service entry; wing area 25.54 m²"
+      }
+    }
+  ]
+}

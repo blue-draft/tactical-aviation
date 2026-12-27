@@ -1,0 +1,79 @@
+{
+  "id": "su-24m",
+  "name": {
+    "uk": "Су-24М",
+    "en": "Su-24M"
+  },
+  "aliases": [
+    "Fencer"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Сухого",
+    "en": "Sukhoi"
+  },
+  "role": "bomber",
+  "firstFlight": 1967,
+  "service": {
+    "from": 1974,
+    "to": null
+  },
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "Lyulka AL-21F-3A",
+    "type": "turbojet"
+  },
+  "length": 22.53,
+  "lengthWithProbe": 24.59,
+  "span": 17.64,
+  "spanSwept": 10.37,
+  "height": 6.19,
+  "wingArea": 55.2,
+  "emptyMass": 22300,
+  "maxTakeoffMass": 39700,
+  "maxSpeed": 1654,
+  "description": {
+    "uk": "Фронтовий бомбардувальник зі змінною стрілоподібністю крила. Двоє членів екіпажу сидять поруч.",
+    "en": "A tactical bomber with a variable-sweep wing. The two crew members sit side by side."
+  },
+  "ukraine": {
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+  },
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "lengthWithProbe",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Su-24",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24",
+      "note": {
+        "uk": "Габарити, площа крила, швидкість, роки типу. Су-24М прийнято 1983 року. Злітна маса 43 755 кг.",
+        "en": "Dimensions, wing area, speed, years of the type. The Su-24M was accepted in 1983. Maximum take-off mass 43,755 kg."
+      }
+    },
+    {
+      "title": "MILAVIA: Su-24",
+      "url": "https://milavia.net/aircraft/su-24/su-24_specs.htm",
+      "note": {
+        "uk": "Довжина 24,59 м, злітна маса; швидкість 2320 км/год",
+        "en": "Length 24.59 m, maximum take-off mass; speed 2,320 km/h"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Su-24",
+      "url": "https://aerospaceweb.org/aircraft/bomber/su24/",
+      "note": {
+        "uk": "Довжина 24,59 м, злітна маса; швидкість 2560 км/год",
+        "en": "Length 24.59 m, maximum take-off mass; speed 2,560 km/h"
+      }
+    }
+  ]
+}

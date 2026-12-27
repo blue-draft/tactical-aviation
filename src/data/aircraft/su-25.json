@@ -1,0 +1,80 @@
+{
+  "id": "su-25",
+  "name": {
+    "uk": "Су-25",
+    "en": "Su-25"
+  },
+  "aliases": [
+    "Грач",
+    "Frogfoot"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Сухого",
+    "en": "Sukhoi"
+  },
+  "role": "attack",
+  "firstFlight": 1975,
+  "service": {
+    "from": 1981,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "R-95Sh",
+    "type": "turbojet"
+  },
+  "length": 15.53,
+  "span": 14.36,
+  "height": 4.8,
+  "wingArea": 33.7,
+  "emptyMass": 9500,
+  "maxTakeoffMass": 17600,
+  "maxSpeed": 975,
+  "description": {
+    "uk": "Дозвуковий броньований штурмовик для підтримки військ на полі бою. Крило нерухоме, майже пряме.",
+    "en": "A subsonic armoured attack aircraft for close air support. The wing is fixed and nearly straight."
+  },
+  "ukraine": {
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+  },
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "length",
+    "height",
+    "wingArea",
+    "emptyMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Aerospaceweb: Su-25",
+      "url": "https://aerospaceweb.org/aircraft/attack/su25/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість біля землі",
+        "en": "Dimensions, wing area, masses, speed at sea level"
+      }
+    },
+    {
+      "title": "Wikipedia: Su-25",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-25",
+      "note": {
+        "uk": "Роки, двигун. Довжина 15,53 м разом зі штангою.",
+        "en": "Years, engine. The length of 15.53 m includes the nose probe."
+      }
+    },
+    {
+      "title": "MILAVIA: Su-25",
+      "url": "https://milavia.net/aircraft/su-25/su-25_specs.htm",
+      "note": {
+        "uk": "Двигун; інші значення: довжина 15,36 м, висота 5,20 м, крило 30,1 м², порожній 9315 кг, 950 км/год",
+        "en": "Engine; other values: length 15.36 m, height 5.20 m, wing 30.1 m², empty 9,315 kg, 950 km/h"
+      }
+    }
+  ]
+}

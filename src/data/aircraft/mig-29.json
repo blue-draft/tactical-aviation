@@ -1,0 +1,77 @@
+{
+  "id": "mig-29",
+  "name": {
+    "uk": "МіГ-29",
+    "en": "MiG-29"
+  },
+  "aliases": [
+    "Fulcrum",
+    "МиГ-29"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Мікояна",
+    "en": "Mikoyan"
+  },
+  "role": "fighter",
+  "generation": "4",
+  "firstFlight": 1977,
+  "service": {
+    "from": 1983,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Klimov RD-33",
+    "type": "turbofan"
+  },
+  "length": 17.32,
+  "span": 11.36,
+  "height": 4.73,
+  "wingArea": 38,
+  "emptyMass": 10900,
+  "maxTakeoffMass": 18500,
+  "maxSpeed": 2445,
+  "description": {
+    "uk": "Двомоторний фронтовий винищувач. Під час руху по землі основні повітрозабірники закриті, а повітря надходить крізь отвори зверху напливів крила.",
+    "en": "A twin-engine tactical fighter. While taxiing, the main intakes are closed and air enters through openings on top of the wing root extensions."
+  },
+  "ukraine": {
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+  },
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxTakeoffMass"
+  ],
+  "sources": [
+    {
+      "title": "Muzeum Sił Powietrznych: MiG-29 № 4109",
+      "url": "https://muzeumsp.pl/eksponaty/mig-29-nr-boczny-4109-kod-nato-fulcrum/",
+      "note": {
+        "uk": "Габарити",
+        "en": "Dimensions"
+      }
+    },
+    {
+      "title": "Aerospaceweb: MiG-29",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mig29/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість, рік прийняття",
+        "en": "Dimensions, wing area, masses, speed, year of service entry"
+      }
+    },
+    {
+      "title": "Wikipedia: MiG-29",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29",
+      "note": {
+        "uk": "Перший політ; злітна маса 18 000 кг",
+        "en": "First flight; maximum take-off mass 18,000 kg"
+      }
+    }
+  ]
+}

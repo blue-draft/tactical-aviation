@@ -1,0 +1,74 @@
+{
+  "id": "rafale-c",
+  "name": {
+    "uk": "Rafale C",
+    "en": "Rafale C"
+  },
+  "aliases": [
+    "Рафаль",
+    "Dassault Rafale"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "manufacturer": {
+    "uk": "Dassault Aviation",
+    "en": "Dassault Aviation"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 1986,
+  "service": {
+    "from": 2001,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Snecma M88",
+    "type": "turbofan"
+  },
+  "length": 15.3,
+  "span": 10.9,
+  "height": 5.3,
+  "wingArea": 45.7,
+  "emptyMass": 9850,
+  "maxTakeoffMass": 24500,
+  "maxSpeed": 1912,
+  "description": {
+    "uk": "Двомоторний багатоцільовий винищувач із трикутним крилом і переднім горизонтальним оперенням. Rafale C є одномісною версією для наземних аеродромів; для авіаносців є Rafale M.",
+    "en": "A twin-engine multirole fighter with a delta wing and canards. The Rafale C is the single-seat land-based version; the Rafale M operates from aircraft carriers."
+  },
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass"
+  ],
+  "sources": [
+    {
+      "title": "Dassault Aviation: Rafale",
+      "url": "https://www.dassault-aviation.com/en/defense/rafale/specifications-and-performance-data/",
+      "note": {
+        "uk": "Габарити (прочитано в пошуковому описі сторінки)",
+        "en": "Dimensions (read in a search summary of the page)"
+      }
+    },
+    {
+      "title": "Wikipedia: Rafale",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+      "note": {
+        "uk": "Роки, площа крила, маси, швидкість. 1986: демонстратор Rafale A; Rafale C полетів 1991 року.",
+        "en": "Years, wing area, masses, speed. 1986 is the Rafale A demonstrator; the Rafale C flew in 1991."
+      }
+    },
+    {
+      "title": "MILAVIA: Rafale",
+      "url": "https://milavia.net/aircraft/rafale/rafale_specs.htm",
+      "note": {
+        "uk": "Маса порожнього 9670 кг, висота 5,34 м",
+        "en": "Empty mass 9,670 kg, height 5.34 m"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "su-27",
+  "name": {
+    "uk": "Су-27",
+    "en": "Su-27"
+  },
+  "aliases": [
+    "Flanker"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Сухого",
+    "en": "Sukhoi"
+  },
+  "role": "fighter",
+  "generation": "4",
+  "firstFlight": 1977,
+  "service": {
+    "from": 1985,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Saturn AL-31F",
+    "type": "turbofan"
+  },
+  "length": 21.9,
+  "span": 14.7,
+  "height": 5.92,
+  "wingArea": 62,
+  "emptyMass": 16380,
+  "maxTakeoffMass": 28300,
+  "maxSpeed": 2500,
+  "description": {
+    "uk": "Великий двомоторний винищувач із великою дальністю польоту й електродистанційним керуванням.",
+    "en": "A large long-range twin-engine fighter with fly-by-wire controls."
+  },
+  "ukraine": {
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+  },
+  "drawing": {
+    "origin": "adapted",
+    "title": "Sukhoi Su-27 3-view line drawing.svg",
+    "author": "Malyszkz (after a US Army drawing)",
+    "url": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-27_3-view_line_drawing.svg",
+    "license": {
+      "name": "Public domain (PD-USGov-Military-Army)",
+      "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Army"
+    },
+    "reviewed": "2026-12-27",
+    "changes": {
+      "uk": "Контури спрощено, висоту проєкцій узгоджено, шасі розміщено за фото; кабіна й кілі зверху приблизні.",
+      "en": "Outlines simplified, view heights matched, landing gear placed from photos; the canopy and fins in the top view are approximate."
+    }
+  },
+  "approximate": [
+    "service",
+    "maxTakeoffMass"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Su-27",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "note": {
+        "uk": "Габарити, площа крила, роки; злітна маса 33 000 кг",
+        "en": "Dimensions, wing area, years; maximum take-off mass 33,000 kg"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Su-27",
+      "url": "https://aerospaceweb.org/aircraft/fighter/su27/",
+      "note": {
+        "uk": "Маси Су-27С, швидкість; служба з 1984 року",
+        "en": "Su-27S masses, speed; in service from 1984"
+      }
+    }
+  ]
+}

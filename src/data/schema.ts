@@ -59,6 +59,7 @@ export const aircraftSchema = z
     manufacturer: text,
     role: z.enum(roles),
     generation: z.enum(['1', '2', '3', '4', '4+', '5']).optional(),
+    /** Перший політ типу, разом із прототипом. */
     firstFlight: year,
     /** Служба типу в будь-якій країні; `to: null` означає «дотепер». */
     service: z.strictObject({ from: year, to: year.nullable() }),
@@ -79,7 +80,7 @@ export const aircraftSchema = z
     wingArea: positive.optional(),
     emptyMass: positive.optional(),
     maxTakeoffMass: positive,
-    /** Найбільша швидкість на висоті. */
+    /** Найбільша швидкість на будь-якій висоті. */
     maxSpeed: positive,
     description: text,
     /** Тип зараз на озброєнні України. Лише факт і відкрите джерело, без кількості й підрозділів. */

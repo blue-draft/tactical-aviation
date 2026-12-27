@@ -1,0 +1,89 @@
+{
+  "id": "f-16a",
+  "name": {
+    "uk": "F-16A Fighting Falcon",
+    "en": "F-16A Fighting Falcon"
+  },
+  "aliases": [
+    "Viper",
+    "Ф-16"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "General Dynamics",
+    "en": "General Dynamics"
+  },
+  "role": "multirole",
+  "generation": "4",
+  "firstFlight": 1974,
+  "service": {
+    "from": 1978,
+    "to": null
+  },
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Pratt & Whitney F100-PW-200",
+    "type": "turbofan"
+  },
+  "length": 15.02,
+  "span": 10.0,
+  "height": 5.09,
+  "wingArea": 27.87,
+  "emptyMass": 7070,
+  "maxTakeoffMass": 16055,
+  "maxSpeed": 2175,
+  "description": {
+    "uk": "Легкий одномоторний винищувач із повітрозабірником під фюзеляжем і електродистанційним керуванням. F-16A є першою серійною одномісною версією.",
+    "en": "A light single-engine fighter with an intake under the fuselage and fly-by-wire controls. The F-16A is the first production single-seat version."
+  },
+  "ukraine": {
+    "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
+  },
+  "drawing": {
+    "origin": "adapted",
+    "title": "Lockheed F-16A Fighting Falcon 3-view line drawing.svg",
+    "author": "Marek Cel",
+    "url": "https://commons.wikimedia.org/wiki/File:Lockheed_F-16A_Fighting_Falcon_3-view_line_drawing.svg",
+    "license": {
+      "name": "CC0 1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "reviewed": "2026-12-27",
+    "changes": {
+      "uk": "Контури спрощено, додано стійки шасі, колеса піднято до довідкової висоти.",
+      "en": "Outlines simplified, landing gear struts added, wheels raised to the published height."
+    }
+  },
+  "approximate": [
+    "span"
+  ],
+  "sources": [
+    {
+      "title": "Pima Air & Space Museum: F-16A",
+      "url": "https://pimaair.org/museum-aircraft/general-dynamics-f-16a_1",
+      "note": {
+        "uk": "Довжина, розмах, висота, двигун. Інші довідники дають розмах 9,45–9,96 м.",
+        "en": "Length, span, height, engine. Other references give a span of 9.45–9.96 m."
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-16",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f16/",
+      "note": {
+        "uk": "Маси F-16A, швидкість",
+        "en": "F-16A masses, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: F-16",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+      "note": {
+        "uk": "Роки, площа крила",
+        "en": "Years, wing area"
+      }
+    }
+  ]
+}
