@@ -1,0 +1,183 @@
+{
+  "id": "spitfire-mk5b",
+  "name": {
+    "uk": "Spitfire Mk Vb",
+    "en": "Spitfire Mk Vb"
+  },
+  "aliases": [
+    "Спітфайр",
+    "Supermarine Spitfire"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "manufacturer": {
+    "uk": "Supermarine",
+    "en": "Supermarine"
+  },
+  "role": "fighter",
+  "firstFlight": 1936,
+  "service": {
+    "from": 1938,
+    "to": 1961
+  },
+  "operators": [
+    "GB",
+    "AU"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Rolls-Royce Merlin 45",
+    "type": "piston"
+  },
+  "length": 9.12,
+  "span": 11.23,
+  "height": 3.48,
+  "wingArea": 22.49,
+  "emptyMass": 2297,
+  "maxTakeoffMass": 3039,
+  "maxSpeed": 595,
+  "description": {
+    "uk": "Британський винищувач з еліптичним крилом, символ Битви за Британію. Його випускали всю війну, від 1938 до 1948 року.",
+    "en": "A British fighter with an elliptical wing, the symbol of the Battle of Britain. It was built throughout the war, from 1938 to 1948."
+  },
+  "history": [
+    {
+      "year": 1936,
+      "text": {
+        "uk": "Перший політ прототипу.",
+        "en": "First flight of the prototype."
+      }
+    },
+    {
+      "year": 1938,
+      "text": {
+        "uk": "Spitfire стає на службу у Британії.",
+        "en": "The Spitfire enters British service."
+      }
+    },
+    {
+      "year": 1940,
+      "text": {
+        "uk": "Битва за Британію.",
+        "en": "The Battle of Britain."
+      }
+    },
+    {
+      "year": 1948,
+      "text": {
+        "uk": "Завершується виробництво, збудовано понад 20 тисяч.",
+        "en": "Production ends, with more than 20,000 built."
+      }
+    },
+    {
+      "year": 1961,
+      "text": {
+        "uk": "Останні літаки знімають зі служби в Ірландії.",
+        "en": "Ireland retires its last aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Spitfire Mk I",
+        "en": "Spitfire Mk I"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Spitfire Mk Vb",
+        "en": "Spitfire Mk Vb"
+      },
+      "text": {
+        "uk": "Потужніший двигун, дві гармати й чотири кулемети.",
+        "en": "More powerful engine, two cannon and four machine guns."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Spitfire Mk IX",
+        "en": "Spitfire Mk IX"
+      },
+      "text": {
+        "uk": "Наймасовіша версія, двигун для великих висот.",
+        "en": "The most produced version, with a high-altitude engine."
+      }
+    },
+    {
+      "name": {
+        "uk": "Seafire",
+        "en": "Seafire"
+      },
+      "text": {
+        "uk": "Палубна версія.",
+        "en": "Carrier version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "spitfire-mk5b-1.jpg",
+      "width": 960,
+      "height": 677,
+      "caption": {
+        "uk": "Spitfire Mk Vb у польоті, 1942",
+        "en": "Spitfire Mk Vb in flight, 1942"
+      },
+      "title": "Spitfire VB 222 Sqn RAF in flight 1942.jpg",
+      "author": "RAF",
+      "url": "https://commons.wikimedia.org/wiki/File:Spitfire_VB_222_Sqn_RAF_in_flight_1942.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-UKGov"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "spitfire-mk5b-2.jpg",
+      "width": 960,
+      "height": 697,
+      "caption": {
+        "uk": "Spitfire Mk IX на авіашоу, Велика Британія, 2018",
+        "en": "Spitfire Mk IX at an air show, United Kingdom, 2018"
+      },
+      "title": "Spitfire - Season Premiere Airshow 2018 (cropped).jpg",
+      "author": "Airwolfhound",
+      "url": "https://commons.wikimedia.org/wiki/File:Spitfire_-_Season_Premiere_Airshow_2018_(cropped).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: Spitfire",
+      "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire",
+      "note": {
+        "uk": "Усі характеристики Mk Vb (переведено з футів і фунтів), роки, історія, модифікації",
+        "en": "All Mk Vb figures (converted from feet and pounds), years, history, variants"
+      }
+    },
+    {
+      "title": "Irish Photo Archive",
+      "url": "https://irishphotoarchive.blogspot.com/2014/11/the-last-spitfire.html",
+      "note": {
+        "uk": "Останній політ в Ірландії, травень 1961",
+        "en": "Last flight in Ireland, May 1961"
+      }
+    }
+  ]
+}

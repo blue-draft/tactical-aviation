@@ -109,3 +109,11 @@ Me 262A, MiG-15bis, F-86F, MiG-17F and Hunter F.6 are own schematics in metres, 
 
 - Me 262A: sources disagree on span (12.48 and 12.6 m) and height (3.5 and 3.84 m); 12.6 and 3.5 m are drawn. The gallery shows the Czechoslovak S-92, because almost all free photos of German aircraft show Nazi symbols.
 - F-86F: the F-86F-40 with the longer wing.
+
+## Stage 6, group 7
+
+P-51D, Spitfire Mk Vb, Bf 109G-6, Yak-3 and A6M2 are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `Spitfire mark19 ps853 planform arp.jpg` (public domain) and `Jak-3U.jpg` (CC BY-SA 3.0).
+
+- Tail-wheel aircraft are drawn level, not resting on the tail wheel. The published height is kept as the height of the drawing, so the gear length is approximate. On the P-51D and Spitfire the highest point is a vertical propeller blade, as in the source for the P-51D.
+- Yak-3: sources give 2.39 to 2.42 m for the height.
+- Bf 109: the gallery shows Swiss and Spanish aircraft, because the free photos of German and Finnish ones show swastikas.

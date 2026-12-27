@@ -6,6 +6,8 @@ const ids = (list: typeof aircraft) => list.map((a) => a.id).sort()
 it('завантажує всі літаки', () => {
   expect(ids(aircraft)).toEqual([
     'a-10a',
+    'a6m2',
+    'bf-109g',
     'f-111f',
     'f-14a',
     'f-15c',
@@ -31,7 +33,9 @@ it('завантажує всі літаки', () => {
     'mig-31',
     'mirage-2000c',
     'mirage-iiie',
+    'p-51d',
     'rafale-c',
+    'spitfire-mk5b',
     'su-24m',
     'su-25',
     'su-27',
@@ -40,6 +44,7 @@ it('завантажує всі літаки', () => {
     'tejas-mk1',
     'tornado-ids',
     'typhoon',
+    'yak-3',
   ])
 })
 

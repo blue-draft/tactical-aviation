@@ -1,0 +1,157 @@
+{
+  "id": "yak-3",
+  "name": {
+    "uk": "Як-3",
+    "en": "Yak-3"
+  },
+  "aliases": [
+    "Yak-3"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "Яковлєв",
+    "en": "Yakovlev"
+  },
+  "role": "fighter",
+  "firstFlight": 1943,
+  "service": {
+    "from": 1944,
+    "to": 1952
+  },
+  "operators": [
+    "SU",
+    "FR"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Klimov VK-105PF2",
+    "type": "piston"
+  },
+  "length": 8.5,
+  "span": 9.2,
+  "height": 2.42,
+  "wingArea": 14.85,
+  "emptyMass": 2105,
+  "maxTakeoffMass": 2697,
+  "maxSpeed": 646,
+  "description": {
+    "uk": "Малий, дуже легкий радянський винищувач для маневрових боїв на малих висотах. На ньому воював і французький полк «Нормандія — Німан».",
+    "en": "A small, very light Soviet fighter for dogfights at low altitude. The French Normandie-Niemen regiment also flew it."
+  },
+  "history": [
+    {
+      "year": 1943,
+      "text": {
+        "uk": "Перший політ прототипу Як-1М.",
+        "en": "First flight of the Yak-1M prototype."
+      }
+    },
+    {
+      "year": 1944,
+      "text": {
+        "uk": "Як-3 стає на службу. Його отримує й полк «Нормандія — Німан».",
+        "en": "The Yak-3 enters service. The Normandie-Niemen regiment receives it too."
+      }
+    },
+    {
+      "year": 1946,
+      "text": {
+        "uk": "Завершується виробництво, збудовано 4848.",
+        "en": "Production ends, with 4,848 built."
+      }
+    },
+    {
+      "year": 1952,
+      "text": {
+        "uk": "Літак знімають зі служби в СРСР.",
+        "en": "The aircraft is retired in the USSR."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Як-3",
+        "en": "Yak-3"
+      },
+      "text": {
+        "uk": "Основна серійна версія.",
+        "en": "The main production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Як-3П",
+        "en": "Yak-3P"
+      },
+      "text": {
+        "uk": "Три гармати, випуск після війни.",
+        "en": "Three cannon, built after the war."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "yak-3-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Репліка Як-3 на авіашоу, Нова Зеландія, 2015",
+        "en": "Yak-3 replica at an air show, New Zealand, 2015"
+      },
+      "title": "CF15 Yak-3 ZK-YYY 040415 03.jpg",
+      "author": "Oren Rozen",
+      "url": "https://commons.wikimedia.org/wiki/File:CF15_Yak-3_ZK-YYY_040415_03.jpg",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "yak-3-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Як-3 у музеї, 2017",
+        "en": "Yak-3 in a museum, 2017"
+      },
+      "title": "Yakolev Yak-3 (115450123) (25073819848).jpg",
+      "author": "Alan Wilson",
+      "url": "https://commons.wikimedia.org/wiki/File:Yakolev_Yak-3_(115450123)_(25073819848).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "height"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Yak-3",
+      "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-3",
+      "note": {
+        "uk": "Довжина, розмах, площа крила, маси, швидкість, роки, історія, модифікації",
+        "en": "Length, span, wing area, masses, speed, years, history, variants"
+      }
+    },
+    {
+      "title": "War History",
+      "url": "https://warhistory.org/2020/07/14/yakovlev-yak-3-fighter/",
+      "note": {
+        "uk": "Висота; інші джерела подають 2,39 і 2,40 м",
+        "en": "Height; other sources give 2.39 and 2.40 m"
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "p-51d",
+  "name": {
+    "uk": "P-51D Mustang",
+    "en": "P-51D Mustang"
+  },
+  "aliases": [
+    "Мустанг",
+    "P-51",
+    "F-51"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "North American",
+    "en": "North American"
+  },
+  "role": "fighter",
+  "firstFlight": 1940,
+  "service": {
+    "from": 1942,
+    "to": 1984
+  },
+  "operators": [
+    "US",
+    "GB"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Packard V-1650 Merlin",
+    "type": "piston"
+  },
+  "length": 9.83,
+  "span": 11.28,
+  "height": 4.08,
+  "wingArea": 21.8,
+  "emptyMass": 3463,
+  "maxTakeoffMass": 5490,
+  "maxSpeed": 708,
+  "description": {
+    "uk": "Американський винищувач великої дальності. Супроводжував бомбардувальники від Британії аж углиб Німеччини.",
+    "en": "An American long-range fighter. It escorted bombers from Britain deep into Germany."
+  },
+  "history": [
+    {
+      "year": 1940,
+      "text": {
+        "uk": "Перший політ прототипу, який створили на замовлення Британії.",
+        "en": "First flight of the prototype, built to a British order."
+      }
+    },
+    {
+      "year": 1942,
+      "text": {
+        "uk": "Mustang стає на службу у Британії.",
+        "en": "The Mustang enters British service."
+      }
+    },
+    {
+      "year": 1943,
+      "text": {
+        "uk": "Версії з двигуном Merlin починають супроводжувати бомбардувальники над Європою.",
+        "en": "Merlin-engined versions begin to escort bombers over Europe."
+      }
+    },
+    {
+      "year": 1950,
+      "text": {
+        "uk": "Воює в Кореї вже під назвою F-51.",
+        "en": "Fights in Korea, now called the F-51."
+      }
+    },
+    {
+      "year": 1984,
+      "text": {
+        "uk": "Останні літаки знімають зі служби в Домініканській Республіці.",
+        "en": "The Dominican Republic retires the last aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Mustang Mk I",
+        "en": "Mustang Mk I"
+      },
+      "text": {
+        "uk": "Перша версія для Британії, двигун Allison.",
+        "en": "First version for Britain, Allison engine."
+      }
+    },
+    {
+      "name": {
+        "uk": "P-51B",
+        "en": "P-51B"
+      },
+      "text": {
+        "uk": "Двигун Merlin для великих висот.",
+        "en": "Merlin engine for high altitudes."
+      }
+    },
+    {
+      "name": {
+        "uk": "P-51D",
+        "en": "P-51D"
+      },
+      "text": {
+        "uk": "Каплеподібний ліхтар, найвідоміша версія.",
+        "en": "Bubble canopy, the best-known version."
+      },
+      "drawn": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "p-51d-1.jpg",
+      "width": 960,
+      "height": 714,
+      "caption": {
+        "uk": "P-51D на авіашоу, Велика Британія, 2007",
+        "en": "P-51D at an air show, United Kingdom, 2007"
+      },
+      "title": "p51-d mustang 472216 arp.jpg",
+      "author": "Arpingstone",
+      "url": "https://commons.wikimedia.org/wiki/File:p51-d_mustang_472216_arp.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "p-51d-2.jpg",
+      "width": 960,
+      "height": 463,
+      "caption": {
+        "uk": "P-51 ВПС Швейцарії в музеї, 2008",
+        "en": "Swiss Air Force P-51 in a museum, 2008"
+      },
+      "title": "Swiss Air Force P-51 Mustang side view.jpg",
+      "author": "Sandstein",
+      "url": "https://commons.wikimedia.org/wiki/File:Swiss_Air_Force_P-51_Mustang_side_view.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: P-51",
+      "url": "https://en.wikipedia.org/wiki/North_American_P-51_Mustang",
+      "note": {
+        "uk": "Усі характеристики P-51D (переведено з футів і фунтів), роки, історія, модифікації",
+        "en": "All P-51D figures (converted from feet and pounds), years, history, variants"
+      }
+    }
+  ]
+}

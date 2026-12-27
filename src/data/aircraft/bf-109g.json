@@ -1,0 +1,179 @@
+{
+  "id": "bf-109g",
+  "name": {
+    "uk": "Bf 109G-6",
+    "en": "Bf 109G-6"
+  },
+  "aliases": [
+    "Me 109",
+    "Мессершмітт",
+    "Ме-109",
+    "Bf 109"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "manufacturer": {
+    "uk": "Messerschmitt",
+    "en": "Messerschmitt"
+  },
+  "role": "fighter",
+  "firstFlight": 1935,
+  "service": {
+    "from": 1937,
+    "to": 1965
+  },
+  "neutralService": true,
+  "operators": [
+    "DE",
+    "FI",
+    "ES"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Daimler-Benz DB 605A-1",
+    "type": "piston"
+  },
+  "length": 8.95,
+  "span": 9.925,
+  "height": 2.6,
+  "wingArea": 16.05,
+  "emptyMass": 2247,
+  "maxTakeoffMass": 3400,
+  "maxSpeed": 642,
+  "description": {
+    "uk": "Основний німецький винищувач Другої світової й наймасовіший винищувач в історії: понад 34 тисячі літаків.",
+    "en": "The main German fighter of the Second World War and the most produced fighter in history, with more than 34,000 built."
+  },
+  "history": [
+    {
+      "year": 1935,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1937,
+      "text": {
+        "uk": "Літак стає на службу в Німеччині. Того ж року воює в Іспанії.",
+        "en": "The aircraft enters German service and fights in Spain the same year."
+      }
+    },
+    {
+      "year": 1943,
+      "text": {
+        "uk": "Починається виробництво версії G-6, наймасовішої.",
+        "en": "Production of the G-6 begins, the most numerous version."
+      }
+    },
+    {
+      "year": 1945,
+      "text": {
+        "uk": "З кінцем війни німецька служба завершується.",
+        "en": "German service ends with the war."
+      }
+    },
+    {
+      "year": 1965,
+      "text": {
+        "uk": "Останні літаки іспанського виробництва знімають зі служби.",
+        "en": "The last Spanish-built aircraft are retired."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Bf 109E",
+        "en": "Bf 109E"
+      },
+      "text": {
+        "uk": "Версія початку війни.",
+        "en": "Early-war version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Bf 109F",
+        "en": "Bf 109F"
+      },
+      "text": {
+        "uk": "Нове крило й обтічніший фюзеляж.",
+        "en": "New wing and a cleaner fuselage."
+      }
+    },
+    {
+      "name": {
+        "uk": "Bf 109G",
+        "en": "Bf 109G"
+      },
+      "text": {
+        "uk": "Потужніший двигун, наймасовіша версія.",
+        "en": "More powerful engine, the most numerous version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "HA-1112",
+        "en": "HA-1112"
+      },
+      "text": {
+        "uk": "Іспанська післявоєнна версія з двигуном Merlin.",
+        "en": "Spanish post-war version with a Merlin engine."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "bf-109g-1.jpg",
+      "width": 960,
+      "height": 590,
+      "caption": {
+        "uk": "Bf 109E-3 ВПС Швейцарії в музеї, 2008",
+        "en": "Swiss Air Force Bf 109E-3 in a museum, 2008"
+      },
+      "title": "Swiss Messerschmitt Bf 109-E3 top left view.jpg",
+      "author": "Sandstein",
+      "url": "https://commons.wikimedia.org/wiki/File:Swiss_Messerschmitt_Bf_109-E3_top_left_view.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "bf-109g-2.jpg",
+      "width": 750,
+      "height": 563,
+      "caption": {
+        "uk": "Іспанський HA-1112 у музеї, Мадрид",
+        "en": "Spanish HA-1112 in a museum, Madrid"
+      },
+      "title": "Hispano Aviación Ha 1112 Buchon.jpeg",
+      "author": "Diego Dabrio",
+      "url": "https://commons.wikimedia.org/wiki/File:Hispano_Aviaci%C3%B3n_Ha_1112_Buchon.jpeg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-user-w"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: Bf 109",
+      "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "note": {
+        "uk": "Усі характеристики G-6 (швидкість на висоті 6300 м), роки, історія, модифікації",
+        "en": "All G-6 figures (speed at 6,300 m), years, history, variants"
+      }
+    }
+  ]
+}

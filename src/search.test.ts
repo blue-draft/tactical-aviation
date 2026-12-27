@@ -32,7 +32,7 @@ describe('фільтри літаків', () => {
     ['за кодом НАТО', 'fulcrum', ['mig-29']],
     ['за виробником', 'dassault', ['mirage-2000c', 'mirage-iiie', 'rafale-c']],
     ['за країною українською', 'швеція', ['jas-39c']],
-    ['за країною англійською', 'france', ['jaguar-s', 'mirage-2000c', 'mirage-iiie', 'rafale-c']],
+    ['за країною англійською', 'france', ['jaguar-s', 'mirage-2000c', 'mirage-iiie', 'rafale-c', 'yak-3']],
     ['за країною-оператором', 'індія', ['hunter-f6', 'jaguar-s', 'mig-29', 'rafale-c', 'tejas-mk1']],
     ['за роком першого польоту', '1977', ['a-10a', 'mig-29', 'su-27']],
     ['за роком початку служби', '2001', ['rafale-c', 'tejas-mk1']],

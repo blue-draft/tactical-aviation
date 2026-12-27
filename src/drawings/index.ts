@@ -1,5 +1,7 @@
 import type { Drawing } from './drawing'
 import { a10A } from './a-10a'
+import { a6m2 } from './a6m2'
+import { bf109g } from './bf-109g'
 import { f111F } from './f-111f'
 import { f14A } from './f-14a'
 import { f15C } from './f-15c'
@@ -25,7 +27,9 @@ import { mig29 } from './mig-29'
 import { mig31 } from './mig-31'
 import { mirage2000C } from './mirage-2000c'
 import { mirageIIIE } from './mirage-iiie'
+import { p51d } from './p-51d'
 import { rafaleC } from './rafale-c'
+import { spitfireMk5b } from './spitfire-mk5b'
 import { su24M } from './su-24m'
 import { su25 } from './su-25'
 import { su27 } from './su-27'
@@ -34,10 +38,13 @@ import { su57 } from './su-57'
 import { tejasMk1 } from './tejas-mk1'
 import { tornadoIDS } from './tornado-ids'
 import { typhoon } from './typhoon'
+import { yak3 } from './yak-3'
 
 /** Креслення за id літака. */
 export const drawings: Record<string, Drawing> = {
   'a-10a': a10A,
+  a6m2,
+  'bf-109g': bf109g,
   'f-111f': f111F,
   'f-14a': f14A,
   'f-15c': f15C,
@@ -63,7 +70,9 @@ export const drawings: Record<string, Drawing> = {
   'mig-31': mig31,
   'mirage-2000c': mirage2000C,
   'mirage-iiie': mirageIIIE,
+  'p-51d': p51d,
   'rafale-c': rafaleC,
+  'spitfire-mk5b': spitfireMk5b,
   'su-24m': su24M,
   'su-25': su25,
   'su-27': su27,
@@ -72,4 +81,5 @@ export const drawings: Record<string, Drawing> = {
   'tejas-mk1': tejasMk1,
   'tornado-ids': tornadoIDS,
   typhoon,
+  'yak-3': yak3,
 }

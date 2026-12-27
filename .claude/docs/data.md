@@ -5,7 +5,7 @@ One JSON file per aircraft in `src/data/aircraft/<id>.json`, checked by `src/dat
 - Units: metres, kilograms, km/h. The record describes the exact variant that is drawn.
 - `length` excludes the nose probe when references give both lengths; the longer one goes to `lengthWithProbe`.
 - `span` is the spread wing; `spanSwept` only for variable-sweep wings.
-- `service` covers the type in any country, `to: null` means still in service. `neutralService: true` replaces "захищає небо" with "Служба"; use it for aircraft of Nazi Germany (approved by the user).
+- `service` covers the type in any country, `to: null` means still in service. `neutralService: true` replaces "захищає небо" with "Служба"; use it for aircraft of Nazi Germany and Imperial Japan (approved by the user).
 - A value without a confirming source is approximate: list its field in `approximate`, the site shows "≈".
 - `ukraine` is only the year the type entered Ukrainian service and a public source (year added at the user's request). Soviet types: 1992, when the Ukrainian Air Force was established. The timeline says "захищає небо з" with `service.from`, the year of the main operator. The schema rejects any other field.
 - `drawing.origin` is `own` (nothing traced) or `adapted` with title, author, URL, license, review date and changes.
@@ -21,4 +21,4 @@ One JSON file per aircraft in `src/data/aircraft/<id>.json`, checked by `src/dat
 - `variants`: main variants, exactly one marked `drawn`. Taken from the Wikipedia article of each type.
 - `ukraineOrders`: announced deliveries that have not arrived (user's request, checked 27 Dec 2026). Gripen: 16 C/D as Swedish aid, early 2027; 16 E, contract signed 30 June 2026, 2029-2030. Rafale: 16 F4 agreed 13 July 2026, 2028-2029, but Dassault said on 23 July that no contract was signed, and a 5 December review (Lima Groupe) still lists none. These types get the `ukraine` mark only when they enter service. Recheck before publishing and update the date in `ordersNote`.
 - `operators`: current operators only. Recheck the F-14 in Iran before publishing (strikes of 2025 and 2026).
-- `photos`: one or two free photos per type, approved by the user on 27 Dec 2026 (the first eight aircraft and groups 1 to 6 of stage 6; photos of each new group need approval too). Licenses were read on each Commons file page that day. Files are 960 px copies with metadata removed. Captions name no Ukrainian air bases. A test keeps the folder and the records in step.
+- `photos`: one or two free photos per type, approved by the user on 27 Dec 2026 (the first eight aircraft and groups 1 to 7 of stage 6; photos of each new group need approval too). Licenses were read on each Commons file page that day. Files are 960 px copies with metadata removed. Captions name no Ukrainian air bases. A test keeps the folder and the records in step.

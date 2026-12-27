@@ -1,0 +1,177 @@
+{
+  "id": "a6m2",
+  "name": {
+    "uk": "A6M2 Zero",
+    "en": "A6M2 Zero"
+  },
+  "aliases": [
+    "Зеро",
+    "A6M",
+    "Zeke",
+    "Mitsubishi A6M"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "manufacturer": {
+    "uk": "Mitsubishi",
+    "en": "Mitsubishi"
+  },
+  "role": "fighter",
+  "firstFlight": 1939,
+  "service": {
+    "from": 1940,
+    "to": 1945
+  },
+  "neutralService": true,
+  "operators": [
+    "JP"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Nakajima Sakae 12",
+    "type": "piston"
+  },
+  "length": 9.06,
+  "span": 12,
+  "height": 3.05,
+  "wingArea": 22.44,
+  "emptyMass": 1680,
+  "maxTakeoffMass": 2796,
+  "maxSpeed": 533,
+  "description": {
+    "uk": "Японський палубний винищувач із великою дальністю й маневровістю. За це заплатили легкою конструкцією майже без захисту.",
+    "en": "A Japanese carrier fighter with long range and great agility. The price was a light airframe with almost no protection."
+  },
+  "history": [
+    {
+      "year": 1939,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1940,
+      "text": {
+        "uk": "Zero стає на службу. У вересні здобуває перші перемоги, над Китаєм.",
+        "en": "The Zero enters service. In September it scores its first victories, over China."
+      }
+    },
+    {
+      "year": 1941,
+      "text": {
+        "uk": "Бере участь у нападі на Перл-Гарбор.",
+        "en": "Takes part in the attack on Pearl Harbor."
+      }
+    },
+    {
+      "year": 1942,
+      "text": {
+        "uk": "США знаходять майже цілий літак на Алеутських островах і випробовують його.",
+        "en": "The USA finds an almost intact aircraft in the Aleutians and tests it."
+      }
+    },
+    {
+      "year": 1945,
+      "text": {
+        "uk": "З кінцем війни служба завершується.",
+        "en": "Service ends with the war."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "A6M2",
+        "en": "A6M2"
+      },
+      "text": {
+        "uk": "Перша масова версія.",
+        "en": "The first mass-produced version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "A6M3",
+        "en": "A6M3"
+      },
+      "text": {
+        "uk": "Потужніший двигун.",
+        "en": "More powerful engine."
+      }
+    },
+    {
+      "name": {
+        "uk": "A6M5",
+        "en": "A6M5"
+      },
+      "text": {
+        "uk": "Міцніше й коротше крило.",
+        "en": "Stronger, shorter wing."
+      }
+    },
+    {
+      "name": {
+        "uk": "A6M2-N",
+        "en": "A6M2-N"
+      },
+      "text": {
+        "uk": "Версія на поплавках.",
+        "en": "Floatplane version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "a6m2-1.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": {
+        "uk": "Zero у польоті, Тіба, 2017",
+        "en": "Zero in flight, Chiba, 2017"
+      },
+      "title": "2017RedBullAirRaceChibaMitsubishiA6MZero.jpg",
+      "author": "海人",
+      "url": "https://commons.wikimedia.org/wiki/File:2017RedBullAirRaceChibaMitsubishiA6MZero.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "a6m2-2.jpg",
+      "width": 960,
+      "height": 718,
+      "caption": {
+        "uk": "A6M2 у музеї, Перл-Гарбор",
+        "en": "A6M2 in a museum, Pearl Harbor"
+      },
+      "title": "Mitsubishi A6M2, Type 0 Model 21.jpg",
+      "author": "Lepeu1999",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_A6M2,_Type_0_Model_21.jpg",
+      "license": {
+        "name": "CC BY 3.0",
+        "url": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: A6M",
+      "url": "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero",
+      "note": {
+        "uk": "Усі характеристики A6M2, роки, історія, модифікації",
+        "en": "All A6M2 figures, years, history, variants"
+      }
+    }
+  ]
+}
