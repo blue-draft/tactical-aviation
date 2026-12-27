@@ -1,0 +1,192 @@
+{
+  "id": "f-22a",
+  "name": {
+    "uk": "F-22A Raptor",
+    "en": "F-22A Raptor"
+  },
+  "aliases": [
+    "Раптор",
+    "Ф-22",
+    "F-22"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Lockheed Martin, Boeing",
+    "en": "Lockheed Martin, Boeing"
+  },
+  "role": "fighter",
+  "generation": "5",
+  "firstFlight": 1997,
+  "service": {
+    "from": 2005,
+    "to": null
+  },
+  "operators": [
+    "US"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Pratt & Whitney F119-PW-100",
+    "type": "turbofan"
+  },
+  "length": 18.92,
+  "span": 13.56,
+  "height": 5.08,
+  "wingArea": 78.04,
+  "emptyMass": 19700,
+  "maxTakeoffMass": 38000,
+  "maxSpeed": 2410,
+  "description": {
+    "uk": "Малопомітний винищувач для завоювання переваги в повітрі, перший літак п’ятого покоління. На експорт його не продавали.",
+    "en": "A stealth air superiority fighter, the first fifth-generation aircraft. It was never exported."
+  },
+  "history": [
+    {
+      "year": 1990,
+      "text": {
+        "uk": "Перший політ дослідного YF-22.",
+        "en": "First flight of the YF-22 demonstrator."
+      }
+    },
+    {
+      "year": 1997,
+      "text": {
+        "uk": "Перший політ F-22.",
+        "en": "First flight of the F-22."
+      }
+    },
+    {
+      "year": 2005,
+      "text": {
+        "uk": "F-22A стає на службу у ВПС США.",
+        "en": "The F-22A enters service with the US Air Force."
+      }
+    },
+    {
+      "year": 2011,
+      "text": {
+        "uk": "Завершується виробництво. Разом із дослідними збудовано 195 літаків.",
+        "en": "Production ends. 195 aircraft were built, including test ones."
+      }
+    },
+    {
+      "year": 2014,
+      "text": {
+        "uk": "Уперше воює, у Сирії.",
+        "en": "First sees combat, in Syria."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "YF-22",
+        "en": "YF-22"
+      },
+      "text": {
+        "uk": "Дослідний літак, переможець конкурсу.",
+        "en": "Demonstrator that won the competition."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-22A",
+        "en": "F-22A"
+      },
+      "text": {
+        "uk": "Єдина серійна версія.",
+        "en": "The only production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-22B",
+        "en": "F-22B"
+      },
+      "text": {
+        "uk": "Двомісна версія, від якої відмовилися до побудови.",
+        "en": "Two-seat version, cancelled before it was built."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-22a-1.jpg",
+      "width": 960,
+      "height": 614,
+      "caption": {
+        "uk": "F-22A на стоянці, Гаваї, 2007",
+        "en": "F-22As on the flight line, Hawaii, 2007"
+      },
+      "title": "F-22 Raptor - 070212-F-2034C-110.jpg",
+      "author": "TSgt Shane A. Cuomo, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_-_070212-F-2034C-110.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-22a-2.jpg",
+      "width": 960,
+      "height": 639,
+      "caption": {
+        "uk": "F-22A на авіашоу, вигляд згори, 2008",
+        "en": "F-22A at an air show, seen from above, 2008"
+      },
+      "title": "Lockheed Martin F-22A Raptor JSOH.jpg",
+      "author": "Rob Shenk",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_Martin_F-22A_Raptor_JSOH.jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "MILAVIA: F-22",
+      "url": "https://www.milavia.net/aircraft/f-22/f-22_specs.htm",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: F-22",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+      "note": {
+        "uk": "Ті самі габарити й маси, роки, історія, модифікації",
+        "en": "The same dimensions and masses, years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-22",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f22/",
+      "note": {
+        "uk": "Висота 5,00 м, швидкість 2180 км/год",
+        "en": "Height 5.00 m, speed 2,180 km/h"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

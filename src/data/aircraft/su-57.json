@@ -1,0 +1,187 @@
+{
+  "id": "su-57",
+  "name": {
+    "uk": "Су-57",
+    "en": "Su-57"
+  },
+  "aliases": [
+    "Felon",
+    "Т-50",
+    "ПАК ФА",
+    "Su-57"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Сухого",
+    "en": "Sukhoi Design Bureau"
+  },
+  "role": "multirole",
+  "generation": "5",
+  "firstFlight": 2010,
+  "service": {
+    "from": 2020,
+    "to": null
+  },
+  "operators": [
+    "RU",
+    "DZ"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Saturn AL-41F1",
+    "type": "turbofan"
+  },
+  "length": 20.1,
+  "span": 14.1,
+  "height": 4.6,
+  "wingArea": 78.8,
+  "emptyMass": 18500,
+  "maxTakeoffMass": 34000,
+  "maxSpeed": 2135,
+  "description": {
+    "uk": "Російський багатоцільовий винищувач п’ятого покоління з широко рознесеними двигунами. Рухомі передні частини напливів крила допомагають керувати літаком.",
+    "en": "A Russian fifth-generation multirole fighter with widely spaced engines. The movable front parts of its wing extensions help control the aircraft."
+  },
+  "history": [
+    {
+      "year": 2010,
+      "text": {
+        "uk": "Перший політ прототипу Т-50.",
+        "en": "First flight of the T-50 prototype."
+      }
+    },
+    {
+      "year": 2019,
+      "text": {
+        "uk": "Перший серійний літак розбивається під час заводських випробувань.",
+        "en": "The first production aircraft crashes during factory tests."
+      }
+    },
+    {
+      "year": 2020,
+      "text": {
+        "uk": "Су-57 стає на службу в Росії.",
+        "en": "The Su-57 enters Russian service."
+      }
+    },
+    {
+      "year": 2026,
+      "text": {
+        "uk": "З’являються зображення перших літаків для Алжиру.",
+        "en": "Images of the first aircraft for Algeria appear."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Т-50",
+        "en": "T-50"
+      },
+      "text": {
+        "uk": "Прототипи.",
+        "en": "Prototypes."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-57",
+        "en": "Su-57"
+      },
+      "text": {
+        "uk": "Серійна версія.",
+        "en": "Production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Су-57М",
+        "en": "Su-57M"
+      },
+      "text": {
+        "uk": "Модернізована версія з новим двигуном.",
+        "en": "Upgraded version with a new engine."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-57Е",
+        "en": "Su-57E"
+      },
+      "text": {
+        "uk": "Експортна версія.",
+        "en": "Export version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "su-57-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Прототип Т-50 на авіасалоні МАКС",
+        "en": "T-50 prototype at the MAKS air show"
+      },
+      "title": "Sukhoi T-50 Beltyukov.jpg",
+      "author": "Alex Beltyukov",
+      "url": "https://commons.wikimedia.org/wiki/File:Sukhoi_T-50_Beltyukov.jpg",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "su-57-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Су-57 у польоті, 2019",
+        "en": "Su-57 in flight, 2019"
+      },
+      "title": "Sukhoi Design Bureau, 054, Sukhoi Su-57 (49581306132).jpg",
+      "author": "Anna Zvereva",
+      "url": "https://commons.wikimedia.org/wiki/File:Sukhoi_Design_Bureau,_054,_Sukhoi_Su-57_(49581306132).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "length",
+    "span",
+    "height",
+    "wingArea",
+    "emptyMass",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Su-57",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+      "note": {
+        "uk": "Усі характеристики (оцінки), роки, історія, модифікації; поставку до Алжиру підтверджують лише зображення",
+        "en": "All figures (estimates), years, history, variants; the delivery to Algeria is confirmed only by images"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

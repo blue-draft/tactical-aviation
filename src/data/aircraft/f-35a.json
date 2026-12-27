@@ -1,0 +1,201 @@
+{
+  "id": "f-35a",
+  "name": {
+    "uk": "F-35A Lightning II",
+    "en": "F-35A Lightning II"
+  },
+  "aliases": [
+    "Лайтнінг",
+    "Ф-35",
+    "F-35"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Lockheed Martin",
+    "en": "Lockheed Martin"
+  },
+  "role": "multirole",
+  "generation": "5",
+  "firstFlight": 2006,
+  "service": {
+    "from": 2015,
+    "to": null
+  },
+  "operators": [
+    "US",
+    "JP",
+    "AU"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Pratt & Whitney F135-PW-100",
+    "type": "turbofan"
+  },
+  "length": 15.67,
+  "span": 10.67,
+  "height": 4.39,
+  "wingArea": 42.7,
+  "emptyMass": 13290,
+  "maxTakeoffMass": 29900,
+  "maxSpeed": 1976,
+  "description": {
+    "uk": "Малопомітний одномоторний багатоцільовий винищувач у трьох версіях. F-35A є звичайною версією для наземних аеродромів.",
+    "en": "A stealth single-engine multirole fighter in three versions. The F-35A is the conventional version for land bases."
+  },
+  "history": [
+    {
+      "year": 2000,
+      "text": {
+        "uk": "Перший політ дослідного X-35.",
+        "en": "First flight of the X-35 demonstrator."
+      }
+    },
+    {
+      "year": 2001,
+      "text": {
+        "uk": "X-35 перемагає в конкурсі.",
+        "en": "The X-35 wins the competition."
+      }
+    },
+    {
+      "year": 2006,
+      "text": {
+        "uk": "Перший політ F-35A.",
+        "en": "First flight of the F-35A."
+      }
+    },
+    {
+      "year": 2015,
+      "text": {
+        "uk": "F-35B стає на службу в морській піхоті США. F-35A прийдуть у ВПС за рік.",
+        "en": "The F-35B enters service with the US Marine Corps. The Air Force follows with the F-35A a year later."
+      }
+    },
+    {
+      "year": 2018,
+      "text": {
+        "uk": "Уперше воює, у складі ВПС Ізраїлю.",
+        "en": "First sees combat, with the Israeli Air Force."
+      }
+    },
+    {
+      "year": 2019,
+      "text": {
+        "uk": "F-35C стає на службу у ВМС США.",
+        "en": "The F-35C enters service with the US Navy."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-35A",
+        "en": "F-35A"
+      },
+      "text": {
+        "uk": "Звичайний зліт і посадка, найпоширеніша версія.",
+        "en": "Conventional take-off and landing, the most common version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-35B",
+        "en": "F-35B"
+      },
+      "text": {
+        "uk": "Короткий зліт і вертикальна посадка.",
+        "en": "Short take-off and vertical landing."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-35C",
+        "en": "F-35C"
+      },
+      "text": {
+        "uk": "Палубна версія з більшим крилом.",
+        "en": "Carrier version with a larger wing."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-35I Adir",
+        "en": "F-35I Adir"
+      },
+      "text": {
+        "uk": "F-35A для Ізраїлю з власною електронікою.",
+        "en": "F-35A for Israel with its own electronics."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-35a-1.jpg",
+      "width": 960,
+      "height": 637,
+      "caption": {
+        "uk": "Перший F-35A ВПС Австралії, 2014",
+        "en": "The first Australian F-35A, 2014"
+      },
+      "title": "First Australian F-35A at Luke AFB in December 2014.jpg",
+      "author": "Amn Pedro Mota, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:First_Australian_F-35A_at_Luke_AFB_in_December_2014.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-35a-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "F-35A ВПС Японії на зльоті, 2021",
+        "en": "Japanese F-35A taking off, 2021"
+      },
+      "title": "Japan air self defense force Lockheed Martin F-35A using afterburner RJSM.jpg",
+      "author": "Cp9asngf",
+      "url": "https://commons.wikimedia.org/wiki/File:Japan_air_self_defense_force_Lockheed_Martin_F-35A_using_afterburner_RJSM.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: F-35",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість, роки, історія, модифікації, оператори",
+        "en": "Dimensions, wing area, masses, speed, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-35",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f35/",
+      "note": {
+        "uk": "Площа крила, розмах; довжина 15,4 м і висота 4,6 м за ранніми даними",
+        "en": "Wing area, span; early figures of 15.4 m length and 4.6 m height"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

@@ -5,7 +5,10 @@ import { f14A } from './f-14a'
 import { f15C } from './f-15c'
 import { f16A } from './f-16a'
 import { f18C } from './f-18c'
+import { f22A } from './f-22a'
+import { f35A } from './f-35a'
 import { f4E } from './f-4e'
+import { j20 } from './j-20'
 import { jaguarS } from './jaguar-s'
 import { jas39C } from './jas-39c'
 import { mig21bis } from './mig-21bis'
@@ -18,6 +21,7 @@ import { su24M } from './su-24m'
 import { su25 } from './su-25'
 import { su27 } from './su-27'
 import { su34 } from './su-34'
+import { su57 } from './su-57'
 import { tornadoIDS } from './tornado-ids'
 import { typhoon } from './typhoon'
 
@@ -29,7 +33,10 @@ export const drawings: Record<string, Drawing> = {
   'f-15c': f15C,
   'f-16a': f16A,
   'f-18c': f18C,
+  'f-22a': f22A,
+  'f-35a': f35A,
   'f-4e': f4E,
+  'j-20': j20,
   'jaguar-s': jaguarS,
   'jas-39c': jas39C,
   'mig-21bis': mig21bis,
@@ -42,6 +49,7 @@ export const drawings: Record<string, Drawing> = {
   'su-25': su25,
   'su-27': su27,
   'su-34': su34,
+  'su-57': su57,
   'tornado-ids': tornadoIDS,
   typhoon,
 }

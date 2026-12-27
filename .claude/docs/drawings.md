@@ -88,3 +88,10 @@ A-10A, Jaguar S, F-111F and Su-34 are own schematics in metres, nothing traced. 
 - Jaguar: length is taken with the nose probe.
 - F-111F: the solid wing is at 16 degrees, the dashed one at 72.5; the intakes are under the wing, so the top view does not show them.
 - Su-34: height differs between sources (6.09, 6.2 and 6.5 m).
+
+## Stage 6, group 4
+
+F-22A, F-35A, J-20 and Su-57 are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `F-22 underside.jpeg` (public domain), `Formation of F-35 Aircraft MOD 45157750.jpg` (OGL v1.0), `J-20 formation (cropped).jpg` (emperornie, CC BY-SA 2.0), `Sukhoi T-50 in 2011 (4).jpg` (CC BY-SA 3.0) and `Su-57E at Aero India 2025.jpg` (CC0).
+
+- J-20 and Su-57: there are no official dimensions, so every number is marked approximate.
+- Su-57: the length is without the probe that prototypes carried.

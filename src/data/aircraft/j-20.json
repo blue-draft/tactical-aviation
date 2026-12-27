@@ -1,0 +1,183 @@
+{
+  "id": "j-20",
+  "name": {
+    "uk": "J-20",
+    "en": "J-20"
+  },
+  "aliases": [
+    "Mighty Dragon",
+    "Цзянь-20",
+    "Могутній дракон",
+    "Fagin"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "manufacturer": {
+    "uk": "Chengdu",
+    "en": "Chengdu"
+  },
+  "role": "fighter",
+  "generation": "5",
+  "firstFlight": 2011,
+  "service": {
+    "from": 2017,
+    "to": null
+  },
+  "operators": [
+    "CN"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Shenyang WS-10C",
+    "type": "turbofan"
+  },
+  "length": 21.2,
+  "span": 13.01,
+  "height": 4.69,
+  "wingArea": 73,
+  "emptyMass": 17000,
+  "maxTakeoffMass": 37000,
+  "maxSpeed": 2130,
+  "description": {
+    "uk": "Великий малопомітний винищувач із переднім горизонтальним оперенням, перший китайський літак п’ятого покоління. Китай не публікує точних характеристик, тому всі числа приблизні.",
+    "en": "A large stealth fighter with canards, the first Chinese fifth-generation aircraft. China does not publish exact figures, so all the numbers are approximate."
+  },
+  "history": [
+    {
+      "year": 2011,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2016,
+      "text": {
+        "uk": "Літак уперше показують публічно, на авіасалоні в Чжухаї.",
+        "en": "First public showing, at the Zhuhai air show."
+      }
+    },
+    {
+      "year": 2017,
+      "text": {
+        "uk": "J-20 стає на службу у ВПС Китаю.",
+        "en": "The J-20 enters service with the Chinese Air Force."
+      }
+    },
+    {
+      "year": 2018,
+      "text": {
+        "uk": "Формується перша бойова частина.",
+        "en": "The first combat unit is formed."
+      }
+    },
+    {
+      "year": 2025,
+      "text": {
+        "uk": "Офіційно показують версії J-20A та J-20S у складі ВПС.",
+        "en": "The J-20A and J-20S are officially shown as part of the Air Force."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "J-20",
+        "en": "J-20"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "J-20A",
+        "en": "J-20A"
+      },
+      "text": {
+        "uk": "Поліпшена версія з новим двигуном WS-15, більшим гребенем і зміненим носом.",
+        "en": "Improved version with the new WS-15 engine, a larger spine and a reshaped nose."
+      }
+    },
+    {
+      "name": {
+        "uk": "J-20S",
+        "en": "J-20S"
+      },
+      "text": {
+        "uk": "Двомісна версія, перша серед малопомітних винищувачів.",
+        "en": "Two-seat version, the first among stealth fighters."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "j-20-1.jpg",
+      "width": 960,
+      "height": 652,
+      "caption": {
+        "uk": "J-20 у польоті, вигляд знизу, 2018",
+        "en": "J-20 in flight, seen from below, 2018"
+      },
+      "title": "J-20 fighter (44040541250) (cropped).jpg",
+      "author": "emperornie",
+      "url": "https://commons.wikimedia.org/wiki/File:J-20_fighter_(44040541250)_(cropped).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "j-20-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "J-20 на авіашоу в Чанчуні, 2025",
+        "en": "J-20 at the Changchun air show, 2025"
+      },
+      "title": "J-20 at China's Air Force Aviation Open Activity 20250921.jpg",
+      "author": "颐园居",
+      "url": "https://commons.wikimedia.org/wiki/File:J-20_at_China%27s_Air_Force_Aviation_Open_Activity_20250921.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "length",
+    "span",
+    "height",
+    "wingArea",
+    "emptyMass",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: J-20",
+      "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "note": {
+        "uk": "Усі характеристики (оцінки), роки, історія, модифікації; ранні літаки мали російські двигуни",
+        "en": "All figures (estimates), years, history, variants; early aircraft had Russian engines"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}
