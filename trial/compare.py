@@ -58,6 +58,7 @@ def mig29_views():
         shape('body', f'M4.7 .5Q6.6 .78 7.6 1.3Q8.3 1.65 {edge(2)} 2L{tip_front} {half_span}H{tip_rear}L{root_rear} 0H4.7Z'),
         shape('body', 'M13.4 1.6L13.7 1.95L16 3.9L17.32 3.78L15.95 1.62Z'),
         lines((edge(2) + .45, 2, tip_front + .2, half_span), (11.72, 1.7, 12.9, half_span), (11.95, 3.6, 13.1, 3.6), (4.95, .5, 9, 1.5)),
+        shape('body', 'M9 0V1.5H14.2L14.25 .48H15.3V0Z', 'style="stroke:none"'),
         shape('hull', 'M9 1.5L14.2 1.52L15.9 1.75V1.5L14.25 1.46V.48H15.3V0'),
         shape('body', 'M11.1 1.5L12.6 1.56L15.15 1.95L15.75 1.9L15.85 1.62L14.4 1.5Z'),
         lines((9.4, .5, 14.2, .5), (12.2, .5, 12.2, 1.5), (9.4, .5, 9.4, 1.5)),
@@ -94,7 +95,7 @@ def su27_views():
     k = 21.9 / 1082
     ground = 740 + 5.92 / k
     side = ''.join([
-        shape('gear', f'M1216 945V{ground - 17}M1208 945L1180 {ground - 60}M1502 985V{ground - 26}'),
+        shape('gear', f'M1216 945V{ground - 17}M1178 945L1214 {ground - 45}M1502 985V{ground - 26}'),
         f'<circle class="tyre" cx="1216" cy="{ground - 17}" r="17"/><circle class="hub" cx="1216" cy="{ground - 17}" r="8"/>',
         f'<circle class="tyre" cx="1502" cy="{ground - 25}" r="25"/><circle class="hub" cx="1502" cy="{ground - 25}" r="12"/>',
         shape('body', 'M1622 950L1648 995L1704 984L1712 940Z'),
@@ -224,7 +225,7 @@ def su24_views():
         shape('body', 'M650 127L738 112L903 6Q909 0 918 0H955L950 22L905 139Z'),
         lines((895, 22, 950, 22), (915, 22, 872, 124), (738, 112, 760, 128)),
         shape('body', 'M762 189L911 208L798 245Z'),
-        shape('intake', 'M906 140H981V211H914Z'),
+        shape('body dark', 'M935 142L985 151V203L935 214Z'),
         shape('hull', 'M29 193L148 146L223 108Q238 101 287 109L411 123H850L947 135V218L661 231H225L137 222Z'),
         shape('glass', 'M151 146L223 108L252 110L264 141Z'),
         lines((190, 126, 199, 144), (138, 153, 137, 222), (302, 114, 299, 229),
@@ -242,7 +243,7 @@ def su24_views():
         lines((515, 109, 612, 285), (638, 94, 642, 298), (640, 210, 662, 210),
               (828, 67, 965, 153)),
         shape('dash', f'M515 102L886 {folded}H943L657 60'),
-        shape('intake', 'M894 3H981V35H896Z'),
+        shape('body dark', 'M935 4V37L985 32V8Z'),
         shape('hull', 'M29 0Q106 30 210 34H348L366 51L862 48L946 39V0'),
         shape('intake', 'M320 35L353 52H366L339 35Z'),
         lines((138, 0, 138, 30), (290, 0, 290, 34), (411, 30, 878, 30),
