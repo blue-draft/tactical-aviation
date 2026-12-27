@@ -164,6 +164,25 @@
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
+  "photos": [
+    {
+      "file": "su-27-1.jpg",
+      "width": 960,
+      "height": 639,
+      "caption": {
+        "uk": "Су-27 Повітряних сил України на авіашоу RIAT у Великій Британії, 2018",
+        "en": "Ukrainian Su-27 at RIAT in the UK, 2018"
+      },
+      "title": "Ukrainian Su-27, RIAT 2018 (43693542152).jpg",
+      "author": "Spencer Wright",
+      "url": "https://commons.wikimedia.org/wiki/File:Ukrainian_Su-27,_RIAT_2018_(43693542152).jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "adapted",
     "title": "Sukhoi Su-27 3-view line drawing.svg",

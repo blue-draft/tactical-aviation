@@ -169,6 +169,42 @@
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
+  "photos": [
+    {
+      "file": "mig-29-1.jpg",
+      "width": 960,
+      "height": 639,
+      "caption": {
+        "uk": "МіГ-29 Повітряних сил України на навчаннях «Чисте небо», 2018",
+        "en": "Ukrainian MiG-29 during exercise Clear Sky, 2018"
+      },
+      "title": "181009-Z-VM449-513.jpg",
+      "author": "TSgt Charles Vaughn, U.S. Air National Guard",
+      "url": "https://commons.wikimedia.org/wiki/File:181009-Z-VM449-513.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_National_Guard"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mig-29-2.jpg",
+      "width": 960,
+      "height": 539,
+      "caption": {
+        "uk": "МіГ-29 Повітряних сил України, 2016",
+        "en": "Ukrainian MiG-29, 2016"
+      },
+      "title": "MiG-29 UAF, Ivano-Frankowsk 2016.jpg",
+      "author": "Ministry of Defense of Ukraine",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG-29_UAF,_Ivano-Frankowsk_2016.jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

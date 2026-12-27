@@ -44,6 +44,18 @@ const order = {
   source: 'https://example.com/',
 }
 
+const photo = {
+  file: 'test-1.jpg',
+  width: 960,
+  height: 640,
+  caption: { uk: 'Фото', en: 'Photo' },
+  title: 'Photo.jpg',
+  author: 'Author',
+  url: 'https://example.com/',
+  license: { name: 'CC BY 4.0', url: 'https://example.com/' },
+  reviewed: '2026-12-27',
+}
+
 const adapted = {
   origin: 'adapted',
   title: 'Drawing.svg',
@@ -55,7 +67,7 @@ const adapted = {
 }
 
 const problems = (change: object) =>
-  aircraftSchema.safeParse({ ...valid, ...change }).error?.issues.map((i) => i.path[0]) ?? []
+  aircraftSchema.safeParse({ ...valid, photos: [photo], ...change }).error?.issues.map((i) => i.path[0]) ?? []
 
 describe('схема літака', () => {
   it('приймає правильний запис', () => {
@@ -82,6 +94,8 @@ describe('схема літака', () => {
     ['приблизне поле двічі', { approximate: ['height', 'height'] }, 'approximate'],
     ['немає джерел', { sources: [] }, 'sources'],
     ['немає англійської назви', { name: { uk: 'Тест' } }, 'name'],
+    ['фото без автора', { photos: [{ ...photo, author: '' }] }, 'photos'],
+    ['фото без ліцензії', { photos: [{ ...photo, license: undefined }] }, 'photos'],
     ['адаптація без автора', { drawing: { ...adapted, author: '' } }, 'drawing'],
   ])('відхиляє: %s', (_, change, field) => {
     expect(problems(change)).toEqual([field])

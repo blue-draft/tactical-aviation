@@ -67,6 +67,10 @@ export interface Messages {
   /** Пояснення під домовленостями. */
   ordersNote: string
   source: string
+  photosTitle: string
+  photo: string
+  photoChanges: string
+  publicDomain: string
   sourcesTitle: string
   ownDrawing: string
   adaptedDrawing: string
@@ -155,6 +159,10 @@ export const messages: Record<Lang, Messages> = {
     order: (count, agreed, from, to) => `${ukPlanes(count)}. Домовленість: ${agreed}, поставки: ${span(from, to)}.`,
     ordersNote: 'Ці літаки ще не на службі в Україні. Строки можуть змінитися. Перевірено 27.12.2026.',
     source: 'Джерело',
+    photosTitle: 'Фото',
+    photo: 'Фото',
+    photoChanges: 'зменшено й кадровано',
+    publicDomain: 'суспільне надбання',
     sourcesTitle: 'Джерела й авторські права',
     ownDrawing: 'Креслення: власна схема за опублікованими габаритами, чужих креслень не обводили.',
     adaptedDrawing: 'Креслення перемальовано за вільним джерелом:',
@@ -258,6 +266,10 @@ export const messages: Record<Lang, Messages> = {
       `${count} aircraft. Agreed: ${agreed}, deliveries: ${span(from, to)}.`,
     ordersNote: 'These aircraft are not yet in Ukrainian service. Dates may change. Checked 27 Dec 2026.',
     source: 'Source',
+    photosTitle: 'Photos',
+    photo: 'Photo',
+    photoChanges: 'resized and cropped',
+    publicDomain: 'public domain',
     sourcesTitle: 'Sources and credits',
     ownDrawing: 'Drawing: our own schematic based on published dimensions, not traced from other drawings.',
     adaptedDrawing: 'Drawing adapted from a free source:',

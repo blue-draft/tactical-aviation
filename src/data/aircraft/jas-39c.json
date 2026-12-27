@@ -184,6 +184,25 @@
       "source": "https://breakingdefense.com/2026/07/ukraine-signs-2-5-billion-contract-with-sweden-for-gripen-e-deliveries-by-2029/"
     }
   ],
+  "photos": [
+    {
+      "file": "jas-39c-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "JAS 39C ВПС Швеції на авіашоу в Турку, 2015",
+        "en": "Swedish JAS 39C at the Turku Airshow, 2015"
+      },
+      "title": "JAS-39C Gripen 231 Turku Airshow 2015 03.JPG",
+      "author": "MKFI",
+      "url": "https://commons.wikimedia.org/wiki/File:JAS-39C_Gripen_231_Turku_Airshow_2015_03.JPG",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-self"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

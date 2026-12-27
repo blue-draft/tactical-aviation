@@ -48,6 +48,20 @@ const drawing = z.discriminatedUnion('origin', [
   }),
 ])
 
+/** Зменшена копія вільного фото з public/photos. */
+const photo = z.strictObject({
+  file: z.string().regex(/^[a-z0-9-]+\.jpg$/),
+  width: z.number().int().positive(),
+  height: z.number().int().positive(),
+  caption: text,
+  title: z.string().min(1),
+  author: z.string().min(1),
+  /** Сторінка оригіналу. */
+  url: httpUrl,
+  license: z.strictObject({ name: z.string().min(1), url: httpUrl }),
+  reviewed: z.iso.date(),
+})
+
 export const aircraftSchema = z
   .strictObject({
     id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
@@ -108,6 +122,7 @@ export const aircraftSchema = z
       )
       .min(1)
       .optional(),
+    photos: z.array(photo).min(1),
     drawing,
     approximate: z.array(z.enum(approximable)),
     sources: z.array(source).min(1, 'Потрібне хоча б одне джерело'),

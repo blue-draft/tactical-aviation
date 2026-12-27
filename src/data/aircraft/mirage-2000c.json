@@ -162,6 +162,42 @@
     "from": 2025,
     "source": "https://www.defensenews.com/global/europe/2025/02/06/ukraine-receives-first-mirage-2000-fighter-jets-from-france/"
   },
+  "photos": [
+    {
+      "file": "mirage-2000c-1.jpg",
+      "width": 960,
+      "height": 679,
+      "caption": {
+        "uk": "Mirage 2000C ВПС Франції злітає у Великій Британії, 2014",
+        "en": "French Mirage 2000C taking off in the UK, 2014"
+      },
+      "title": "French Air Force Dassault Mirage 2000C take off from RAF Brize Norton.jpg",
+      "author": "Paul Crouch, RAF Brize Norton Photographic Section",
+      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force_Dassault_Mirage_2000C_take_off_from_RAF_Brize_Norton.jpg",
+      "license": {
+        "name": "OGL v2.0",
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mirage-2000c-2.jpg",
+      "width": 960,
+      "height": 766,
+      "caption": {
+        "uk": "Mirage 2000C ВПС Франції, 1999",
+        "en": "French Mirage 2000C, 1999"
+      },
+      "title": "Mirage 2000C in-flight.jpg",
+      "author": "SrA Greg L. Davis, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Mirage_2000C_in-flight.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

@@ -147,6 +147,42 @@
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
+  "photos": [
+    {
+      "file": "su-25-1.jpg",
+      "width": 960,
+      "height": 720,
+      "caption": {
+        "uk": "Су-25 Повітряних сил України, 2009",
+        "en": "Ukrainian Su-25, 2009"
+      },
+      "title": "Су-25украинских ВС.JPG",
+      "author": "Дима Сергиенко",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%83-25%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D0%92%D0%A1.JPG",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-user-ru"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "su-25-2.jpg",
+      "width": 960,
+      "height": 639,
+      "caption": {
+        "uk": "Су-25 Повітряних сил України на навчаннях «Сі Бриз», 2017",
+        "en": "Ukrainian Su-25 during exercise Sea Breeze, 2017"
+      },
+      "title": "170714-N-XT273-333 (35770832772).jpg",
+      "author": "U.S. Naval Forces Europe-Africa",
+      "url": "https://commons.wikimedia.org/wiki/File:170714-N-XT273-333_(35770832772).jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

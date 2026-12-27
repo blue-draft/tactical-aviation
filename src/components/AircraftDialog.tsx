@@ -3,6 +3,7 @@ import { facts } from '../facts'
 import { useLang } from '../i18n'
 import { Modal } from './Modal'
 import { Orders } from './Orders'
+import { Photos } from './Photos'
 import { Sources } from './Sources'
 import { ThreeViews } from './ThreeViews'
 import { Zoom } from './Zoom'
@@ -15,6 +16,9 @@ export function AircraftDialog({ plane, onClose }: { plane: Aircraft; onClose: (
       <Zoom>{(scale) => <ThreeViews plane={plane} scale={scale} />}</Zoom>
       <p className="muted small-note">{t.gridNote}</p>
       <p>{plane.description[lang]}</p>
+
+      <h3>{t.photosTitle}</h3>
+      <Photos photos={plane.photos} />
 
       <h3>{t.factsTitle}</h3>
       <dl className="facts">

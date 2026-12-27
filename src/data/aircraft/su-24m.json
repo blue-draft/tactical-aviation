@@ -162,6 +162,25 @@
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"
   },
+  "photos": [
+    {
+      "file": "su-24m-1.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": {
+        "uk": "Су-24М Повітряних сил України з ракетами Storm Shadow, 2024",
+        "en": "Ukrainian Su-24M with Storm Shadow missiles, 2024"
+      },
+      "title": "Su-24M Storm Shadow.jpg",
+      "author": "Владислав Дем'яненко",
+      "url": "https://commons.wikimedia.org/wiki/File:Su-24M_Storm_Shadow.jpg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

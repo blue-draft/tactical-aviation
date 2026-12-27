@@ -148,6 +148,25 @@
       "source": "https://www.ukrinform.net/rubric-ato/4147058-contract-for-16-rafale-fighter-jets-for-ukraine-not-yet-signed-manufacturer.html"
     }
   ],
+  "photos": [
+    {
+      "file": "rafale-c-1.jpg",
+      "width": 960,
+      "height": 540,
+      "caption": {
+        "uk": "Rafale C на авіасалоні в Ле-Бурже, 2025",
+        "en": "Rafale C at the Paris Air Show, 2025"
+      },
+      "title": "Dassault Rafale C (4-IU) - Paris Air Show 2025.jpg",
+      "author": "Kilyann Le Hen",
+      "url": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_C_(4-IU)_-_Paris_Air_Show_2025.jpg",
+      "license": {
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

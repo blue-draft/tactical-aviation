@@ -155,6 +155,42 @@
     "from": 2024,
     "source": "https://www.president.gov.ua/en/news/volodimir-zelenskij-ce-dijsno-realnist-realnist-u-nashomu-ne-92505"
   },
+  "photos": [
+    {
+      "file": "f-16a-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "F-16A заходить на посадку, 2010",
+        "en": "F-16A on landing approach, 2010"
+      },
+      "title": "General Dynamics F-16A Fighting Falcon 2 (4821218627).jpg",
+      "author": "Ronnie Macdonald",
+      "url": "https://commons.wikimedia.org/wiki/File:General_Dynamics_F-16A_Fighting_Falcon_2_(4821218627).jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-16a-2.jpg",
+      "width": 960,
+      "height": 651,
+      "caption": {
+        "uk": "F-16A ВПС Данії, 1999",
+        "en": "Danish F-16A, 1999"
+      },
+      "title": "Danish Air Force (F-16A Falcon).jpg",
+      "author": "TSgt Brad Fallin, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Danish_Air_Force_(F-16A_Falcon).jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
   "drawing": {
     "origin": "adapted",
     "title": "Lockheed F-16A Fighting Falcon 3-view line drawing.svg",

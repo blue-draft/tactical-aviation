@@ -657,6 +657,36 @@ h3 {
   margin: 0;
 }
 
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 20px 32px;
+  margin-top: 12px;
+}
+
+.photos figure {
+  margin: 0;
+}
+
+.photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.photos figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+.photos figcaption span {
+  display: block;
+  font-size: 0.85rem;
+}
+
 /* Описи довші за числа, тому колонок менше. */
 .variants {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
