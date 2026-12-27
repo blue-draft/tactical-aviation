@@ -1,18 +1,227 @@
 :root {
-  color-scheme: dark;
-  background: #17191c;
-  color: #e6e3dc;
-  font-family: system-ui, sans-serif;
+  color-scheme: light dark;
+  --bg: light-dark(#f7f5f0, #17191c);
+  --ink: light-dark(#23262a, #e6e3dc);
+  --muted: light-dark(#666a70, #a0a4aa);
+  --line: light-dark(#d8d4ca, #34383d);
+  --panel: light-dark(#fffefb, #212429);
+  /* Той самий бурштин, що й у Caliber Atlas; ним же зафарбовано кабіни. */
+  --brass: light-dark(#d9b45b, #b8923e);
 }
 
 body {
   margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+  accent-color: var(--brass);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
+
+.button {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.button.primary {
+  border-color: var(--brass);
+}
+
+.button[aria-pressed='true'] {
+  border-color: var(--brass);
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.modal {
+  box-sizing: border-box;
+  width: min(1000px, 100vw - 32px);
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.modal::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.dialog-body {
+  padding: 20px 24px;
+}
+
+.dialog-body header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.dialog-body header button {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  cursor: pointer;
+}
+
+.dialog-body p {
+  max-width: 70ch;
+  margin: 16px 0 0;
+  line-height: 1.5;
+}
+
+.tryzub {
+  width: 0.6em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -0.12em;
+}
+
+html {
+  scroll-padding-top: 56px;
+}
+
+.top-bar {
+  position: fixed;
+  z-index: 2;
+  inset: 0 0 auto;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  height: 56px;
+  padding: 0 16px;
+  background: rgb(16 18 21 / 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  color-scheme: dark;
+}
+
+.top-bar .button {
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.lang-flag {
+  flex: none;
+  width: 24px;
+  height: 16px;
+  border-radius: 2px;
+}
+
+.top-bar .lang-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lang-menu {
+  position: fixed;
+  inset: 52px 16px auto auto;
+  margin: 0;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  color: var(--ink);
+  box-shadow: 0 6px 24px rgb(0 0 0 / 0.4);
+}
+
+.lang-menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lang-menu button:hover {
+  background: var(--line);
+}
+
+.lang-menu button[aria-current='true'] {
+  color: var(--brass);
+  font-weight: 600;
 }
 
 main {
-  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 16px 48px;
 }
 
-p {
-  color: #a0a4aa;
+.muted {
+  color: var(--muted);
+}
+
+/* Телефон. Межа та сама, що й NARROW у media.ts. */
+@media (max-width: 700px) {
+  .modal {
+    width: 100vw;
+    height: 100dvh;
+    max-height: none;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .dialog-body {
+    padding: 0 16px 24px;
+  }
+
+  /* Кнопка закриття завжди під рукою. */
+  .dialog-body header {
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    padding: 10px 0;
+    background: var(--bg);
+  }
+
+  .dialog-body header button {
+    width: 44px;
+    height: 44px;
+  }
 }

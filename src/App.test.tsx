@@ -1,7 +1,13 @@
 import { renderToStaticMarkup } from 'react-dom/server'
-import { expect, test } from 'vitest'
+import { afterEach, expect, it, vi } from 'vitest'
 import { App } from './App'
 
-test('the page shows the site title', () => {
-  expect(renderToStaticMarkup(<App />)).toContain('Тактична авіація')
+afterEach(() => vi.unstubAllGlobals())
+
+it.each([
+  ['uk-UA', 'Тактична авіація'],
+  ['en-US', 'Tactical Aviation'],
+])('без збереженого вибору бере мову браузера: %s', (language, title) => {
+  vi.stubGlobal('navigator', { languages: [language] })
+  expect(renderToStaticMarkup(<App />)).toContain(`<h1>${title}</h1>`)
 })
