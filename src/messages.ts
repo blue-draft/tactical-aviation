@@ -61,6 +61,12 @@ export interface Messages {
   variantsTitle: string
   /** Позначка намальованої модифікації. */
   drawn: string
+  ordersTitle: string
+  orderStatus: Record<NonNullable<Aircraft['ukraineOrders']>[number]['status'], string>
+  order: (count: number, agreed: number, from: number, to: number) => string
+  /** Пояснення під домовленостями. */
+  ordersNote: string
+  source: string
   sourcesTitle: string
   ownDrawing: string
   adaptedDrawing: string
@@ -77,6 +83,12 @@ export interface Messages {
   /** Приписка про креслення, по абзацах. */
   drawingsNote: string[]
 }
+
+const span = (from: number, to: number) => (from === to ? `${from}` : `${from}–${to}`)
+
+const planes = { one: 'літак', few: 'літаки', many: 'літаків', other: 'літака' }
+const ukPlural = new Intl.PluralRules('uk')
+const ukPlanes = (n: number) => `${n} ${planes[ukPlural.select(n) as keyof typeof planes]}`
 
 export const messages: Record<Lang, Messages> = {
   uk: {
@@ -138,6 +150,11 @@ export const messages: Record<Lang, Messages> = {
     historyTitle: 'Історія',
     variantsTitle: 'Основні модифікації',
     drawn: 'на кресленні',
+    ordersTitle: 'Для України',
+    orderStatus: { aid: 'військова допомога', contract: 'контракт підписано', intent: 'контракту ще немає' },
+    order: (count, agreed, from, to) => `${ukPlanes(count)}. Домовленість: ${agreed}, поставки: ${span(from, to)}.`,
+    ordersNote: 'Ці літаки ще не на службі в Україні. Строки можуть змінитися. Перевірено 27.12.2026.',
+    source: 'Джерело',
     sourcesTitle: 'Джерела й авторські права',
     ownDrawing: 'Креслення: власна схема за опублікованими габаритами, чужих креслень не обводили.',
     adaptedDrawing: 'Креслення перемальовано за вільним джерелом:',
@@ -235,6 +252,12 @@ export const messages: Record<Lang, Messages> = {
     historyTitle: 'History',
     variantsTitle: 'Main variants',
     drawn: 'drawn here',
+    ordersTitle: 'For Ukraine',
+    orderStatus: { aid: 'military aid', contract: 'contract signed', intent: 'no contract yet' },
+    order: (count, agreed, from, to) =>
+      `${count} aircraft. Agreed: ${agreed}, deliveries: ${span(from, to)}.`,
+    ordersNote: 'These aircraft are not yet in Ukrainian service. Dates may change. Checked 27 Dec 2026.',
+    source: 'Source',
     sourcesTitle: 'Sources and credits',
     ownDrawing: 'Drawing: our own schematic based on published dimensions, not traced from other drawings.',
     adaptedDrawing: 'Drawing adapted from a free source:',

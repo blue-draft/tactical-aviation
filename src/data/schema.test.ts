@@ -35,6 +35,15 @@ const valid = {
   sources: [{ title: 'Example', url: 'https://example.com/' }],
 }
 
+const order = {
+  variant: 'А',
+  count: 1,
+  status: 'intent',
+  agreed: 2026,
+  delivery: { from: 2027, to: 2028 },
+  source: 'https://example.com/',
+}
+
 const adapted = {
   origin: 'adapted',
   title: 'Drawing.svg',
@@ -52,6 +61,7 @@ describe('схема літака', () => {
   it('приймає правильний запис', () => {
     expect(problems({})).toEqual([])
     expect(problems({ drawing: adapted })).toEqual([])
+    expect(problems({ ukraineOrders: [order] })).toEqual([])
   })
 
   it.each([
@@ -63,6 +73,7 @@ describe('схема літака', () => {
     ['країна-оператор двічі', { operators: ['US', 'US'] }, 'operators'],
     ['події не за роками', { history: [event(1970), event(1965), event(1975)] }, 'history'],
     ['не вказано, що намальовано', { variants: [variant('А'), variant('Б')] }, 'variants'],
+    ['поставки раніше за домовленість', { ukraineOrders: [{ ...order, delivery: { from: 2025, to: 2027 } }] }, 'ukraineOrders'],
     ['штанга не додає довжини', { lengthWithProbe: 20 }, 'lengthWithProbe'],
     ['складене крило ширше за розкладене', { spanSwept: 18 }, 'spanSwept'],
     ['висота в сантиметрах', { height: 600 }, 'height'],

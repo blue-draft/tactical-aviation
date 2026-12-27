@@ -2,6 +2,7 @@ import type { Aircraft } from '../data/schema'
 import { facts } from '../facts'
 import { useLang } from '../i18n'
 import { Modal } from './Modal'
+import { Orders } from './Orders'
 import { Sources } from './Sources'
 import { ThreeViews } from './ThreeViews'
 import { Zoom } from './Zoom'
@@ -24,6 +25,8 @@ export function AircraftDialog({ plane, onClose }: { plane: Aircraft; onClose: (
           </div>
         ))}
       </dl>
+
+      {plane.ukraineOrders && <Orders orders={plane.ukraineOrders} />}
 
       <h3>{t.historyTitle}</h3>
       <ol className="history">

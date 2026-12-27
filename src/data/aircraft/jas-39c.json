@@ -137,8 +137,8 @@
         "en": "JAS 39E"
       },
       "text": {
-        "uk": "Нове покоління: потужніший двигун, радар AESA, більше пального. Замовили Швеція й Бразилія.",
-        "en": "The new generation: a more powerful engine, an AESA radar and more fuel. Ordered by Sweden and Brazil."
+        "uk": "Нове покоління: потужніший двигун, радар AESA, більше пального. Серед замовників Швеція, Бразилія й Україна.",
+        "en": "The new generation: a more powerful engine, an AESA radar and more fuel. Customers include Sweden, Brazil and Ukraine."
       }
     },
     {
@@ -150,6 +150,38 @@
         "uk": "Двомісна версія 39E для Бразилії.",
         "en": "Two-seat version of the 39E for Brazil."
       }
+    }
+  ],
+  "ukraineOrders": [
+    {
+      "variant": "JAS 39C/D",
+      "count": 16,
+      "status": "aid",
+      "agreed": 2026,
+      "delivery": {
+        "from": 2027,
+        "to": 2027
+      },
+      "note": {
+        "uk": "Перші літаки чекають на початку року.",
+        "en": "The first aircraft are expected early in the year."
+      },
+      "source": "https://militarnyi.com/en/news/ukraine-contract-first-16-gripen-e-fighters/"
+    },
+    {
+      "variant": "JAS 39E",
+      "count": 16,
+      "status": "contract",
+      "agreed": 2026,
+      "delivery": {
+        "from": 2029,
+        "to": 2030
+      },
+      "note": {
+        "uk": "Нові літаки, контракт від 30 червня.",
+        "en": "New aircraft, contract of 30 June."
+      },
+      "source": "https://breakingdefense.com/2026/07/ukraine-signs-2-5-billion-contract-with-sweden-for-gripen-e-deliveries-by-2029/"
     }
   ],
   "drawing": {
@@ -190,6 +222,14 @@
       "note": {
         "uk": "Швидкість, рік прийняття; площа крила 25,54 м²",
         "en": "Speed, year of service entry; wing area 25.54 m²"
+      }
+    },
+    {
+      "title": "Army Recognition: Gripen E",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/ukraine-sweden-saab-gripen-e-fighter-jets-procurement-agreement",
+      "note": {
+        "uk": "Строки поставок Gripen E: 2029–2030",
+        "en": "Gripen E deliveries: 2029–2030"
       }
     }
   ]

@@ -92,6 +92,22 @@ export const aircraftSchema = z
     variants: z.array(z.strictObject({ name: text, text, drawn: z.literal(true).optional() })).min(2),
     /** Тип зараз на озброєнні України. Лише рік, з якого служить, і відкрите джерело, без кількості й підрозділів. */
     ukraine: z.strictObject({ from: year, source: httpUrl }).optional(),
+    /** Оголошені поставки, які ще не прибули. Щойно літаки на службі, запис переходить у `ukraine`. */
+    ukraineOrders: z
+      .array(
+        z.strictObject({
+          variant: z.string().min(1),
+          count: z.number().int().positive(),
+          /** aid: допомога; contract: підписаний контракт; intent: домовленість без контракту. */
+          status: z.enum(['aid', 'contract', 'intent']),
+          agreed: year,
+          delivery: z.strictObject({ from: year, to: year }),
+          note: text.optional(),
+          source: httpUrl,
+        }),
+      )
+      .min(1)
+      .optional(),
     drawing,
     approximate: z.array(z.enum(approximable)),
     sources: z.array(source).min(1, 'Потрібне хоча б одне джерело'),
@@ -105,6 +121,8 @@ export const aircraftSchema = z
     if (a.history.some((event, i) => i > 0 && event.year <= a.history[i - 1]!.year))
       fail('history', 'Події мають іти за роками, по одній на рік')
     if (a.variants.filter((v) => v.drawn).length !== 1) fail('variants', 'Намальованою має бути рівно одна модифікація')
+    if (a.ukraineOrders?.some((o) => o.delivery.from < o.agreed || o.delivery.to < o.delivery.from))
+      fail('ukraineOrders', 'Роки домовленості й поставок не по порядку')
     if (a.operators.includes('UA')) fail('operators', 'Україну показує окреме поле')
     if (new Set(a.operators).size !== a.operators.length) fail('operators', 'Країну вказано двічі')
     if (a.ukraine && a.ukraine.from < a.service.from) fail('ukraine', 'Служба в Україні раніша за службу типу')

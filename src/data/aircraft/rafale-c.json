@@ -131,6 +131,23 @@
       }
     }
   ],
+  "ukraineOrders": [
+    {
+      "variant": "Rafale F4",
+      "count": 16,
+      "status": "intent",
+      "agreed": 2026,
+      "delivery": {
+        "from": 2028,
+        "to": 2029
+      },
+      "note": {
+        "uk": "Це перша партія: лист про наміри 2025 року передбачав до 100 літаків.",
+        "en": "This is the first batch: the 2025 letter of intent covered up to 100 aircraft."
+      },
+      "source": "https://www.ukrinform.net/rubric-ato/4147058-contract-for-16-rafale-fighter-jets-for-ukraine-not-yet-signed-manufacturer.html"
+    }
+  ],
   "drawing": {
     "origin": "own"
   },
@@ -160,6 +177,30 @@
       "note": {
         "uk": "Маса порожнього 9670 кг, висота 5,34 м",
         "en": "Empty mass 9,670 kg, height 5.34 m"
+      }
+    },
+    {
+      "title": "Army Recognition: Rafale",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/ukraine-france-rafale-fighter-jet-deal",
+      "note": {
+        "uk": "Домовленість про 16 літаків, поставки 2028–2029",
+        "en": "Agreement on 16 aircraft, deliveries 2028–2029"
+      }
+    },
+    {
+      "title": "AIN: Rafale",
+      "url": "https://www.ainonline.com/aviation-news/defense/2026-07-16/ukraine-acquire-initial-16-french-rafales",
+      "note": {
+        "uk": "Стандарт F4, лист про наміри до 100 літаків",
+        "en": "F4 standard, letter of intent for up to 100 aircraft"
+      }
+    },
+    {
+      "title": "Lima Groupe: Rafale",
+      "url": "https://www.limagroupe.com/en/blog/rafale-exports-323-jets-eight-countries/",
+      "note": {
+        "uk": "Станом на 5 грудня 2026 твердого контракту з Україною немає",
+        "en": "No firm contract with Ukraine as of 5 December 2026"
       }
     }
   ]
