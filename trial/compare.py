@@ -1,8 +1,9 @@
-"""Trial comparison: F-16A, Su-25, MiG-29, Su-27 and Su-24 at one scale.
+"""Trial comparison: F-16A, Mirage 2000C, Su-25, MiG-29, Su-27 and Su-24 at one scale.
 
 Run: python3 trial/compare.py  ->  trial/compare.html
 Every view is returned in metres: nose at x = 0, ground (or the axis in the top view) at y = 0.
 """
+from math import radians, tan
 from pathlib import Path
 
 import f16
@@ -260,6 +261,72 @@ def su24_views():
     return dict(views('Су-24', 22.53, span, 6.19, side, plan, front), approx='≈ ')
 
 
+def mirage2000_views():
+    # Own schematic in metres (x from the probe tip, z up). No drawing was traced.
+    # The wing is calculated from the published span, area and sweep angles; other details are approximate.
+    length, half_span, height, area = 14.36, 9.13 / 2, 5.20, 41
+    lead, trail = half_span * tan(radians(58)), half_span * tan(radians(3.5))
+    root = (area / half_span + lead + trail) / 2
+    rear = 13.1  # wing trailing edge at the centre line
+    apex = rear - root
+    tip_front, tip_rear = round(apex + lead, 3), round(rear - trail, 3)
+
+    def gear_wheel(x, r):
+        return f'<circle class="tyre" cx="{x}" cy="{r}" r="{r}"/><circle class="hub" cx="{x}" cy="{r}" r="{r * .48}"/>'
+    side = ''.join([
+        shape('gear', 'M4.4 1.5V.2M4.95 1.45L4.45 .6M9.4 1.35V.37M8.85 1.35L9.35 .65'),
+        gear_wheel(4.4, .2), gear_wheel(9.4, .37),
+        shape('body', f'M8.1 2.74L9.25 2.95L12.2 {height - .06}Q12.3 {height} 12.45 {height}H13.15L13.3 {height - .15}L12.75 2.6Z'),
+        lines((12.72, 5.2, 11.95, 2.75), (9.25, 2.95, 12.85, 2.95)),
+        shape('body dark', 'M13.2 2.5L14.36 2.36V1.6L13.2 1.46Z'),
+        lines((13.75, 2.43, 13.75, 1.53)),
+        shape('hull', 'M.65 1.95Q1.5 2.25 2.95 2.45L5.5 2.8Q7 2.82 9 2.76L12.6 2.62L13.35 2.5V1.45L12 1.3Q9 1.14 6.6 1.17Q5.8 1.2 5.35 1.36L3.4 1.45Q1.6 1.62 .65 1.95Z'),
+        shape('body', 'M12.1 2.68Q12.9 2.82 13.65 2.66V2.5L12.3 2.52Z'),
+        shape('glass', 'M2.95 2.45Q3.5 3 4.1 3.1Q4.8 3.12 5.5 2.8L4.9 2.56L3.2 2.4Z'),
+        lines((3.55, 2.87, 3.75, 2.46), (2.3, 2.37, 2.3, 1.56), (4.7, 2.5, 4.7, 1.42), (7.4, 2.8, 7.4, 1.62), (10.9, 2.68, 10.9, 1.62),
+              (5.3, 2.38, 8.6, 2.42), (8.6, 2.42, 12.2, 2.2), (6.4, 1.18, 6.4, 1.45)),
+        shape('intake', 'M5.2 2.4Q5.5 1.95 5.42 1.35L5.28 1.38Q5.08 1.9 5.2 2.4Z'),
+        shape('body dark', 'M4.8 1.92L5.18 2.25Q5.24 1.9 5.24 1.6Z'),
+        shape('body', 'M5.85 2.2L6.8 2.34V2.24Z'),
+        shape('body', f'M6.2 1.46Q8 1.66 10.5 1.6L{rear} 1.5L{tip_rear} 1.42L{tip_front} 1.4Z'),
+        shape('probe', 'M0 1.95H.65'),
+    ])
+    half = ''.join([
+        shape('body dark', 'M13.2 0V.56L14.36 .42V0Z'),
+        shape('body', f'M{apex} 0L{tip_front} {half_span}H{tip_rear}L{rear} 0Z'),
+        lines((apex + 1.9, .95, tip_front + .13, half_span), (12.25, .8, 12.08, 4.2), (12.17, 2.5, 12.95, 2.5), (12.08, 4.2, 12.84, 4.2)),
+        shape('body', 'M5.9 1.05L6.8 1.5V1.05Z'),
+        shape('intake', 'M5.2 .6V1.08L5.45 1.1V.6Z'),
+        shape('body dark', 'M4.8 .62L5.24 .92V.6Z'),
+        shape('hull', 'M.65 0Q1.4 .36 2.4 .5Q3.6 .64 5.3 .65L5.36 1.1Q6.6 1.16 7.6 1.08Q9.4 .9 10.8 .9Q12.4 .86 13.35 .62V0'),
+        lines((2.3, 0, 2.3, .49), (5.4, .62, 8.6, .55), (7.4, 0, 7.4, 1.09), (10.9, .1, 10.9, .9)),
+    ])
+    top = ''.join([
+        pair(half, 'y'),
+        shape('body', 'M8.1 0L9.25 .07L12 .1L13.65 .16V-.16L12 -.1L9.25 -.07Z'),
+        shape('body', 'M9.25 0L12.3 .05L13.3 0L12.3 -.05Z'),
+        shape('glass', 'M2.95 0Q3.1 .38 3.8 .43Q4.8 .4 5.5 0Q4.8 -.4 3.8 -.43Q3.1 -.38 2.95 0Z'),
+        shape('panel', 'M3.65 -.42Q3.45 0 3.65 .42'), shape('probe', 'M0 0H.65'),
+    ])
+    half = ''.join([
+        shape('gear', 'M1.15 1.4L1.66 .5'),
+        shape('tyre', 'M1.59 .06Q1.7 -.06 1.81 .06V.68Q1.7 .8 1.59 .68Z'),
+        shape('body', f'M.9 1.62L{half_span} 1.45V1.4L.9 1.42Z'),
+        shape('body', 'M1.05 2.24L1.5 2.34L1.05 2.17Z'),
+        shape('body', 'M.4 2.52Q1.12 2.55 1.12 1.9Q1.12 1.3 .4 1.2Z'),
+        shape('intake', 'M.55 2.4Q1.02 2.4 1.02 1.9Q1.02 1.42 .55 1.34Z'),
+        shape('body dark', 'M.6 2.22Q.86 2.1 .86 1.9Q.86 1.66 .6 1.55Z'),
+    ])
+    front = ''.join([
+        shape('body', f'M-.08 2.7L-.04 {height}H.04L.08 2.7Z'), pair(half, 'x'),
+        shape('gear', 'M0 1.3V.3'), pair(shape('tyre', 'M.04 .03Q.1 -.03 .16 .03V.37Q.1 .43 .04 .37Z'), 'x'),
+        shape('hull', 'M0 1.17Q.66 1.2 .66 1.95Q.64 2.5 .4 2.68Q.2 2.8 0 2.8Q-.2 2.8 -.4 2.68Q-.64 2.5 -.66 1.95Q-.66 1.2 0 1.17Z'),
+        '<circle class="body" cy="1.95" r=".48"/>',
+        shape('glass', 'M-.4 2.52Q-.4 3.1 0 3.1Q.4 3.1 .4 2.52Q0 2.42 -.4 2.52Z'),
+    ])
+    return dict(name='Mirage 2000C', length=length, side=place(side, 1, -1, 0, 0), top=top, front=place(front, 1, -1, 0, 0))
+
+
 def at(content, x, y):
     return f'<g transform="translate({x} {y})">{content}</g>'
 
@@ -283,20 +350,20 @@ def sheet(planes):
             f'{"".join(out)}</svg>')
 
 
-sheets = sheet([f16_views(), su25_views(), mig29_views()]) + sheet([su27_views(), su24_views()])
+sheets = sheet([f16_views(), mirage2000_views(), su25_views()]) + sheet([mig29_views(), su27_views()]) + sheet([su24_views()])
 
 css = f16.css.replace('font-size:.62px', 'font-size:1px').replace('font-size:.45px', 'font-size:.75px') + '''
 svg path,svg circle,svg ellipse{vector-effect:non-scaling-stroke}
 .body,.hull,.glass,.intake,.tyre,.hub{stroke-width:1}svg rect{vector-effect:non-scaling-stroke}.panel{stroke-width:.7}.probe{stroke-width:1.5}.gear{stroke-width:3}
 .dim,.ground{stroke-width:1.2}svg #g path{stroke-width:.04;vector-effect:none}ellipse.body,circle.body{fill:#8d96a0}.dash{fill:none;stroke:#e6e3dc;stroke-width:1;stroke-dasharray:6 5}svg{margin-bottom:16px;max-height:none}.note{margin:12px 0 0;font-size:.85rem;max-width:1100px}a{color:#b8923e}'''
 page = f'''<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Проба: п'ять літаків</title><style>{css}</style>
-<h1>П'ять літаків в одному масштабі</h1><p>Проба. Клітинка: 1 м. Штрихом показано складене крило Су-24.</p>
+<title>Проба: шість літаків</title><style>{css}</style>
+<h1>Шість літаків в одному масштабі</h1><p>Проба. Клітинка: 1 м. Штрихом показано складене крило Су-24.</p>
 <svg width="0" height="0" style="position:absolute"><defs><pattern id="g" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1"/></pattern></defs></svg>
 {sheets}
 <p class="note"><a href="credits.html">Джерела та авторські права</a> · Спрощені ілюстрації для порівняння. Частина деталей приблизна.<br>
 F-16A — спрощено за <a href="credits.html#f16">кресленням Марека Цела</a> (CC0).<br>
-Власні схеми за довідковими габаритами —
+Власні схеми за довідковими габаритами — <a href="credits.html#mirage2000">Mirage 2000C</a>,
 <a href="credits.html#mig29">МіГ-29</a> та <a href="credits.html#su24">Су-24</a>.<br>
 Су-25 — адаптація <a href="https://commons.wikimedia.org/wiki/File:Suchoi_Su-25.svg">креслення Kaboldy</a>
 за <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
