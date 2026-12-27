@@ -44,6 +44,50 @@
     "uk": "Двомоторний фронтовий винищувач. Під час руху по землі основні повітрозабірники закриті, а повітря надходить крізь отвори зверху напливів крила.",
     "en": "A twin-engine tactical fighter. While taxiing, the main intakes are closed and air enters through openings on top of the wing root extensions."
   },
+  "history": [
+    {
+      "year": 1969,
+      "text": {
+        "uk": "Радянський Генштаб формулює вимоги до нового фронтового винищувача у відповідь на американський F-15.",
+        "en": "The Soviet General Staff sets requirements for a new tactical fighter in response to the American F-15."
+      }
+    },
+    {
+      "year": 1977,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1983,
+      "text": {
+        "uk": "МіГ-29 стає на службу.",
+        "en": "The MiG-29 enters service."
+      }
+    },
+    {
+      "year": 1988,
+      "text": {
+        "uk": "Літак показують на авіасалоні у Фарнборо, у Великій Британії.",
+        "en": "The aircraft is shown at the Farnborough Airshow in Britain."
+      }
+    },
+    {
+      "year": 1992,
+      "text": {
+        "uk": "Україна створює власні Повітряні сили, МіГ-29 служать у них і досі.",
+        "en": "Ukraine establishes its own Air Force, where the MiG-29 still serves."
+      }
+    },
+    {
+      "year": 2018,
+      "text": {
+        "uk": "У Львові починають модернізувати українські МіГ-29, щоб вони працювали й по наземних цілях.",
+        "en": "A plant in Lviv starts upgrading Ukrainian MiG-29s so that they can also engage ground targets."
+      }
+    }
+  ],
   "ukraine": {
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"

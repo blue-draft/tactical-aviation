@@ -1,7 +1,28 @@
-import type { Role } from './data/schema'
+import type { Aircraft, Role } from './data/schema'
 
 export const langs = ['uk', 'en'] as const
 export type Lang = (typeof langs)[number]
+
+export type FactKey =
+  | 'role'
+  | 'generation'
+  | 'country'
+  | 'manufacturer'
+  | 'firstFlight'
+  | 'service'
+  | 'operators'
+  | 'ukraine'
+  | 'crew'
+  | 'engines'
+  | 'length'
+  | 'lengthWithProbe'
+  | 'span'
+  | 'spanSwept'
+  | 'height'
+  | 'wingArea'
+  | 'emptyMass'
+  | 'maxTakeoffMass'
+  | 'maxSpeed'
 
 /** Усі тексти інтерфейсу однією мовою; тип не дає забути переклад. */
 export interface Messages {
@@ -36,6 +57,13 @@ export interface Messages {
   /** Пояснення під кресленням у картці. */
   gridNote: string
   metres: (n: number) => string
+  historyTitle: string
+  factsTitle: string
+  facts: Record<FactKey, string>
+  engineTypes: Record<Aircraft['engines']['type'], string>
+  units: Record<'m' | 'm2' | 'kg' | 'kmh' | 'ms', string>
+  /** Кінець служби, якщо вона триває: «1978–досі». */
+  now: string
   close: string
   language: string
   aboutDrawings: string
@@ -100,6 +128,32 @@ export const messages: Record<Lang, Messages> = {
     zoomOut: 'Зменшити',
     gridNote: 'Клітинка: 1 м. Людина: 1,8 м. Знак ≈ означає приблизне значення.',
     metres: (n) => `${n.toLocaleString('uk')} м`,
+    historyTitle: 'Історія',
+    factsTitle: 'Характеристики',
+    facts: {
+      role: 'Тип',
+      generation: 'Покоління',
+      country: 'Країна',
+      manufacturer: 'Розробник',
+      firstFlight: 'Перший політ',
+      service: 'Захищає небо',
+      operators: 'Основні оператори',
+      ukraine: 'В Україні',
+      crew: 'Екіпаж',
+      engines: 'Двигуни',
+      length: 'Довжина',
+      lengthWithProbe: 'Зі штангою',
+      span: 'Розмах крила',
+      spanSwept: 'Складене крило',
+      height: 'Висота',
+      wingArea: 'Площа крила',
+      emptyMass: 'Маса порожнього',
+      maxTakeoffMass: 'Найбільша злітна маса',
+      maxSpeed: 'Найбільша швидкість',
+    },
+    engineTypes: { piston: 'поршневий', turbojet: 'турбореактивний', turbofan: 'двоконтурний турбореактивний' },
+    units: { m: 'м', m2: 'м²', kg: 'кг', kmh: 'км/год', ms: 'м/с' },
+    now: 'досі',
     close: 'Закрити',
     language: 'Мова',
     aboutDrawings: 'Про креслення',
@@ -165,6 +219,32 @@ export const messages: Record<Lang, Messages> = {
     zoomOut: 'Zoom out',
     gridNote: 'Grid square: 1 m. Person: 1.8 m. The sign ≈ marks an approximate value.',
     metres: (n) => `${n.toLocaleString('en')} m`,
+    historyTitle: 'History',
+    factsTitle: 'Characteristics',
+    facts: {
+      role: 'Type',
+      generation: 'Generation',
+      country: 'Country',
+      manufacturer: 'Designer',
+      firstFlight: 'First flight',
+      service: 'Defending the skies',
+      operators: 'Main operators',
+      ukraine: 'In Ukraine',
+      crew: 'Crew',
+      engines: 'Engines',
+      length: 'Length',
+      lengthWithProbe: 'With probe',
+      span: 'Wingspan',
+      spanSwept: 'Wing swept',
+      height: 'Height',
+      wingArea: 'Wing area',
+      emptyMass: 'Empty mass',
+      maxTakeoffMass: 'Max take-off mass',
+      maxSpeed: 'Max speed',
+    },
+    engineTypes: { piston: 'piston', turbojet: 'turbojet', turbofan: 'turbofan' },
+    units: { m: 'm', m2: 'm²', kg: 'kg', kmh: 'km/h', ms: 'm/s' },
+    now: 'now',
     close: 'Close',
     language: 'Language',
     aboutDrawings: 'About the drawings',

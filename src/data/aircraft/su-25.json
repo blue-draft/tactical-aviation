@@ -43,6 +43,43 @@
     "uk": "Дозвуковий броньований штурмовик для підтримки військ на полі бою. Крило нерухоме, майже пряме.",
     "en": "A subsonic armoured attack aircraft for close air support. The wing is fixed and nearly straight."
   },
+  "history": [
+    {
+      "year": 1968,
+      "text": {
+        "uk": "СРСР вирішує створити броньований штурмовик для підтримки сухопутних військ.",
+        "en": "The USSR decides to develop an armoured attack aircraft to support ground troops."
+      }
+    },
+    {
+      "year": 1975,
+      "text": {
+        "uk": "Перший політ прототипу Т-8. Кабіну пілота захищає титанова «ванна».",
+        "en": "First flight of the T-8 prototype. A titanium “bathtub” protects the pilot."
+      }
+    },
+    {
+      "year": 1978,
+      "text": {
+        "uk": "Починається серійне виробництво в Тбілісі, на заводі, що доти складав МіГ-21.",
+        "en": "Series production starts in Tbilisi, at a plant that had built the MiG-21."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "Су-25 стає на службу й того ж року потрапляє на війну в Афганістані.",
+        "en": "The Su-25 enters service and is sent to the war in Afghanistan the same year."
+      }
+    },
+    {
+      "year": 1992,
+      "text": {
+        "uk": "Україна створює власні Повітряні сили, Су-25 служать у них і досі.",
+        "en": "Ukraine establishes its own Air Force, where the Su-25 still serves."
+      }
+    }
+  ],
   "ukraine": {
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"

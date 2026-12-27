@@ -43,6 +43,50 @@
     "uk": "Великий двомоторний винищувач із великою дальністю польоту й електродистанційним керуванням.",
     "en": "A large long-range twin-engine fighter with fly-by-wire controls."
   },
+  "history": [
+    {
+      "year": 1969,
+      "text": {
+        "uk": "СРСР дізнається про американський проєкт F-15 і починає роботу над відповіддю.",
+        "en": "The USSR learns of the American F-15 project and starts work on an answer."
+      }
+    },
+    {
+      "year": 1977,
+      "text": {
+        "uk": "Перший політ прототипу Т-10. Його аеродинаміка виявилася невдалою.",
+        "en": "First flight of the T-10 prototype. Its aerodynamics prove unsatisfactory."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "Злітає майже повністю перероблений Т-10С, від якого й походить серійний Су-27.",
+        "en": "The almost completely redesigned T-10S flies; the production Su-27 descends from it."
+      }
+    },
+    {
+      "year": 1985,
+      "text": {
+        "uk": "Су-27 починає надходити на службу.",
+        "en": "The Su-27 begins to enter service."
+      }
+    },
+    {
+      "year": 1992,
+      "text": {
+        "uk": "Україна створює власні Повітряні сили, Су-27 служать у них і досі.",
+        "en": "Ukraine establishes its own Air Force, where the Su-27 still serves."
+      }
+    },
+    {
+      "year": 2023,
+      "text": {
+        "uk": "Стає відомо, що українські Су-27 навчилися нести західні керовані бомби.",
+        "en": "It becomes known that Ukrainian Su-27s have been adapted to carry Western guided bombs."
+      }
+    }
+  ],
   "ukraine": {
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"

@@ -620,6 +620,78 @@ main {
   clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 0 100%);
 }
 
+h3 {
+  margin: 28px 0 0;
+  font-size: 1rem;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 0 32px;
+  margin: 8px 0 0;
+}
+
+.facts div {
+  display: flex;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9rem;
+}
+
+.facts dt {
+  flex: 0 0 150px;
+  color: var(--muted);
+}
+
+.facts dd {
+  margin: 0;
+}
+
+/* Події на вертикальній лінії, як роки на шкалі. */
+.history {
+  max-width: 75ch;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.history li {
+  position: relative;
+  display: flex;
+  gap: 32px;
+  padding-bottom: 14px;
+  line-height: 1.5;
+}
+
+.history b {
+  flex: 0 0 2.6em;
+  font-variant-numeric: tabular-nums;
+}
+
+.history li::before {
+  position: absolute;
+  top: 7px;
+  left: calc(2.6em + 11px);
+  box-sizing: border-box;
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--brass);
+  border-radius: 50%;
+  background: var(--bg);
+  content: '';
+}
+
+.history li:not(:last-child)::after {
+  position: absolute;
+  top: 17px;
+  bottom: -7px;
+  left: calc(2.6em + 15px);
+  border-left: 2px solid var(--line);
+  content: '';
+}
+
 /* Телефон. Межа та сама, що й NARROW у media.ts. */
 @media (max-width: 700px) {
   .modal {

@@ -44,6 +44,57 @@
     "uk": "Фронтовий бомбардувальник зі змінною стрілоподібністю крила. Двоє членів екіпажу сидять поруч.",
     "en": "A tactical bomber with a variable-sweep wing. The two crew members sit side by side."
   },
+  "history": [
+    {
+      "year": 1965,
+      "text": {
+        "uk": "Починається офіційна розробка проєкту Т-6: бомбардувальника для низьких висот і будь-якої погоди.",
+        "en": "Official development of the T-6 begins: a bomber for low altitude and any weather."
+      }
+    },
+    {
+      "year": 1967,
+      "text": {
+        "uk": "Перший політ Т-6-1 з нерухомим крилом і додатковими двигунами для короткого зльоту.",
+        "en": "First flight of the T-6-1, with a fixed wing and extra lift engines for short take-off."
+      }
+    },
+    {
+      "year": 1970,
+      "text": {
+        "uk": "Злітає Т-6-2І зі змінною стрілоподібністю крила. Таким літак і пішов у серію.",
+        "en": "The T-6-2I with a variable-sweep wing flies. The aircraft goes into production in this form."
+      }
+    },
+    {
+      "year": 1974,
+      "text": {
+        "uk": "Су-24 стає на службу.",
+        "en": "The Su-24 enters service."
+      }
+    },
+    {
+      "year": 1983,
+      "text": {
+        "uk": "Приймають Су-24М із довшим фюзеляжем і дозаправленням у повітрі.",
+        "en": "The Su-24M is accepted, with a longer fuselage and in-flight refuelling."
+      }
+    },
+    {
+      "year": 1992,
+      "text": {
+        "uk": "Україна створює власні Повітряні сили, Су-24 служать у них і досі.",
+        "en": "Ukraine establishes its own Air Force, where the Su-24 still serves."
+      }
+    },
+    {
+      "year": 2023,
+      "text": {
+        "uk": "Українські Су-24М пристосовують до західних крилатих ракет Storm Shadow.",
+        "en": "Ukrainian Su-24Ms are adapted to carry Western Storm Shadow cruise missiles."
+      }
+    }
+  ],
   "ukraine": {
     "from": 1992,
     "source": "https://en.wikipedia.org/wiki/Ukrainian_Air_Force"

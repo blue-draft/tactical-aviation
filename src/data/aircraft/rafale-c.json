@@ -44,6 +44,50 @@
     "uk": "Двомоторний багатоцільовий винищувач із трикутним крилом і переднім горизонтальним оперенням. Rafale C є одномісною версією для наземних аеродромів; для авіаносців є Rafale M.",
     "en": "A twin-engine multirole fighter with a delta wing and canards. The Rafale C is the single-seat land-based version; the Rafale M operates from aircraft carriers."
   },
+  "history": [
+    {
+      "year": 1985,
+      "text": {
+        "uk": "Франція виходить зі спільного європейського проєкту, з якого згодом виріс Eurofighter, і робить власний літак.",
+        "en": "France leaves the joint European project that later became the Eurofighter and builds its own aircraft."
+      }
+    },
+    {
+      "year": 1986,
+      "text": {
+        "uk": "Перший політ демонстратора Rafale A.",
+        "en": "First flight of the Rafale A demonstrator."
+      }
+    },
+    {
+      "year": 1991,
+      "text": {
+        "uk": "Перший політ одномісного Rafale C.",
+        "en": "First flight of the single-seat Rafale C."
+      }
+    },
+    {
+      "year": 2001,
+      "text": {
+        "uk": "Служба починається на флоті: першою стала палубна версія Rafale M.",
+        "en": "Service begins with the navy: the carrier-based Rafale M comes first."
+      }
+    },
+    {
+      "year": 2007,
+      "text": {
+        "uk": "Перше бойове застосування, в Афганістані.",
+        "en": "First use in combat, in Afghanistan."
+      }
+    },
+    {
+      "year": 2011,
+      "text": {
+        "uk": "Участь в операції над Лівією.",
+        "en": "Takes part in the operation over Libya."
+      }
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

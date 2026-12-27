@@ -44,6 +44,50 @@
     "uk": "Одномоторний винищувач із трикутним крилом без горизонтального оперення. Mirage 2000C є одномісною версією для протиповітряної оборони.",
     "en": "A single-engine delta-wing fighter without a horizontal tail. The Mirage 2000C is the single-seat air defence version."
   },
+  "history": [
+    {
+      "year": 1975,
+      "text": {
+        "uk": "Франція скасовує важкий і дорогий винищувач ACF та обирає легший проєкт Dassault із трикутним крилом.",
+        "en": "France cancels the heavy, costly ACF fighter and chooses a lighter delta-wing design from Dassault."
+      }
+    },
+    {
+      "year": 1978,
+      "text": {
+        "uk": "Перший політ, лише через 27 місяців після початку програми.",
+        "en": "First flight, only 27 months after the program was approved."
+      }
+    },
+    {
+      "year": 1984,
+      "text": {
+        "uk": "Mirage 2000C стає на службу у ВПС Франції.",
+        "en": "The Mirage 2000C enters service with the French Air Force."
+      }
+    },
+    {
+      "year": 2007,
+      "text": {
+        "uk": "Останній серійний літак передано Греції. Усього збудовано 601.",
+        "en": "The last production aircraft is delivered to Greece. 601 were built in total."
+      }
+    },
+    {
+      "year": 2022,
+      "text": {
+        "uk": "Франція знімає зі служби останні Mirage 2000C. Новіші версії літають далі.",
+        "en": "France retires its last Mirage 2000Cs. Newer versions fly on."
+      }
+    },
+    {
+      "year": 2025,
+      "text": {
+        "uk": "Перші Mirage 2000-5F прибувають в Україну.",
+        "en": "The first Mirage 2000-5Fs arrive in Ukraine."
+      }
+    }
+  ],
   "ukraine": {
     "from": 2025,
     "source": "https://www.defensenews.com/global/europe/2025/02/06/ukraine-receives-first-mirage-2000-fighter-jets-from-france/"

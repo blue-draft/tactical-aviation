@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import { aircraftSchema } from './schema'
 
+const event = (year: number) => ({ year, text: { uk: 'Подія', en: 'Event' } })
+
 /** Вигаданий літак: перевіряємо правила, а не факти. */
 const valid = {
   id: 'test-1a',
@@ -23,6 +25,7 @@ const valid = {
   maxTakeoffMass: 40000,
   maxSpeed: 1500,
   description: { uk: 'Опис', en: 'Description' },
+  history: [event(1965), event(1970), event(1975)],
   ukraine: { from: 1992, source: 'https://example.com/' },
   drawing: { origin: 'own' },
   approximate: ['height'],
@@ -55,6 +58,7 @@ describe('схема літака', () => {
     ['в Україні раніше, ніж узагалі', { ukraine: { from: 1974, source: 'https://example.com/' } }, 'ukraine'],
     ['Україна серед інших операторів', { operators: ['US', 'UA'] }, 'operators'],
     ['країна-оператор двічі', { operators: ['US', 'US'] }, 'operators'],
+    ['події не за роками', { history: [event(1970), event(1965), event(1975)] }, 'history'],
     ['штанга не додає довжини', { lengthWithProbe: 20 }, 'lengthWithProbe'],
     ['складене крило ширше за розкладене', { spanSwept: 18 }, 'spanSwept'],
     ['висота в сантиметрах', { height: 600 }, 'height'],

@@ -1,4 +1,5 @@
 import type { Aircraft } from '../data/schema'
+import { facts } from '../facts'
 import { useLang } from '../i18n'
 import { Modal } from './Modal'
 import { ThreeViews } from './ThreeViews'
@@ -12,6 +13,26 @@ export function AircraftDialog({ plane, onClose }: { plane: Aircraft; onClose: (
       <Zoom>{(scale) => <ThreeViews plane={plane} scale={scale} />}</Zoom>
       <p className="muted small-note">{t.gridNote}</p>
       <p>{plane.description[lang]}</p>
+
+      <h3>{t.factsTitle}</h3>
+      <dl className="facts">
+        {facts(plane, lang).map(({ key, value }) => (
+          <div key={key}>
+            <dt>{t.facts[key]}</dt>
+            <dd>{value}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <h3>{t.historyTitle}</h3>
+      <ol className="history">
+        {plane.history.map(({ year, text }) => (
+          <li key={year}>
+            <b>{year}</b>
+            <span>{text[lang]}</span>
+          </li>
+        ))}
+      </ol>
     </Modal>
   )
 }

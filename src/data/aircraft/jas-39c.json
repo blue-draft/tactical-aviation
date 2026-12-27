@@ -45,6 +45,50 @@
     "uk": "Легкий одномоторний винищувач із трикутним крилом і переднім горизонтальним оперенням. Розрахований на короткі смуги й ділянки доріг.",
     "en": "A light single-engine fighter with a delta wing and canards, designed for short runways and road strips."
   },
+  "history": [
+    {
+      "year": 1979,
+      "text": {
+        "uk": "Швеція шукає один літак для трьох завдань. Звідси й назва JAS: винищувач, ударний літак, розвідник.",
+        "en": "Sweden looks for one aircraft for three jobs. Hence the name JAS: fighter, attack, reconnaissance."
+      }
+    },
+    {
+      "year": 1988,
+      "text": {
+        "uk": "Перший політ прототипу, на півтора року пізніше за план через систему керування.",
+        "en": "First flight of the prototype, 18 months late because of the flight control system."
+      }
+    },
+    {
+      "year": 1989,
+      "text": {
+        "uk": "Прототип розбивається під час посадки, пілот виживає. Програмне забезпечення керування доопрацьовують.",
+        "en": "The prototype crashes on landing and the pilot survives. The control software is reworked."
+      }
+    },
+    {
+      "year": 1997,
+      "text": {
+        "uk": "Gripen стає на службу у ВПС Швеції.",
+        "en": "The Gripen enters service with the Swedish Air Force."
+      }
+    },
+    {
+      "year": 2002,
+      "text": {
+        "uk": "Починаються поставки JAS 39C із новою електронікою та дозаправленням у повітрі.",
+        "en": "Deliveries of the JAS 39C begin, with new avionics and in-flight refuelling."
+      }
+    },
+    {
+      "year": 2011,
+      "text": {
+        "uk": "Шведські Gripen беруть участь в операції над Лівією, переважно як розвідники.",
+        "en": "Swedish Gripens take part in the operation over Libya, mostly for reconnaissance."
+      }
+    }
+  ],
   "drawing": {
     "origin": "own"
   },

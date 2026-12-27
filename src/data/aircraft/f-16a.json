@@ -44,6 +44,50 @@
     "uk": "Легкий одномоторний винищувач із повітрозабірником під фюзеляжем і електродистанційним керуванням. F-16A є першою серійною одномісною версією.",
     "en": "A light single-engine fighter with an intake under the fuselage and fly-by-wire controls. The F-16A is the first production single-seat version."
   },
+  "history": [
+    {
+      "year": 1971,
+      "text": {
+        "uk": "ВПС США починають програму легкого винищувача: дешевшого й маневренішого за важкі машини.",
+        "en": "The US Air Force starts the Lightweight Fighter program for a cheaper, more agile aircraft than the heavy fighters."
+      }
+    },
+    {
+      "year": 1974,
+      "text": {
+        "uk": "Перший політ прототипу YF-16. Його органи керування з’єднані з кабіною лише електрично, без механічних тяг.",
+        "en": "First flight of the YF-16 prototype. Its controls are linked to the cockpit only electrically, with no mechanical backup."
+      }
+    },
+    {
+      "year": 1975,
+      "text": {
+        "uk": "YF-16 перемагає Northrop YF-17 у конкурсі ВПС США.",
+        "en": "The YF-16 beats the Northrop YF-17 in the US Air Force competition."
+      }
+    },
+    {
+      "year": 1978,
+      "text": {
+        "uk": "Починається служба. Літаки складають і в Європі: на заводах Бельгії та Нідерландів.",
+        "en": "Service begins. The aircraft is also assembled in Europe, in Belgium and the Netherlands."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "Перша повітряна перемога F-16: її здобули ВПС Ізраїлю.",
+        "en": "The first air-to-air victory of an F-16, by the Israeli Air Force."
+      }
+    },
+    {
+      "year": 2024,
+      "text": {
+        "uk": "Перші F-16 прибувають в Україну. Загалом збудовано понад 4600 літаків усіх версій.",
+        "en": "The first F-16s arrive in Ukraine. More than 4,600 of all versions have been built."
+      }
+    }
+  ],
   "ukraine": {
     "from": 2024,
     "source": "https://www.president.gov.ua/en/news/volodimir-zelenskij-ce-dijsno-realnist-realnist-u-nashomu-ne-92505"

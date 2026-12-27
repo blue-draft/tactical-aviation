@@ -86,6 +86,8 @@ export const aircraftSchema = z
     /** Найбільша швидкість на будь-якій висоті. */
     maxSpeed: positive,
     description: text,
+    /** Головні події за роками. Без перебігу нинішніх бойових дій. */
+    history: z.array(z.strictObject({ year, text })).min(3),
     /** Тип зараз на озброєнні України. Лише рік, з якого служить, і відкрите джерело, без кількості й підрозділів. */
     ukraine: z.strictObject({ from: year, source: httpUrl }).optional(),
     drawing,
@@ -98,6 +100,8 @@ export const aircraftSchema = z
     if (a.service.from < a.firstFlight) fail('service', 'Служба почалася раніше за перший політ')
     if (a.service.to !== null && a.service.to < a.service.from) fail('service', 'Кінець служби раніше за початок')
     if (a.ukraine && a.service.to !== null) fail('ukraine', 'Літак на озброєнні, але службу позначено завершеною')
+    if (a.history.some((event, i) => i > 0 && event.year <= a.history[i - 1]!.year))
+      fail('history', 'Події мають іти за роками, по одній на рік')
     if (a.operators.includes('UA')) fail('operators', 'Україну показує окреме поле')
     if (new Set(a.operators).size !== a.operators.length) fail('operators', 'Країну вказано двічі')
     if (a.ukraine && a.ukraine.from < a.service.from) fail('ukraine', 'Служба в Україні раніша за службу типу')
