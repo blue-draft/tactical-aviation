@@ -3,8 +3,9 @@ import type { Aircraft } from '../data/schema'
 import { drawings } from '../drawings'
 import { useLang } from '../i18n'
 
-/** Ширина кожного ряду в метрах; однакова, тож масштаб у рядах той самий. */
+/** Розміри кожного ряду в метрах, ті самі, що в .drawing у стилях. Цілі, щоб ряди лягали на сітку. */
 const WIDTH = 58
+const HEIGHT = 37
 const START = 3.5
 const GAP = 2.2
 
@@ -33,11 +34,10 @@ function Row({ planes }: { planes: Aircraft[] }) {
   return (
     <svg
       className="drawing"
-      viewBox={`0 .5 ${WIDTH} 36.5`}
+      viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
       role="img"
       aria-label={planes.map((a) => `${a.name[lang]}, ${metres(a)}`).join('; ')}
     >
-      <rect y=".5" width={WIDTH} height="36.5" fill="url(#grid)" />
       <path className="ground" d={`M0 8H${WIDTH}M0 36H${WIDTH}`} />
       <Person x={1.3} y={8} />
       <Person x={1.3} y={36} />
@@ -70,14 +70,11 @@ function Row({ planes }: { planes: Aircraft[] }) {
 export function Lineup() {
   return (
     <div className="lineup">
-      <svg width="0" height="0" className="defs" aria-hidden="true">
-        <pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
-          <path d="M1 0H0V1" />
-        </pattern>
-      </svg>
-      {rows.map((planes) => (
-        <Row key={planes[0]!.id} planes={planes} />
-      ))}
+      <div className="lineup-scroll">
+        {rows.map((planes) => (
+          <Row key={planes[0]!.id} planes={planes} />
+        ))}
+      </div>
     </div>
   )
 }

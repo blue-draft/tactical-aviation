@@ -7,6 +7,10 @@
   --panel: light-dark(#fffefb, #212429);
   /* Той самий бурштин, що й у Caliber Atlas; ним же зафарбовано кабіни. */
   --brass: light-dark(#d9b45b, #b8923e);
+  --grid: light-dark(rgb(0 0 0 / 0.07), rgb(255 255 255 / 0.06));
+  --glow: light-dark(#fffefb, #2a2e34);
+  /* Панель літаків: помітно відділена від тла в обох темах. */
+  --sheet: light-dark(#ffffff, #121417);
   --outline: light-dark(#3a3f45, #e6e3dc);
   --metal: light-dark(#aab2ba, #8d96a0);
   --nozzle: light-dark(#7b838b, #5d646c);
@@ -202,31 +206,76 @@ main {
   color: var(--muted);
 }
 
+/* Тло на всю сторінку, як на вступі Caliber Atlas: світло посередині, велика сітка з .lineup, краї згасають. */
+.page {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  min-height: 100vh;
+  container-type: inline-size;
+}
+
+.page::before,
+.page::after {
+  position: fixed;
+  z-index: -3;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 45%, var(--glow), transparent);
+  content: '';
+  pointer-events: none;
+}
+
+.page::after {
+  z-index: -1;
+  background: radial-gradient(ellipse 80% 80% at 50% 45%, transparent 40%, var(--bg));
+}
+
 /* Креслення: одиниця SVG дорівнює метру, товщина ліній лишається в пікселях. */
 .lineup {
+  /* Пікселів на метр; ціле число, щоб лінії сітки були чіткі. */
+  --m: max(14px, round(down, min(100cqw - 32px, 1168px) / 58, 1px));
+  position: relative;
+  margin-top: 16px;
+}
+
+/* Дві сітки: велика на тлі сторінки (5 м), дрібна на панелях літаків (1 м). */
+.lineup::before,
+.drawing {
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+}
+
+.lineup::before {
+  position: absolute;
+  z-index: -2;
+  inset: calc(var(--m) * -200);
+  background-size: calc(var(--m) * 5) calc(var(--m) * 5);
+  content: '';
+  pointer-events: none;
+}
+
+.lineup-scroll {
   overflow-x: auto;
 }
 
-.defs {
-  position: absolute;
-}
-
+/* Панель із проміжком займає 40 м, тож кожна стоїть на лінії великої сітки. */
 .drawing {
   display: block;
-  width: 100%;
-  min-width: 800px;
-  margin-top: 16px;
+  width: calc(var(--m) * 58);
+  height: calc(var(--m) * 37);
+  border-radius: 10px;
+  background-color: var(--sheet);
+  background-size: var(--m) var(--m);
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+
+.drawing + .drawing {
+  margin-top: calc(var(--m) * 3);
 }
 
 .drawing :is(path, circle, ellipse) {
   vector-effect: non-scaling-stroke;
-}
-
-#grid path {
-  fill: none;
-  stroke: var(--ink);
-  stroke-opacity: 0.08;
-  stroke-width: 0.04;
 }
 
 :is(.body, .hull, .glass, .intake, .tyre, .hub) {

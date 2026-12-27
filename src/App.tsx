@@ -28,14 +28,16 @@ export function App() {
         </button>
         <LangMenu onChange={changeLang} />
       </nav>
-      <main>
-        <h1>{t.title}</h1>
-        <p className="muted">
-          {t.lead}. {t.inProgress}
-        </p>
-        <Lineup />
-        <p className="muted">{t.scaleNote}</p>
-      </main>
+      <div className="page">
+        <main>
+          <h1>{t.title}</h1>
+          <p className="muted">
+            {t.lead}. {t.inProgress}
+          </p>
+          <Lineup />
+          <p className="muted">{t.scaleNote}</p>
+        </main>
+      </div>
       {showNote && (
         <Modal title={t.aboutDrawings} onClose={() => setShowNote(false)}>
           {t.drawingsNote.map((text) => (
