@@ -1,0 +1,246 @@
+{
+  "id": "f-4e",
+  "name": {
+    "uk": "F-4E Phantom II",
+    "en": "F-4E Phantom II"
+  },
+  "aliases": [
+    "Фантом",
+    "Ф-4",
+    "F-4"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "McDonnell Douglas",
+    "en": "McDonnell Douglas"
+  },
+  "role": "multirole",
+  "generation": "3",
+  "firstFlight": 1958,
+  "service": {
+    "from": 1961,
+    "to": null
+  },
+  "operators": [
+    "TR",
+    "GR",
+    "IR"
+  ],
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "General Electric J79-GE-17A",
+    "type": "turbojet"
+  },
+  "length": 19.2,
+  "span": 11.77,
+  "height": 5.02,
+  "wingArea": 49.2,
+  "emptyMass": 13757,
+  "maxTakeoffMass": 28030,
+  "maxSpeed": 2300,
+  "description": {
+    "uk": "Великий двомоторний винищувач-бомбардувальник, створений для авіаносців. Його впізнають за загнутими вгору кінцями крила й опущеним хвостовим оперенням.",
+    "en": "A large twin-engine fighter-bomber designed for aircraft carriers, recognised by its upturned wing tips and drooping tailplane."
+  },
+  "history": [
+    {
+      "year": 1958,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1961,
+      "text": {
+        "uk": "Phantom стає на службу у ВМС США.",
+        "en": "The Phantom enters service with the US Navy."
+      }
+    },
+    {
+      "year": 1963,
+      "text": {
+        "uk": "Перший політ версії для ВПС США.",
+        "en": "First flight of the version for the US Air Force."
+      }
+    },
+    {
+      "year": 1964,
+      "text": {
+        "uk": "Уперше воює, у В’єтнамі.",
+        "en": "First sees combat, in Vietnam."
+      }
+    },
+    {
+      "year": 1967,
+      "text": {
+        "uk": "ВПС США отримують F-4E, першу версію з вбудованою гарматою.",
+        "en": "The US Air Force receives the F-4E, the first version with a built-in cannon."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "Останні літаки будують у Японії. Усього випущено 5195.",
+        "en": "The last aircraft are built in Japan. 5,195 were made in total."
+      }
+    },
+    {
+      "year": 2016,
+      "text": {
+        "uk": "США припиняють польоти останніх Phantom, які були літаками-мішенями.",
+        "en": "The US stops flying its last Phantoms, which served as target drones."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-4B, F-4J",
+        "en": "F-4B, F-4J"
+      },
+      "text": {
+        "uk": "Версії для ВМС і морської піхоти США.",
+        "en": "Versions for the US Navy and Marine Corps."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-4C, F-4D",
+        "en": "F-4C, F-4D"
+      },
+      "text": {
+        "uk": "Перші версії для ВПС США.",
+        "en": "The first versions for the US Air Force."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-4E",
+        "en": "F-4E"
+      },
+      "text": {
+        "uk": "Версія з вбудованою гарматою, її широко експортували.",
+        "en": "Version with a built-in cannon, widely exported."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-4F",
+        "en": "F-4F"
+      },
+      "text": {
+        "uk": "Спрощена F-4E для Німеччини.",
+        "en": "Simplified F-4E for Germany."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-4G Wild Weasel",
+        "en": "F-4G Wild Weasel"
+      },
+      "text": {
+        "uk": "Літак для боротьби з радарами протиповітряної оборони.",
+        "en": "Aircraft for suppressing air defence radars."
+      }
+    },
+    {
+      "name": {
+        "uk": "RF-4",
+        "en": "RF-4"
+      },
+      "text": {
+        "uk": "Розвідувальні версії.",
+        "en": "Reconnaissance versions."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-4K, F-4M",
+        "en": "F-4K, F-4M"
+      },
+      "text": {
+        "uk": "Британські версії з двигунами Rolls-Royce Spey.",
+        "en": "British versions with Rolls-Royce Spey engines."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-4e-1.jpg",
+      "width": 960,
+      "height": 576,
+      "caption": {
+        "uk": "F-4E ВПС Туреччини на зльоті, 2014",
+        "en": "Turkish F-4E taking off, 2014"
+      },
+      "title": "Turkish Air Force F4E Phantom II MOD 45157794.jpg",
+      "author": "SAC Helen Farrer, RAF",
+      "url": "https://commons.wikimedia.org/wiki/File:Turkish_Air_Force_F4E_Phantom_II_MOD_45157794.jpg",
+      "license": {
+        "name": "OGL v1.0",
+        "url": "https://nationalarchives.gov.uk/doc/open-government-licence/version/1/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-4e-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "F-4E ВПС Туреччини в ювілейному забарвленні, 2024",
+        "en": "Turkish F-4E in an anniversary livery, 2024"
+      },
+      "title": "F-4E Phantom II Turkish Air Force 50th Flight Year Livery.jpg",
+      "author": "Batuhan Alkaya",
+      "url": "https://commons.wikimedia.org/wiki/File:F-4E_Phantom_II_Turkish_Air_Force_50th_Flight_Year_Livery.jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Aerospaceweb: F-4",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f4/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "MILAVIA: F-4",
+      "url": "https://www.milavia.net/aircraft/f-4/f-4_specs.htm",
+      "note": {
+        "uk": "Ті самі габарити й злітна маса",
+        "en": "The same dimensions and take-off mass"
+      }
+    },
+    {
+      "title": "Wikipedia: F-4",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+      "note": {
+        "uk": "Роки, історія, модифікації, оператори; швидкість 2370 км/год",
+        "en": "Years, history, variants, operators; speed 2,370 km/h"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

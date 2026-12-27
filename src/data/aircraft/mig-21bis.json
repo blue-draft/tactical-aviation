@@ -1,0 +1,224 @@
+{
+  "id": "mig-21bis",
+  "name": {
+    "uk": "МіГ-21біс",
+    "en": "MiG-21bis"
+  },
+  "aliases": [
+    "Fishbed",
+    "MiG-21",
+    "МиГ-21",
+    "МіГ-21"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "ОКБ Мікояна",
+    "en": "Mikoyan Design Bureau"
+  },
+  "role": "fighter",
+  "generation": "2",
+  "firstFlight": 1955,
+  "service": {
+    "from": 1959,
+    "to": null
+  },
+  "operators": [
+    "KP",
+    "LY",
+    "ML"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Tumansky R-25-300",
+    "type": "turbojet"
+  },
+  "length": 14.1,
+  "span": 7.154,
+  "height": 4.125,
+  "wingArea": 23,
+  "emptyMass": 5850,
+  "maxTakeoffMass": 10400,
+  "maxSpeed": 2175,
+  "description": {
+    "uk": "Легкий одномоторний винищувач із трикутним крилом і повітрозабірником у носі. Це наймасовіший надзвуковий літак в історії.",
+    "en": "A light single-engine fighter with a delta wing and a nose intake. It is the most-produced supersonic jet aircraft in history."
+  },
+  "history": [
+    {
+      "year": 1955,
+      "text": {
+        "uk": "Перші польоти прототипів: Е-2 зі стрілоподібним крилом, а потім Е-4 із трикутним.",
+        "en": "First flights of the prototypes: the swept-wing Ye-2, then the delta-wing Ye-4."
+      }
+    },
+    {
+      "year": 1959,
+      "text": {
+        "uk": "Починається виробництво МіГ-21Ф, літак стає на службу.",
+        "en": "Production of the MiG-21F begins and the aircraft enters service."
+      }
+    },
+    {
+      "year": 1966,
+      "text": {
+        "uk": "В’єтнамські МіГ-21 починають воювати проти літаків США.",
+        "en": "Vietnamese MiG-21s start fighting US aircraft."
+      }
+    },
+    {
+      "year": 1986,
+      "text": {
+        "uk": "У СРСР завершується виробництво.",
+        "en": "Production ends in the USSR."
+      }
+    },
+    {
+      "year": 2025,
+      "text": {
+        "uk": "Індія, один із найбільших користувачів, знімає МіГ-21 зі служби.",
+        "en": "India, one of the largest users, retires the MiG-21."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-21Ф-13",
+        "en": "MiG-21F-13"
+      },
+      "text": {
+        "uk": "Денний винищувач, перша масова версія.",
+        "en": "Day fighter, the first version built in large numbers."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-21ПФ",
+        "en": "MiG-21PF"
+      },
+      "text": {
+        "uk": "Всепогодний перехоплювач із радаром, 1961 рік.",
+        "en": "All-weather interceptor with a radar, 1961."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-21МФ",
+        "en": "MiG-21MF"
+      },
+      "text": {
+        "uk": "Пізніша версія з потужнішим двигуном, багато літаків пішло на експорт.",
+        "en": "Later version with a more powerful engine, widely exported."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-21біс",
+        "en": "MiG-21bis"
+      },
+      "text": {
+        "uk": "Остання велика серія, з двигуном Р-25.",
+        "en": "The last major production version, with the R-25 engine."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-21УМ",
+        "en": "MiG-21UM"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія МіГ-21МФ.",
+        "en": "Two-seat trainer version of the MiG-21MF."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mig-21bis-1.jpg",
+      "width": 960,
+      "height": 650,
+      "caption": {
+        "uk": "МіГ-21біс ВПС Хорватії в польоті, 2020",
+        "en": "Croatian MiG-21bis in flight, 2020"
+      },
+      "title": "Croatian MiG-21 (cropped).jpg",
+      "author": "Gojanovic123456789",
+      "url": "https://commons.wikimedia.org/wiki/File:Croatian_MiG-21_(cropped).jpg",
+      "license": {
+        "name": "CC BY-SA 4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mig-21bis-2.jpg",
+      "width": 960,
+      "height": 547,
+      "caption": {
+        "uk": "Колишній фінський МіГ-21біс на даху магазину в Гельсінкі, 2013",
+        "en": "Former Finnish MiG-21bis on a shop roof in Helsinki, 2013"
+      },
+      "title": "MiG 21 BIS MG-130.jpg",
+      "author": "Htm",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG_21_BIS_MG-130.jpg",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "length",
+    "maxTakeoffMass"
+  ],
+  "sources": [
+    {
+      "title": "MILAVIA: MiG-21",
+      "url": "https://www.milavia.net/aircraft/mig-21/mig-21_specs.htm",
+      "note": {
+        "uk": "Габарити МіГ-21біс без штанги, злітна маса, швидкість",
+        "en": "MiG-21bis dimensions without the probe, take-off mass, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: MiG-21",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+      "note": {
+        "uk": "Маса порожнього, роки, історія, оператори; довжина 14,7 м, злітна маса 8800–10 400 кг залежно від смуги",
+        "en": "Empty mass, years, history, operators; length 14.7 m, take-off mass 8,800–10,400 kg depending on the runway"
+      }
+    },
+    {
+      "title": "Wikipedia: MiG-21 variants",
+      "url": "https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_variants",
+      "note": {
+        "uk": "Модифікації",
+        "en": "Variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: MiG-21",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mig21/",
+      "note": {
+        "uk": "Площа крила, розмах",
+        "en": "Wing area, span"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

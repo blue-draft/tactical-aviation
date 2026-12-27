@@ -1,0 +1,200 @@
+{
+  "id": "f-14a",
+  "name": {
+    "uk": "F-14A Tomcat",
+    "en": "F-14A Tomcat"
+  },
+  "aliases": [
+    "Томкет",
+    "Ф-14",
+    "F-14"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Grumman",
+    "en": "Grumman"
+  },
+  "role": "fighter",
+  "generation": "4",
+  "firstFlight": 1970,
+  "service": {
+    "from": 1974,
+    "to": null
+  },
+  "operators": [
+    "IR"
+  ],
+  "crew": 2,
+  "engines": {
+    "count": 2,
+    "name": "Pratt & Whitney TF30-P-414A",
+    "type": "turbofan"
+  },
+  "length": 19.1,
+  "span": 19.54,
+  "spanSwept": 11.65,
+  "height": 4.88,
+  "wingArea": 52.49,
+  "emptyMass": 18190,
+  "maxTakeoffMass": 33725,
+  "maxSpeed": 2517,
+  "description": {
+    "uk": "Важкий палубний винищувач зі змінною стрілоподібністю крила. Він захищав авіаносці ВМС США від літаків і ракет на великій відстані.",
+    "en": "A heavy carrier-based fighter with a variable-sweep wing. It protected US Navy carriers from aircraft and missiles at long range."
+  },
+  "history": [
+    {
+      "year": 1969,
+      "text": {
+        "uk": "ВМС США обирають проєкт Grumman.",
+        "en": "The US Navy selects the Grumman design."
+      }
+    },
+    {
+      "year": 1970,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1974,
+      "text": {
+        "uk": "F-14 стає на службу у ВМС США.",
+        "en": "The F-14 enters service with the US Navy."
+      }
+    },
+    {
+      "year": 1976,
+      "text": {
+        "uk": "Перші літаки отримує Іран, єдиний іноземний покупець.",
+        "en": "Iran, the only foreign buyer, receives its first aircraft."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "Перші повітряні перемоги ВМС США на F-14, над затокою Сидра.",
+        "en": "The US Navy’s first F-14 air victories, over the Gulf of Sidra."
+      }
+    },
+    {
+      "year": 2006,
+      "text": {
+        "uk": "ВМС США знімають F-14 зі служби. Літає лише Іран.",
+        "en": "The US Navy retires the F-14. Only Iran still flies it."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-14A",
+        "en": "F-14A"
+      },
+      "text": {
+        "uk": "Перша версія, з двигунами TF30.",
+        "en": "The first version, with TF30 engines."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-14B",
+        "en": "F-14B"
+      },
+      "text": {
+        "uk": "Нові потужніші двигуни F110. Спершу мала назву F-14A+.",
+        "en": "New, more powerful F110 engines. First called the F-14A+."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-14D Super Tomcat",
+        "en": "F-14D Super Tomcat"
+      },
+      "text": {
+        "uk": "Остання версія з новою електронікою, з 1991 року.",
+        "en": "The final version, with new avionics, from 1991."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-14a-1.jpg",
+      "width": 960,
+      "height": 618,
+      "caption": {
+        "uk": "F-14A ВМС США після зльоту, 1989",
+        "en": "US Navy F-14A after take-off, 1989"
+      },
+      "title": "F-14 Tomcat with landing gear down.jpg",
+      "author": "PH2 Bruce Trombecky, U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:F-14_Tomcat_with_landing_gear_down.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-14a-2.jpg",
+      "width": 960,
+      "height": 693,
+      "caption": {
+        "uk": "F-14D ВМС США з розкладеним крилом, 2005",
+        "en": "US Navy F-14D with its wings spread, 2005"
+      },
+      "title": "US Navy 051105-F-5480T-005 An F-14D Tomcat conducts a mission over the Persian Gulf-region.jpg",
+      "author": "U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:US_Navy_051105-F-5480T-005_An_F-14D_Tomcat_conducts_a_mission_over_the_Persian_Gulf-region.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Aerospaceweb: F-14",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f14/",
+      "note": {
+        "uk": "Габарити, площа крила, маси",
+        "en": "Dimensions, wing area, masses"
+      }
+    },
+    {
+      "title": "MILAVIA: F-14",
+      "url": "https://www.milavia.net/aircraft/f-14/f-14_specs.htm",
+      "note": {
+        "uk": "Ті самі габарити, злітна маса, швидкість",
+        "en": "The same dimensions, take-off mass, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: F-14",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+      "note": {
+        "uk": "Роки, історія, модифікації, оператори; довжина 19,13 м",
+        "en": "Years, history, variants, operators; length 19.13 m"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

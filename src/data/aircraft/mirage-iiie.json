@@ -1,0 +1,212 @@
+{
+  "id": "mirage-iiie",
+  "name": {
+    "uk": "Mirage IIIE",
+    "en": "Mirage IIIE"
+  },
+  "aliases": [
+    "Міраж 3",
+    "Mirage 3",
+    "Міраж III"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "manufacturer": {
+    "uk": "Dassault",
+    "en": "Dassault"
+  },
+  "role": "multirole",
+  "generation": "2",
+  "firstFlight": 1956,
+  "service": {
+    "from": 1961,
+    "to": null
+  },
+  "operators": [
+    "PK"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "SNECMA Atar 09C",
+    "type": "turbojet"
+  },
+  "length": 15.03,
+  "span": 8.22,
+  "height": 4.5,
+  "wingArea": 34.85,
+  "emptyMass": 7050,
+  "maxTakeoffMass": 13700,
+  "maxSpeed": 2350,
+  "description": {
+    "uk": "Одномоторний винищувач із трикутним крилом без горизонтального оперення. Mirage IIIE є багатоцільовою версією з довшим фюзеляжем.",
+    "en": "A single-engine fighter with a delta wing and no tailplane. The Mirage IIIE is the multirole version with a longer fuselage."
+  },
+  "history": [
+    {
+      "year": 1956,
+      "text": {
+        "uk": "Перший політ прототипу.",
+        "en": "First flight of the prototype."
+      }
+    },
+    {
+      "year": 1958,
+      "text": {
+        "uk": "Першим із західноєвропейських бойових літаків удвічі перевищує швидкість звуку в горизонтальному польоті.",
+        "en": "Becomes the first Western European combat aircraft to exceed Mach 2 in level flight."
+      }
+    },
+    {
+      "year": 1961,
+      "text": {
+        "uk": "Mirage IIIC стає на службу у Франції. Того ж року злітає прототип Mirage IIIE.",
+        "en": "The Mirage IIIC enters French service. The Mirage IIIE prototype flies the same year."
+      }
+    },
+    {
+      "year": 1967,
+      "text": {
+        "uk": "Ізраїльські Mirage III воюють у Шестиденній війні. Пакистан замовляє свої перші літаки.",
+        "en": "Israeli Mirage IIIs fight in the Six-Day War. Pakistan orders its first aircraft."
+      }
+    },
+    {
+      "year": 1988,
+      "text": {
+        "uk": "Франція знімає зі служби Mirage IIIC, а Австралія свої Mirage III.",
+        "en": "France retires the Mirage IIIC, and Australia its Mirage IIIs."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Mirage IIIC",
+        "en": "Mirage IIIC"
+      },
+      "text": {
+        "uk": "Перехоплювач, перша велика серія.",
+        "en": "Interceptor, the first major production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage IIIB, IIID",
+        "en": "Mirage IIIB, IIID"
+      },
+      "text": {
+        "uk": "Двомісні навчальні версії.",
+        "en": "Two-seat trainer versions."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage IIIE",
+        "en": "Mirage IIIE"
+      },
+      "text": {
+        "uk": "Багатоцільова версія з фюзеляжем, довшим на 30 см.",
+        "en": "Multirole version with a fuselage 30 cm longer."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Mirage IIIR",
+        "en": "Mirage IIIR"
+      },
+      "text": {
+        "uk": "Розвідник.",
+        "en": "Reconnaissance version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage IIIO",
+        "en": "Mirage IIIO"
+      },
+      "text": {
+        "uk": "Версія для Австралії.",
+        "en": "Version for Australia."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage 5",
+        "en": "Mirage 5"
+      },
+      "text": {
+        "uk": "Ударний літак на основі Mirage III.",
+        "en": "Ground-attack aircraft based on the Mirage III."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mirage-iiie-1.jpg",
+      "width": 960,
+      "height": 623,
+      "caption": {
+        "uk": "Mirage IIIE ВПС Франції, 1987",
+        "en": "French Mirage IIIE, 1987"
+      },
+      "title": "Mirage-3E-615 (14149407771).jpg",
+      "author": "wiltshirespotter",
+      "url": "https://commons.wikimedia.org/wiki/File:Mirage-3E-615_(14149407771).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mirage-iiie-2.jpg",
+      "width": 960,
+      "height": 648,
+      "caption": {
+        "uk": "Двомісний Mirage IIID та одномісний Mirage IIIO ВПС Австралії, 1980",
+        "en": "Two-seat Mirage IIID and single-seat Mirage IIIO of Australia, 1980"
+      },
+      "title": "Two Mirage III of the Royal Australian Air Force 1.JPEG",
+      "author": "TSgt Curt Eddings, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_Mirage_III_of_the_Royal_Australian_Air_Force_1.JPEG",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Aerospaceweb: Mirage III",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mirage3/",
+      "note": {
+        "uk": "Габарити, площа крила, маси, швидкість",
+        "en": "Dimensions, wing area, masses, speed"
+      }
+    },
+    {
+      "title": "Wikipedia: Mirage III",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_III",
+      "note": {
+        "uk": "Ті самі габарити й маси, роки, історія, модифікації, оператори",
+        "en": "The same dimensions and masses, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

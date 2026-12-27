@@ -71,3 +71,11 @@ F-15C, F/A-18C, Tornado IDS, Typhoon and MiG-31 are own schematics in metres, no
 - F/A-18C and Typhoon: the published span is measured over the wingtip rails or pods, so these are drawn as thin bars at the tips.
 - Tornado: the solid wing is at 25 degrees, the dashed one at 67. Length is taken with the nose probe.
 - MiG-31: the main wheels stand one behind the other and slightly offset; the height differs between sources (6.15 and 6.456 m).
+
+## Stage 6, group 2
+
+MiG-21bis, F-4E, Mirage IIIE and F-14A are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `Polish Air Force MiG-21 over Dutch Airspace in 1999 2156 018807.jpg` (CC BY-SA 4.0), `Greek phantom 7487 lands arp.jpg` (public domain), `Mirage III MG 1487.jpg` (Rama, CC BY-SA 2.0 fr) and `F-14A Tomcat of VF-126 c1993.jpg` (public domain).
+
+- MiG-21bis: length 14.1 m is without the nose probe (MILAVIA; Wikipedia says 14.7). The probe is drawn shorter than the real one, because no source for the length with it was found.
+- F-4E: the outer wing panels are raised 12 degrees and the tailplane droops 23 degrees (Wikipedia).
+- F-14A: the solid wing is at 20 degrees, the dashed one at 68.
