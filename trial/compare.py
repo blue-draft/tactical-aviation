@@ -23,55 +23,69 @@ def both(half, sx, sy, x0, y0, flip):
 
 
 def mig29_views():
-    # Illustration coordinates, scaled to the museum dimensions in credits.html.
+    # Own schematic in metres (x from the probe tip, z up). Shapes were checked by eye against free photos, nothing was traced.
+    # The wing is calculated from the area and leading edge sweep; the gear, chords and cant are approximate.
+    length, half_span, height, area = 17.32, 11.36 / 2, 4.73, 38
+    lead, tip_chord = half_span * tan(radians(42)), 1.27
+    apex = 7.2
+    root_rear = round(apex + 2 * area / (2 * half_span) - tip_chord, 3)
+    tip_front = round(apex + lead, 3)
+    tip_rear = round(tip_front + tip_chord, 3)
+
+    def edge(y):
+        return round(apex + y * tan(radians(42)), 3)
+
+    def gear_wheel(x, r):
+        return f'<circle class="tyre" cx="{x}" cy="{r}" r="{r}"/><circle class="hub" cx="{x}" cy="{r}" r="{r * .48}"/>'
     side = ''.join([
-        shape('gear', 'M226 198L236 284M235 272L270 204M531 201L548 277L584 206'),
-        wheel(236, 16), wheel(548, 23),
-        shape('body', 'M602 154L809 0H865L912 137L948 157Z'),
-        lines((748, 111, 828, 17), (828, 17, 871, 17), (748, 111, 902, 111)),
-        shape('intake', 'M841 137L947 146V209L847 213Z'),
-        shape('hull', 'M20 183Q67 150 150 142L216 128Q318 111 476 134L790 137L881 131V215L686 219L556 235L349 228L294 189L135 197Z'),
-        shape('glass', 'M162 140Q204 86 270 107L330 127L230 128Z'),
-        shape('body', 'M291 181L503 182L700 210L563 235L339 230Z'),
-        shape('intake', 'M290 181L325 190L349 229L334 229Z'),
-        shape('body', 'M166 162Q316 140 490 149L751 166L522 173Z'),
-        shape('body', 'M760 163L889 154L1000 171L894 177Z'),
-        shape('probe', 'M0 184L22 183'),
-        lines((133, 145, 143, 196), (244, 103, 252, 126), (387, 190, 413, 232),
-              (560, 187, 595, 209), (737, 181, 735, 217), (909, 145, 909, 210)),
+        shape('gear', 'M6.75 1.8L7.1 .3M10.6 1.3L10.77 .4M11.3 1.3L10.85 .75'),
+        gear_wheel(7.1, .29), gear_wheel(10.77, .42),
+        shape('body dark', 'M14.2 1.98L15.75 1.86V1.12L14.2 1Z'),
+        lines((14.75, 1.94, 14.75, 1.05), (15.25, 1.9, 15.25, 1.08)),
+        shape('hull', 'M1 1.72Q1.7 2.05 2.65 2.22L4.2 2.52L6.3 2.86Q8.3 2.8 10.2 2.44L13 2.12L15.3 1.98V1.72L14.2 1.7L6.6 1.68L4.6 1.45L2.65 1.36Q1.6 1.45 1 1.72Z'),
+        shape('body', 'M6.55 1.78L7.75 .86Q8.6 .78 9.4 .86L12 .98L14.25 1V1.98L9 1.95Z'),
+        shape('intake', 'M6.55 1.78L7.75 .86L8 .85L6.95 1.79Z'),
+        shape('glass', 'M4.2 2.52Q4.75 3.02 5.2 3.12Q5.8 3.14 6.55 2.86L6.2 2.66L4.4 2.44Z'),
+        shape('body', f'M11.1 2.18Q12 2.26 12.6 2.6L14.85 4.62Q15 {height} 15.15 {height}L15.72 4.45V3.6L15.85 3.55V2.2L15.6 1.35L15 1.4L14.4 1.95Z'),
+        lines((15.72, 3.6, 15.1, 3.55), (15.1, 3.55, 14.95, 2.2), (14.65, 4.42, 15.72, 4.35), (12.6, 2.6, 13, 2.1)),
+        shape('body', f'M4.7 2.02Q6.8 2.12 8.8 2.1L{root_rear} 2L{tip_rear} 1.72H{tip_front}L8.8 1.92Q6.6 1.9 4.7 2.02Z'),
+        shape('body', 'M13.5 1.9L15.2 1.92L17.32 1.55L16.3 1.6Z'),
+        lines((2.65, 2.22, 2.65, 1.36), (4.75, 2.72, 4.95, 2.5), (3.7, 2.42, 3.7, 1.42), (9.4, 1.9, 9.4, .86), (12, 1.8, 12, .98), (8.2, 2.79, 8.2, 2.12)),
+        shape('probe', 'M0 1.72H1'),
     ])
     half = ''.join([
-        shape('body', 'M712 65L930 205L1000 197L922 70Z'),
-        shape('body', 'M182 27Q295 58 371 109L614 300H682L693 127L850 83Z'),
-        lines((399, 110, 623, 287), (652, 300, 654, 131), (654, 131, 698, 131),
-              (655, 211, 688, 211), (786, 97, 950, 199)),
-        shape('intake', 'M842 20H947V84H842Z'),
-        shape('hull', 'M226 22L390 95L683 104L862 90V12H520Z'),
-        shape('body', 'M601 83L809 107L917 99L793 82Z'),
-        lines((418, 73, 799, 62), (754, 23, 754, 89)),
+        shape('body dark', 'M14.2 .5V1.44L15.75 1.36V.58Z'),
+        shape('body', f'M4.7 .5Q6.6 .78 7.6 1.3Q8.3 1.65 {edge(2)} 2L{tip_front} {half_span}H{tip_rear}L{root_rear} 0H4.7Z'),
+        shape('body', 'M13.4 1.6L13.7 1.95L16 3.9L17.32 3.78L15.95 1.62Z'),
+        lines((edge(2) + .45, 2, tip_front + .2, half_span), (11.72, 1.7, 12.9, half_span), (11.95, 3.6, 13.1, 3.6), (4.95, .5, 9, 1.5)),
+        shape('hull', 'M9 1.5L14.2 1.52L15.9 1.75V1.5L14.25 1.46V.48H15.3V0'),
+        shape('body', 'M11.1 1.5L12.6 1.56L15.15 1.95L15.75 1.9L15.85 1.62L14.4 1.5Z'),
+        lines((9.4, .5, 14.2, .5), (12.2, .5, 12.2, 1.5), (9.4, .5, 9.4, 1.5)),
     ])
-    plan = ''.join([
+    top = ''.join([
         pair(half, 'y'),
-        shape('hull', 'M20 0Q79 -32 165 -33L420 -51Q531 -44 673 -15L806 -10V10L673 15Q531 44 420 51L165 33Q79 32 20 0Z'),
-        shape('glass', 'M162 0Q210 -45 282 -20L330 0L282 20Q210 45 162 0Z'),
-        lines((131, -31, 131, 31), (251, -26, 251, 26), (447, -46, 447, 46)),
-        shape('probe', 'M0 0H20'),
+        shape('hull', 'M1 0Q1.7 -.4 2.65 -.5L4.7 -.56Q6.6 -.62 8.5 -.5Q10.8 -.3 13 -.2H15.3V.2H13Q10.8 .3 8.5 .5Q6.6 .62 4.7 .56L2.65 .5Q1.7 .4 1 0Z'),
+        shape('glass', 'M4.2 0Q4.4 .36 5 .44Q5.8 .42 6.55 0Q5.8 -.42 5 -.44Q4.4 -.36 4.2 0Z'),
+        shape('panel', 'M4.85 -.43Q4.65 0 4.85 .43'), lines((2.65, -.5, 2.65, .5), (3.7, -.53, 3.7, .53)),
+        shape('probe', 'M0 0H1'),
     ])
     half = ''.join([
-        shape('gear', 'M68 216L91 278L101 204'),
-        shape('tyre', 'M81 300V260Q91 249 101 260V300Z'),
-        shape('body', 'M68 178L101 0H106L89 159L207 172Z'),
-        shape('body', 'M0 143L105 150L300 179V185L104 170L85 225H26L14 181Z'),
-        shape('intake', 'M27 174H94L83 214H38Z'),
+        shape('gear', 'M1.2 1.2L1.5 .5'),
+        shape('tyre', 'M1.42 .06Q1.55 -.06 1.68 .06V.78Q1.55 .9 1.42 .78Z'),
+        shape('body', f'M1.52 1.95L1.9 {height}H1.95L1.7 1.95Z'),
+        shape('body', 'M1.5 1.86L3.9 1.6V1.56L1.5 1.74Z'),
+        shape('body', f'M0 2.3L.6 2.2L1.9 2.05L{half_span} 1.74V1.69L1.9 1.85L1.5 1.75H0Z'),
+        shape('body', 'M.42 1.8H1.5L1.42 .98Q1.38 .84 1.25 .84H.68Q.55 .84 .52 .98Z'),
+        shape('intake', 'M.54 1.68H1.38L1.31 1.02Q1.3 .95 1.22 .95H.72Q.64 .95 .62 1.02Z'),
     ])
     front = ''.join([
-        pair(half, 'x'), shape('glass', 'M-29 155Q-28 102 0 102Q28 102 29 155Z'),
-        shape('hull', 'M-88 151Q0 104 88 151L40 166Q0 204 -40 166Z'),
-        '<ellipse class="body" cy="166" rx="32" ry="30"/>',
-        shape('gear', 'M0 197V282'),
-        pair(shape('tyre', 'M2 300V273Q8 265 14 273V300Z'), 'x'),
+        shape('gear', 'M0 1.5V.4'), pair(half, 'x'),
+        pair(shape('tyre', 'M.05 .04Q.12 -.03 .19 .04V.54Q.12 .61 .05 .54Z'), 'x'),
+        shape('hull', 'M0 1.32Q.55 1.36 .6 1.9Q.62 2.5 .36 2.74Q.2 2.86 0 2.86Q-.2 2.86 -.36 2.74Q-.62 2.5 -.6 1.9Q-.55 1.36 0 1.32Z'),
+        '<circle class="body" cy="1.78" r=".43"/>',
+        shape('glass', 'M-.42 2.56Q-.44 3.13 0 3.13Q.44 3.13 .42 2.56Q0 2.44 -.42 2.56Z'),
     ])
-    return views('МіГ-29', 17.32, 11.36, 4.73, side, plan, front)
+    return dict(name='МіГ-29', length=length, side=place(side, 1, -1, 0, 0), top=top, front=place(front, 1, -1, 0, 0))
 
 
 def su27_views():
@@ -484,7 +498,7 @@ def sheet(planes):
             f'{"".join(out)}</svg>')
 
 
-sheets = sheet([f16_views(), mirage2000_views(), su25_views()]) + sheet([gripen_views(), rafale_views(), mig29_views()]) + sheet([su27_views(), su24_views()])
+sheets = sheet([gripen_views(), mirage2000_views(), f16_views()]) + sheet([rafale_views(), su25_views(), mig29_views()]) + sheet([su27_views(), su24_views()])
 
 css = f16.css.replace('font-size:.62px', 'font-size:1px').replace('font-size:.45px', 'font-size:.75px') + '''
 svg path,svg circle,svg ellipse{vector-effect:non-scaling-stroke}

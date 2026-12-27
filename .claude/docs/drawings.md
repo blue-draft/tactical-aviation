@@ -35,3 +35,16 @@ These notes concern earlier trial files only. Do not republish old exports as th
 | JAS 39C Gripen (used) | Own schematic in `trial/compare.py`, drawn in metres, nothing traced | Own work | Length 14.1, span 8.4, height 4.5 m ([Saab foldout](https://www.saab.com/globalassets/products/aeronautics/gripen-c-series/gripen_c-foldout.pdf)). [Saab factsheet](https://www.saab.com/globalassets/products/aeronautics/gripen-c-series/gripen_c_factsheet.pdf) gives 14.9 m overall; the 0.8 m difference is drawn as the nose probe (assumption). Wing calculated from 30 m² ([Wikipedia](https://en.wikipedia.org/wiki/Saab_JAS_39_Gripen)) and a 45° leading edge; the angle was seen only in a search summary, and another source gives 25.54 m². Shape notes: [Aircraft Recognition Guide](https://www.aircraftrecognitionguide.com/saab-39-gripen). Fuselage, fin, canards, leading-edge sawtooth, straight trailing edge, wheelbase (5.2 m) and track (2.4 m) are approximate and have no source yet: check in step 1.5. |
 
 - Commons limits automated requests: one at a time, with a pause.
+
+## MiG-29 shape correction (step 1.5, 27 Dec 2026)
+
+`mig29_views` was redrawn in metres. Nothing was traced; the shape was compared by eye with free photos from Commons, which are not stored in the repository:
+
+- `Mikoyan-Gurevich MiG-29 (9-12), Russia - Air Force AN0753349.jpg` and `AN2253129.jpg`, Mike Freer, GFDL 1.2; `AN0762084.jpg`, Anthony Noble, GFDL 1.2
+- `MIG-29 Fulcrum (3253214505).jpg`, Jerry Gunner, CC BY 2.0
+- `MiG-29 (52500847037).jpg` and `(52501889068).jpg`, slezo, CC BY 2.0
+- `Mikoyan MiG-29G '4109' (13387758073).jpg`, Alan Wilson, CC BY-SA 2.0
+- `20240402 102146 MiG-29 side / rear MilHistMus-Astana 301dpi.jpg`, Zenwort, CC BY-SA 4.0
+- `14blue Mig-29 Fulcrum demo ... (48693123067).jpg` and `(48693129547).jpg`, Jim van de Burgt, tagged CC0 but watermarked with a copyright sign: do not reuse
+
+Still without a source: wing area 38 m², leading edge 42° (Wikipedia says about 40°), tip chord 1.27 m, wheelbase 3.67 m, track 3.10 m, fin cant. No photo from directly above or below was found, so the top view is the least certain.
