@@ -124,3 +124,11 @@ F-104G, F-105D, MiG-19S, MiG-23MLD and JA 37 Viggen are own schematics in metres
 
 - MiG-19S: the length is without the air data probe, which is drawn as a thin line; its span is given as 9.0 or 9.2 m.
 - MiG-23MLD: the dashed line shows the wing fully swept, as on the Su-24M.
+
+## Stage 6, group 9
+
+F/A-18E, AV-8B, F-5E, Mirage F1C and Su-35S are own schematics in metres, nothing traced. The F/A-18E and Su-35S start from our own F/A-18C and Su-34 schematics. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `Four Super Hornets.jpg` (public domain), `Harrier AV-8B banking left, revealing under-fuselage section.jpg` (CC BY 2.0), `F-5 E Tiger II Mexico.jpg` (CC BY-SA 4.0) and `Mirage F1ED (12549140495).jpg` (CC BY-SA 2.0).
+
+- F-5E: sources give 14.45 or 14.69 m for the length; the larger one is drawn.
+- Su-35S: 15.3 m is the span in the main source; the other gives 14.7 m, as on the Su-27.
+- F-5E and Mirage F1C have no `generation`: the sources used do not state it.

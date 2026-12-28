@@ -1,0 +1,189 @@
+{
+  "id": "f-5e",
+  "name": {
+    "uk": "F-5E Tiger II",
+    "en": "F-5E Tiger II"
+  },
+  "aliases": [
+    "Тайгер",
+    "Ф-5",
+    "F-5",
+    "Freedom Fighter"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Northrop",
+    "en": "Northrop"
+  },
+  "role": "fighter",
+  "firstFlight": 1959,
+  "service": {
+    "from": 1964,
+    "to": null
+  },
+  "operators": [
+    "BR",
+    "IR",
+    "CH"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "General Electric J85-GE-21",
+    "type": "turbojet"
+  },
+  "length": 14.69,
+  "span": 8.13,
+  "height": 4.08,
+  "wingArea": 17.28,
+  "emptyMass": 4347,
+  "maxTakeoffMass": 11192,
+  "maxSpeed": 1745,
+  "description": {
+    "uk": "Легкий і недорогий винищувач, який США будували передусім для союзників. На навчаннях він часто грає роль противника.",
+    "en": "A light, inexpensive fighter that the USA built mainly for its allies. In exercises it often plays the opponent."
+  },
+  "history": [
+    {
+      "year": 1959,
+      "text": {
+        "uk": "Перший політ прототипу.",
+        "en": "First flight of the prototype."
+      }
+    },
+    {
+      "year": 1964,
+      "text": {
+        "uk": "На службу стає F-5A.",
+        "en": "The F-5A enters service."
+      }
+    },
+    {
+      "year": 1972,
+      "text": {
+        "uk": "Перший політ F-5E.",
+        "en": "First flight of the F-5E."
+      }
+    },
+    {
+      "year": 1973,
+      "text": {
+        "uk": "ВПС США отримують перший F-5E.",
+        "en": "The US Air Force receives its first F-5E."
+      }
+    },
+    {
+      "year": 1987,
+      "text": {
+        "uk": "Завершується виробництво.",
+        "en": "Production ends."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-5A Freedom Fighter",
+        "en": "F-5A Freedom Fighter"
+      },
+      "text": {
+        "uk": "Перша версія.",
+        "en": "The first version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-5E Tiger II",
+        "en": "F-5E Tiger II"
+      },
+      "text": {
+        "uk": "Потужніші двигуни, більше пального, радар.",
+        "en": "More powerful engines, more fuel, a radar."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-5F",
+        "en": "F-5F"
+      },
+      "text": {
+        "uk": "Двомісна версія F-5E.",
+        "en": "Two-seat version of the F-5E."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-5N",
+        "en": "F-5N"
+      },
+      "text": {
+        "uk": "Колишні швейцарські літаки для навчань ВМС США.",
+        "en": "Former Swiss aircraft used in US Navy exercises."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-5e-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Швейцарський F-5E, 2012",
+        "en": "Swiss F-5E, 2012"
+      },
+      "title": "J-3005.jpg",
+      "author": "Peng Chen",
+      "url": "https://commons.wikimedia.org/wiki/File:J-3005.jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-28"
+    },
+    {
+      "file": "f-5e-2.jpg",
+      "width": 960,
+      "height": 548,
+      "caption": {
+        "uk": "F-5N ВМС США, 2014",
+        "en": "US Navy F-5N, 2014"
+      },
+      "title": "F-5N of VFC-111 at NAS Key West in November 2014.JPG",
+      "author": "Brian Morales, U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:F-5N_of_VFC-111_at_NAS_Key_West_in_November_2014.JPG",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-28"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "length",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: F-5",
+      "url": "https://en.wikipedia.org/wiki/Northrop_F-5",
+      "note": {
+        "uk": "Габарити й маси F-5E (переведено з футів і фунтів), роки, історія, модифікації, оператори",
+        "en": "F-5E dimensions and masses (converted from feet and pounds), years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-5",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f5/",
+      "note": {
+        "uk": "Швидкість; довжина 14,45 м, решта майже збігається",
+        "en": "Speed; length 14.45 m, the rest almost agrees"
+      }
+    }
+  ]
+}

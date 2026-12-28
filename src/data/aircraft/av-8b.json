@@ -1,0 +1,187 @@
+{
+  "id": "av-8b",
+  "name": {
+    "uk": "AV-8B Harrier II",
+    "en": "AV-8B Harrier II"
+  },
+  "aliases": [
+    "Гаррієр",
+    "Harrier",
+    "AV-8B"
+  ],
+  "countries": [
+    "US",
+    "GB"
+  ],
+  "manufacturer": {
+    "uk": "McDonnell Douglas / British Aerospace",
+    "en": "McDonnell Douglas / British Aerospace"
+  },
+  "role": "attack",
+  "firstFlight": 1978,
+  "service": {
+    "from": 1985,
+    "to": null
+  },
+  "operators": [
+    "IT",
+    "ES"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Rolls-Royce Pegasus",
+    "type": "turbofan"
+  },
+  "length": 14.12,
+  "span": 9.25,
+  "height": 3.55,
+  "wingArea": 22.61,
+  "emptyMass": 6340,
+  "maxTakeoffMass": 14061,
+  "maxSpeed": 1083,
+  "description": {
+    "uk": "Ударний літак, який може злітати з короткої смуги й сідати вертикально: чотири сопла повертають тягу вниз. Друге покоління британського Harrier.",
+    "en": "An attack aircraft that can take off from a short strip and land vertically: four nozzles turn the thrust downwards. The second generation of the British Harrier."
+  },
+  "history": [
+    {
+      "year": 1978,
+      "text": {
+        "uk": "Перший політ прототипу YAV-8B.",
+        "en": "First flight of the YAV-8B prototype."
+      }
+    },
+    {
+      "year": 1981,
+      "text": {
+        "uk": "Перший політ AV-8B.",
+        "en": "First flight of the AV-8B."
+      }
+    },
+    {
+      "year": 1985,
+      "text": {
+        "uk": "Літак стає на службу в Корпусі морської піхоти США.",
+        "en": "The aircraft enters service with the US Marine Corps."
+      }
+    },
+    {
+      "year": 1993,
+      "text": {
+        "uk": "Починаються поставки AV-8B Plus із радаром.",
+        "en": "Deliveries of the AV-8B Plus with a radar begin."
+      }
+    },
+    {
+      "year": 2026,
+      "text": {
+        "uk": "Морська піхота США знімає літак зі служби.",
+        "en": "The US Marine Corps retires the aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "AV-8B",
+        "en": "AV-8B"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "AV-8B Plus",
+        "en": "AV-8B Plus"
+      },
+      "text": {
+        "uk": "Версія з радаром.",
+        "en": "Version with a radar."
+      }
+    },
+    {
+      "name": {
+        "uk": "TAV-8B",
+        "en": "TAV-8B"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Harrier GR.5, GR.7, GR.9",
+        "en": "Harrier GR.5, GR.7, GR.9"
+      },
+      "text": {
+        "uk": "Британські версії.",
+        "en": "British versions."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "av-8b-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "AV-8B висить у повітрі, 2005",
+        "en": "AV-8B hovering, 2005"
+      },
+      "title": "United States Marine Corps AV-8B Harrier II hovering.jpg",
+      "author": "D. Miller",
+      "url": "https://commons.wikimedia.org/wiki/File:United_States_Marine_Corps_AV-8B_Harrier_II_hovering.jpg",
+      "license": {
+        "name": "CC BY 2.0",
+        "url": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      "reviewed": "2026-12-28"
+    },
+    {
+      "file": "av-8b-2.jpg",
+      "width": 960,
+      "height": 616,
+      "caption": {
+        "uk": "Іспанський Harrier, 2019",
+        "en": "Spanish Harrier, 2019"
+      },
+      "title": "EAV-8B RIAT 2019.jpg",
+      "author": "Airwolfhound",
+      "url": "https://commons.wikimedia.org/wiki/File:EAV-8B_RIAT_2019.jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-28"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "wingArea"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: AV-8B",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_AV-8B_Harrier_II",
+      "note": {
+        "uk": "Габарити, площа крила, порожня маса, швидкість, роки, історія, модифікації, оператори",
+        "en": "Dimensions, wing area, empty mass, speed, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: AV-8B",
+      "url": "https://aerospaceweb.org/aircraft/attack/av8/",
+      "note": {
+        "uk": "Ті самі габарити; злітна маса з розбігом (31 000 фунтів); площа крила 21,37 м²",
+        "en": "The same dimensions; take-off mass with a short run (31,000 lb); wing area 21.37 m²"
+      }
+    }
+  ]
+}

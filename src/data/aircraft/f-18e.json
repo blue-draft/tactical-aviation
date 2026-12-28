@@ -1,0 +1,173 @@
+{
+  "id": "f-18e",
+  "name": {
+    "uk": "F/A-18E Super Hornet",
+    "en": "F/A-18E Super Hornet"
+  },
+  "aliases": [
+    "Супер Хорнет",
+    "F-18E",
+    "Ф-18",
+    "Rhino"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "McDonnell Douglas / Boeing",
+    "en": "McDonnell Douglas / Boeing"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 1995,
+  "service": {
+    "from": 2001,
+    "to": null
+  },
+  "operators": [
+    "US",
+    "AU",
+    "KW"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "General Electric F414-GE-400",
+    "type": "turbofan"
+  },
+  "length": 18.31,
+  "span": 13.62,
+  "height": 4.88,
+  "wingArea": 46.5,
+  "emptyMass": 14552,
+  "maxTakeoffMass": 29937,
+  "maxSpeed": 1915,
+  "description": {
+    "uk": "Палубний літак, приблизно на 20 % більший за F/A-18C. Зовні його легко впізнати за прямокутними повітрозабірниками.",
+    "en": "A carrier aircraft about 20% larger than the F/A-18C. Its rectangular air intakes make it easy to recognise."
+  },
+  "history": [
+    {
+      "year": 1995,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2001,
+      "text": {
+        "uk": "Перший підрозділ ВМС США готовий до служби.",
+        "en": "The first US Navy unit is ready for service."
+      }
+    },
+    {
+      "year": 2010,
+      "text": {
+        "uk": "Літаки стають на службу в Австралії.",
+        "en": "The aircraft enters Australian service."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F/A-18E",
+        "en": "F/A-18E"
+      },
+      "text": {
+        "uk": "Одномісна версія.",
+        "en": "Single-seat version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F/A-18F",
+        "en": "F/A-18F"
+      },
+      "text": {
+        "uk": "Двомісна версія.",
+        "en": "Two-seat version."
+      }
+    },
+    {
+      "name": {
+        "uk": "EA-18G Growler",
+        "en": "EA-18G Growler"
+      },
+      "text": {
+        "uk": "Літак радіоелектронної боротьби.",
+        "en": "Electronic warfare aircraft."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-18e-1.jpg",
+      "width": 960,
+      "height": 686,
+      "caption": {
+        "uk": "F/A-18E заходить на посадку на авіаносець, 2007",
+        "en": "F/A-18E about to land on a carrier, 2007"
+      },
+      "title": "US Navy 070306-N-8446A-011 An F-A-18E Super Hornet from the \"Pukin' Dogs\" of Strike Fighter Squadron (VFA) 143 prepares to conduct an arrested landing aboard the Nimitz-class aircraft carrier USS Dwight D. Eis.jpg",
+      "author": "U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:US_Navy_070306-N-8446A-011_An_F-A-18E_Super_Hornet_from_the_%22Pukin%27_Dogs%22_of_Strike_Fighter_Squadron_(VFA)_143_prepares_to_conduct_an_arrested_landing_aboard_the_Nimitz-class_aircraft_carrier_USS_Dwight_D._Eis.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-28"
+    },
+    {
+      "file": "f-18e-2.jpg",
+      "width": 960,
+      "height": 638,
+      "caption": {
+        "uk": "Двомісний F/A-18F заправляє F/A-18E, 2007",
+        "en": "Two-seat F/A-18F refuelling an F/A-18E, 2007"
+      },
+      "title": "F-18F refueling F-18E.jpg",
+      "author": "Jarod Hodge, U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:F-18F_refueling_F-18E.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-28"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Super Hornet",
+      "url": "https://en.wikipedia.org/wiki/Boeing_F/A-18E/F_Super_Hornet",
+      "note": {
+        "uk": "Габарити, маси, двигуни, роки, історія, модифікації, оператори",
+        "en": "Dimensions, masses, engines, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-18E/F",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f18ef/",
+      "note": {
+        "uk": "Ті самі габарити, швидкість; порожня маса 13 880 кг",
+        "en": "The same dimensions, speed; empty mass 13,880 kg"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "mirage-f1c",
+  "name": {
+    "uk": "Mirage F1C",
+    "en": "Mirage F1C"
+  },
+  "aliases": [
+    "Міраж Ф1",
+    "Mirage F1",
+    "Міраж F1"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "manufacturer": {
+    "uk": "Dassault",
+    "en": "Dassault"
+  },
+  "role": "fighter",
+  "firstFlight": 1966,
+  "service": {
+    "from": 1973,
+    "to": null
+  },
+  "operators": [
+    "MA",
+    "IR",
+    "GA"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "SNECMA Atar 9K-50",
+    "type": "turbojet"
+  },
+  "length": 15.3,
+  "span": 8.4,
+  "height": 4.5,
+  "wingArea": 25,
+  "emptyMass": 7400,
+  "maxTakeoffMass": 16200,
+  "maxSpeed": 2338,
+  "description": {
+    "uk": "Французький винищувач зі звичайним стрілоподібним крилом і хвостом, на відміну від трикутних Mirage III і Mirage 2000.",
+    "en": "A French fighter with an ordinary swept wing and tail, unlike the delta-winged Mirage III and Mirage 2000."
+  },
+  "history": [
+    {
+      "year": 1966,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1973,
+      "text": {
+        "uk": "ВПС Франції отримують перші літаки.",
+        "en": "The French Air Force receives the first aircraft."
+      }
+    },
+    {
+      "year": 1992,
+      "text": {
+        "uk": "Завершується виробництво, збудовано 726.",
+        "en": "Production ends, with 726 built."
+      }
+    },
+    {
+      "year": 2014,
+      "text": {
+        "uk": "Франція знімає літак зі служби.",
+        "en": "France retires the aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Mirage F1C",
+        "en": "Mirage F1C"
+      },
+      "text": {
+        "uk": "Всепогодний перехоплювач, перша серійна версія.",
+        "en": "All-weather interceptor, the first production version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "Mirage F1CR",
+        "en": "Mirage F1CR"
+      },
+      "text": {
+        "uk": "Розвідник.",
+        "en": "Reconnaissance version."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage F1CT",
+        "en": "Mirage F1CT"
+      },
+      "text": {
+        "uk": "Ударна версія, перероблена з F1C.",
+        "en": "Ground attack version converted from the F1C."
+      }
+    },
+    {
+      "name": {
+        "uk": "Mirage F1E",
+        "en": "Mirage F1E"
+      },
+      "text": {
+        "uk": "Багатоцільова версія, переважно на експорт.",
+        "en": "Multirole version, mostly for export."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mirage-f1c-1.jpg",
+      "width": 960,
+      "height": 681,
+      "caption": {
+        "uk": "Французький Mirage F1 у польоті, 2010",
+        "en": "French Mirage F1 in flight, 2010"
+      },
+      "title": "French Air Force Mirage F1 returns to it's mission after receiving fuel from a KC-10 Extender.jpg",
+      "author": "Eric Harris, U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:French_Air_Force_Mirage_F1_returns_to_it%27s_mission_after_receiving_fuel_from_a_KC-10_Extender.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-28"
+    },
+    {
+      "file": "mirage-f1c-2.jpg",
+      "width": 960,
+      "height": 644,
+      "caption": {
+        "uk": "Два Mirage F1C у польоті, 1986",
+        "en": "Two Mirage F1Cs in flight, 1986"
+      },
+      "title": "Two_French_air_force_Dassault_Mirage_F1C_aircraft.jpg",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Two_French_air_force_Dassault_Mirage_F1C_aircraft.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-28"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: Mirage F1",
+      "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_F1",
+      "note": {
+        "uk": "Усі характеристики, роки, історія, модифікації, оператори",
+        "en": "All figures, years, history, variants, operators"
+      }
+    }
+  ]
+}

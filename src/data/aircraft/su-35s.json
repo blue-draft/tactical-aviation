@@ -1,0 +1,171 @@
+{
+  "id": "su-35s",
+  "name": {
+    "uk": "Су-35С",
+    "en": "Su-35S"
+  },
+  "aliases": [
+    "Flanker",
+    "Су-35",
+    "Su-35"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "manufacturer": {
+    "uk": "Сухий",
+    "en": "Sukhoi"
+  },
+  "role": "multirole",
+  "generation": "4+",
+  "firstFlight": 2008,
+  "service": {
+    "from": 2014,
+    "to": null
+  },
+  "operators": [
+    "RU",
+    "CN",
+    "ET"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Saturn AL-41F1S",
+    "type": "turbofan"
+  },
+  "length": 21.9,
+  "span": 15.3,
+  "height": 5.9,
+  "wingArea": 62,
+  "emptyMass": 19000,
+  "maxTakeoffMass": 34500,
+  "maxSpeed": 2400,
+  "description": {
+    "uk": "Глибока модернізація Су-27 з новим радаром і соплами, що відхиляють тягу. Назву Су-35 раніше носив інший літак, Су-27М із переднім оперенням.",
+    "en": "A deep upgrade of the Su-27 with a new radar and thrust-vectoring nozzles. The Su-35 name was used earlier for another aircraft, the Su-27M with canards."
+  },
+  "history": [
+    {
+      "year": 2008,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 2014,
+      "text": {
+        "uk": "Літак стає на службу в Росії.",
+        "en": "The aircraft enters Russian service."
+      }
+    },
+    {
+      "year": 2015,
+      "text": {
+        "uk": "Китай стає першим іноземним покупцем.",
+        "en": "China becomes the first foreign buyer."
+      }
+    },
+    {
+      "year": 2018,
+      "text": {
+        "uk": "Літак стає на службу в Китаї.",
+        "en": "The aircraft enters Chinese service."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "Су-27М",
+        "en": "Su-27M"
+      },
+      "text": {
+        "uk": "Попередник із переднім оперенням, перший політ 1988 року.",
+        "en": "Predecessor with canards, first flown in 1988."
+      }
+    },
+    {
+      "name": {
+        "uk": "Су-35С",
+        "en": "Su-35S"
+      },
+      "text": {
+        "uk": "Серійна версія без переднього оперення.",
+        "en": "Production version without canards."
+      },
+      "drawn": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "su-35s-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Су-35 на авіасалоні, 2009",
+        "en": "Su-35 at an air show, 2009"
+      },
+      "title": "Russian Air Force Sukhoi Su-35 Belyakov.jpg",
+      "author": "Oleg Belyakov",
+      "url": "https://commons.wikimedia.org/wiki/File:Russian_Air_Force_Sukhoi_Su-35_Belyakov.jpg",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "reviewed": "2026-12-28"
+    },
+    {
+      "file": "su-35s-2.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Су-35С злітає, 2016",
+        "en": "Su-35S taking off, 2016"
+      },
+      "title": "Sukhoi Su-35S (28333541172).jpg",
+      "author": "Dmitry Terekhov",
+      "url": "https://commons.wikimedia.org/wiki/File:Sukhoi_Su-35S_(28333541172).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-28"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "span",
+    "height",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Su-35",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35",
+      "note": {
+        "uk": "Усі характеристики Су-35С, роки, історія, модифікації, оператори",
+        "en": "All Su-35S figures, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Su-35",
+      "url": "https://aerospaceweb.org/aircraft/fighter/su35/",
+      "note": {
+        "uk": "Довжина 22,22 м, розмах 14,7 м, висота 6,43 м, швидкість 2500 км/год",
+        "en": "Length 22.22 m, span 14.7 m, height 6.43 m, speed 2,500 km/h"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}
