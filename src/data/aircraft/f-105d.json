@@ -1,0 +1,183 @@
+{
+  "id": "f-105d",
+  "name": {
+    "uk": "F-105D Thunderchief",
+    "en": "F-105D Thunderchief"
+  },
+  "aliases": [
+    "Тандерчіф",
+    "Ф-105",
+    "Thud",
+    "F-105"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Republic",
+    "en": "Republic"
+  },
+  "role": "attack",
+  "firstFlight": 1955,
+  "service": {
+    "from": 1958,
+    "to": 1984
+  },
+  "operators": [
+    "US"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Pratt & Whitney J75-P-19W",
+    "type": "turbojet"
+  },
+  "length": 19.63,
+  "span": 10.65,
+  "height": 5.99,
+  "wingArea": 35.77,
+  "emptyMass": 12181,
+  "maxTakeoffMass": 23967,
+  "maxSpeed": 2241,
+  "description": {
+    "uk": "Великий надзвуковий ударний літак. Його створили для ядерної зброї, але в перші роки війни у В’єтнамі він виконав більшість бомбардувальних вильотів.",
+    "en": "A large supersonic attack aircraft. It was designed for nuclear weapons but flew most of the bombing missions in the early years of the Vietnam War."
+  },
+  "history": [
+    {
+      "year": 1955,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1958,
+      "text": {
+        "uk": "F-105 стає на службу у ВПС США.",
+        "en": "The F-105 enters service with the US Air Force."
+      }
+    },
+    {
+      "year": 1959,
+      "text": {
+        "uk": "Перший політ F-105D.",
+        "en": "First flight of the F-105D."
+      }
+    },
+    {
+      "year": 1964,
+      "text": {
+        "uk": "Завершується виробництво, збудовано 833.",
+        "en": "Production ends, with 833 built."
+      }
+    },
+    {
+      "year": 1965,
+      "text": {
+        "uk": "Починаються регулярні вильоти у В’єтнамі.",
+        "en": "Regular missions over Vietnam begin."
+      }
+    },
+    {
+      "year": 1984,
+      "text": {
+        "uk": "Літак знімають зі служби.",
+        "en": "The aircraft is retired."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-105B",
+        "en": "F-105B"
+      },
+      "text": {
+        "uk": "Перша серійна версія.",
+        "en": "The first production version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-105D",
+        "en": "F-105D"
+      },
+      "text": {
+        "uk": "Всепогодна версія з більшим носом і новим радаром.",
+        "en": "All-weather version with a larger nose and a new radar."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-105F",
+        "en": "F-105F"
+      },
+      "text": {
+        "uk": "Двомісна версія.",
+        "en": "Two-seat version."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-105G",
+        "en": "F-105G"
+      },
+      "text": {
+        "uk": "Двомісна версія проти засобів ППО.",
+        "en": "Two-seat version against air defences."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-105d-1.jpg",
+      "width": 960,
+      "height": 634,
+      "caption": {
+        "uk": "F-105D у польоті, 1960-ті",
+        "en": "F-105D in flight, 1960s"
+      },
+      "title": "Republic F-105D-30-RE (SN 62-4234) in flight with full bomb load 060901-F-1234S-013.jpg",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Republic_F-105D-30-RE_(SN_62-4234)_in_flight_with_full_bomb_load_060901-F-1234S-013.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-105d-2.jpg",
+      "width": 960,
+      "height": 631,
+      "caption": {
+        "uk": "Двомісний F-105F і F-105D біля гори Фудзі",
+        "en": "Two-seat F-105F and an F-105D near Mount Fuji"
+      },
+      "title": "F-105 Thunderchiefs Mt Fuji.jpg",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:F-105_Thunderchiefs_Mt_Fuji.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [],
+  "sources": [
+    {
+      "title": "Wikipedia: F-105",
+      "url": "https://en.wikipedia.org/wiki/Republic_F-105_Thunderchief",
+      "note": {
+        "uk": "Усі характеристики F-105D (переведено з футів, фунтів і вузлів), роки, історія, модифікації",
+        "en": "All F-105D figures (converted from feet, pounds and knots), years, history, variants"
+      }
+    }
+  ]
+}

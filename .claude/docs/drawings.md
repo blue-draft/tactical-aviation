@@ -117,3 +117,10 @@ P-51D, Spitfire Mk Vb, Bf 109G-6, Yak-3 and A6M2 are own schematics in metres, n
 - Tail-wheel aircraft are drawn level, not resting on the tail wheel. The published height is kept as the height of the drawing, so the gear length is approximate. On the P-51D and Spitfire the highest point is a vertical propeller blade, as in the source for the P-51D.
 - Yak-3: sources give 2.39 to 2.42 m for the height.
 - Bf 109: the gallery shows Swiss and Spanish aircraft, because the free photos of German and Finnish ones show swastikas.
+
+## Stage 6, group 8
+
+F-104G, F-105D, MiG-19S, MiG-23MLD and JA 37 Viggen are own schematics in metres, nothing traced. The shape was compared by eye with free Commons photos: the ones in the gallery, plus `F-105D Wings Museum Colo.JPG` (CC BY-SA 3.0), `NASA F-104.jpg` (CC BY-SA 4.0), `MiG-23 Flogger G.jpg` (public domain) and `SE-DXN SAAB Viggen "Gustav 52" (21366952562).jpg` (CC BY 2.0).
+
+- MiG-19S: the length is without the air data probe, which is drawn as a thin line; its span is given as 9.0 or 9.2 m.
+- MiG-23MLD: the dashed line shows the wing fully swept, as on the Su-24M.

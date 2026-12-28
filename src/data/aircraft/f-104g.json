@@ -1,0 +1,186 @@
+{
+  "id": "f-104g",
+  "name": {
+    "uk": "F-104G Starfighter",
+    "en": "F-104G Starfighter"
+  },
+  "aliases": [
+    "Старфайтер",
+    "Ф-104",
+    "F-104"
+  ],
+  "countries": [
+    "US"
+  ],
+  "manufacturer": {
+    "uk": "Lockheed",
+    "en": "Lockheed"
+  },
+  "role": "fighter",
+  "generation": "2",
+  "firstFlight": 1954,
+  "service": {
+    "from": 1958,
+    "to": 2004
+  },
+  "operators": [
+    "DE",
+    "IT",
+    "TW"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "General Electric J79",
+    "type": "turbojet"
+  },
+  "length": 16.66,
+  "span": 6.63,
+  "height": 4.11,
+  "wingArea": 18.22,
+  "emptyMass": 6350,
+  "maxTakeoffMass": 13166,
+  "maxSpeed": 2459,
+  "description": {
+    "uk": "Винищувач, у якому все підпорядковано швидкості: довгий фюзеляж і дуже тонке коротке крило. Мав високу аварійність, особливо в Німеччині.",
+    "en": "A fighter where everything serves speed: a long fuselage and very thin, short wings. It had a poor safety record, especially in Germany."
+  },
+  "history": [
+    {
+      "year": 1954,
+      "text": {
+        "uk": "Перший політ прототипу.",
+        "en": "First flight of the prototype."
+      }
+    },
+    {
+      "year": 1958,
+      "text": {
+        "uk": "F-104 стає на службу у США. Того ж року б’є світові рекорди швидкості, висоти й набору висоти.",
+        "en": "The F-104 enters US service. The same year it sets world records for speed, altitude and time to climb."
+      }
+    },
+    {
+      "year": 1961,
+      "text": {
+        "uk": "США перекидають F-104 до Європи під час Берлінської кризи.",
+        "en": "The USA sends F-104s to Europe during the Berlin Crisis."
+      }
+    },
+    {
+      "year": 1975,
+      "text": {
+        "uk": "Стає відомо, що Lockheed підкуповував іноземних посадовців заради контрактів.",
+        "en": "It is revealed that Lockheed bribed foreign officials to win contracts."
+      }
+    },
+    {
+      "year": 2004,
+      "text": {
+        "uk": "Останні літаки знімають зі служби в Італії.",
+        "en": "Italy retires the last aircraft."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "F-104A",
+        "en": "F-104A"
+      },
+      "text": {
+        "uk": "Перша версія, перехоплювач.",
+        "en": "The first version, an interceptor."
+      }
+    },
+    {
+      "name": {
+        "uk": "F-104G",
+        "en": "F-104G"
+      },
+      "text": {
+        "uk": "Багатоцільова версія, яку будували й у Європі.",
+        "en": "Multirole version, also built in Europe."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "F-104S",
+        "en": "F-104S"
+      },
+      "text": {
+        "uk": "Італійська версія, остання серійна.",
+        "en": "Italian version, the last in production."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "f-104g-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Колишній нідерландський F-104G, 2013",
+        "en": "Former Dutch F-104G, 2013"
+      },
+      "title": "Lockheed F-104G Starfighter D-8114 (9179542542).jpg",
+      "author": "Alan Wilson",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_F-104G_Starfighter_D-8114_(9179542542).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "f-104g-2.jpg",
+      "width": 960,
+      "height": 632,
+      "caption": {
+        "uk": "Два F-104A у польоті, близько 1960",
+        "en": "Two F-104As in flight, about 1960"
+      },
+      "title": "Lockheed F-104A-15-LO 060928-F-1234S-008.jpg",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Lockheed_F-104A-15-LO_060928-F-1234S-008.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: F-104",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter",
+      "note": {
+        "uk": "Усі характеристики F-104G (переведено з футів, фунтів і вузлів), роки, історія, модифікації",
+        "en": "All F-104G figures (converted from feet, pounds and knots), years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: F-104",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f104/",
+      "note": {
+        "uk": "Майже ті самі габарити й маси; швидкість 2335 км/год",
+        "en": "Almost the same dimensions and masses; speed 2,335 km/h"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

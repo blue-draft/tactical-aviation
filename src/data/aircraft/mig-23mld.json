@@ -1,0 +1,200 @@
+{
+  "id": "mig-23mld",
+  "name": {
+    "uk": "МіГ-23МЛД",
+    "en": "MiG-23MLD"
+  },
+  "aliases": [
+    "Flogger",
+    "МіГ-23",
+    "MiG-23"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "Мікоян і Гуревич",
+    "en": "Mikoyan-Gurevich"
+  },
+  "role": "fighter",
+  "generation": "3",
+  "firstFlight": 1967,
+  "service": {
+    "from": 1970,
+    "to": null
+  },
+  "operators": [
+    "KP",
+    "AO",
+    "ET"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Khachaturov R-35-300",
+    "type": "turbojet"
+  },
+  "length": 16.7,
+  "span": 13.965,
+  "spanSwept": 7.779,
+  "height": 4.82,
+  "wingArea": 37.35,
+  "emptyMass": 10200,
+  "maxTakeoffMass": 17800,
+  "maxSpeed": 2500,
+  "description": {
+    "uk": "Радянський винищувач зі змінною стрілоподібністю крила. Збудовано понад п’ять тисяч.",
+    "en": "A Soviet variable-sweep fighter. More than five thousand were built."
+  },
+  "history": [
+    {
+      "year": 1967,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1970,
+      "text": {
+        "uk": "Літак надходить у війська.",
+        "en": "The aircraft reaches the first units."
+      }
+    },
+    {
+      "year": 1974,
+      "text": {
+        "uk": "Офіційно прийнято на озброєння в СРСР.",
+        "en": "Officially accepted into Soviet service."
+      }
+    },
+    {
+      "year": 1985,
+      "text": {
+        "uk": "Завершується виробництво.",
+        "en": "Production ends."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-23М",
+        "en": "MiG-23M"
+      },
+      "text": {
+        "uk": "Перша масова версія.",
+        "en": "The first mass-produced version."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-23БН",
+        "en": "MiG-23BN"
+      },
+      "text": {
+        "uk": "Ударна версія.",
+        "en": "Ground attack version."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-23МЛ",
+        "en": "MiG-23ML"
+      },
+      "text": {
+        "uk": "Легша, з потужнішим двигуном.",
+        "en": "Lighter, with a more powerful engine."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-23МЛД",
+        "en": "MiG-23MLD"
+      },
+      "text": {
+        "uk": "Остання версія, краща маневровість.",
+        "en": "The final version, more agile."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-23УБ",
+        "en": "MiG-23UB"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mig-23mld-1.jpg",
+      "width": 960,
+      "height": 768,
+      "caption": {
+        "uk": "Радянський МіГ-23МЛД у польоті, 1986",
+        "en": "Soviet MiG-23MLD in flight, 1986"
+      },
+      "title": "MiG-23MLD2.jpg",
+      "author": "U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG-23MLD2.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mig-23mld-2.jpg",
+      "width": 960,
+      "height": 651,
+      "caption": {
+        "uk": "МіГ-23МЛД на стоянці",
+        "en": "MiG-23MLD on the ground"
+      },
+      "title": "Mikoyan-Gurevich MiG-23MLD Flogger K USAF.jpg",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-23MLD_Flogger_K_USAF.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: MiG-23",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-23",
+      "note": {
+        "uk": "Габарити МіГ-23МЛД, площа крила, злітна маса, швидкість, роки, історія, модифікації, оператори",
+        "en": "MiG-23MLD dimensions, wing area, take-off mass, speed, years, history, variants, operators"
+      }
+    },
+    {
+      "title": "Aerospaceweb: MiG-23",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mig23/",
+      "note": {
+        "uk": "Ті самі габарити, розмах складеного крила, порожня маса, двигун",
+        "en": "The same dimensions, swept span, empty mass, engine"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

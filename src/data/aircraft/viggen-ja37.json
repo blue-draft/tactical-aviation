@@ -1,0 +1,197 @@
+{
+  "id": "viggen-ja37",
+  "name": {
+    "uk": "JA 37 Viggen",
+    "en": "JA 37 Viggen"
+  },
+  "aliases": [
+    "Віген",
+    "Вігген",
+    "Saab 37",
+    "AJ 37"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "manufacturer": {
+    "uk": "Saab",
+    "en": "Saab"
+  },
+  "role": "multirole",
+  "generation": "3",
+  "firstFlight": 1967,
+  "service": {
+    "from": 1971,
+    "to": 2007
+  },
+  "operators": [
+    "SE"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 1,
+    "name": "Volvo RM8B",
+    "type": "turbofan"
+  },
+  "length": 16.4,
+  "span": 10.6,
+  "height": 5.9,
+  "wingArea": 46,
+  "emptyMass": 9500,
+  "maxTakeoffMass": 19274,
+  "maxSpeed": 2231,
+  "description": {
+    "uk": "Шведський літак для коротких смуг і ділянок доріг. Перший масовий із переднім горизонтальним оперенням, гальмував реверсом тяги.",
+    "en": "A Swedish aircraft for short runways and stretches of road. The first with canards to be built in quantity, it used reverse thrust to stop."
+  },
+  "history": [
+    {
+      "year": 1967,
+      "text": {
+        "uk": "Перший політ.",
+        "en": "First flight."
+      }
+    },
+    {
+      "year": 1971,
+      "text": {
+        "uk": "На службу стає ударна версія AJ 37.",
+        "en": "The AJ 37 attack version enters service."
+      }
+    },
+    {
+      "year": 1979,
+      "text": {
+        "uk": "На службу стає винищувач JA 37.",
+        "en": "The JA 37 fighter enters service."
+      }
+    },
+    {
+      "year": 1990,
+      "text": {
+        "uk": "Завершується виробництво, збудовано 329.",
+        "en": "Production ends, with 329 built."
+      }
+    },
+    {
+      "year": 2007,
+      "text": {
+        "uk": "Останні літаки знімають зі служби.",
+        "en": "The last aircraft are retired."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "AJ 37",
+        "en": "AJ 37"
+      },
+      "text": {
+        "uk": "Ударна версія, перша серійна.",
+        "en": "Attack version, the first in production."
+      }
+    },
+    {
+      "name": {
+        "uk": "SF 37, SH 37",
+        "en": "SF 37, SH 37"
+      },
+      "text": {
+        "uk": "Розвідники, над сушею й над морем.",
+        "en": "Reconnaissance versions, over land and sea."
+      }
+    },
+    {
+      "name": {
+        "uk": "SK 37",
+        "en": "SK 37"
+      },
+      "text": {
+        "uk": "Двомісна навчальна версія.",
+        "en": "Two-seat training version."
+      }
+    },
+    {
+      "name": {
+        "uk": "JA 37",
+        "en": "JA 37"
+      },
+      "text": {
+        "uk": "Винищувач із новим радаром і потужнішим двигуном.",
+        "en": "Fighter with a new radar and a more powerful engine."
+      },
+      "drawn": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "viggen-ja37-1.jpg",
+      "width": 960,
+      "height": 640,
+      "caption": {
+        "uk": "Двомісний SK 37E у польоті, 2022",
+        "en": "Two-seat SK 37E in flight, 2022"
+      },
+      "title": "Viggen (52526298757).jpg",
+      "author": "Airwolfhound",
+      "url": "https://commons.wikimedia.org/wiki/File:Viggen_(52526298757).jpg",
+      "license": {
+        "name": "CC BY-SA 2.0",
+        "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "viggen-ja37-2.jpg",
+      "width": 960,
+      "height": 721,
+      "caption": {
+        "uk": "Viggen, вигляд знизу, 1985",
+        "en": "Viggen seen from below, 1985"
+      },
+      "title": "Saab viggen underside.jpg",
+      "author": "Russ Egnor, U.S. Navy",
+      "url": "https://commons.wikimedia.org/wiki/File:Saab_viggen_underside.jpg",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Navy"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "emptyMass",
+    "maxTakeoffMass",
+    "maxSpeed"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Viggen",
+      "url": "https://en.wikipedia.org/wiki/Saab_37_Viggen",
+      "note": {
+        "uk": "Усі характеристики JA 37, роки, історія, модифікації",
+        "en": "All JA 37 figures, years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: Viggen",
+      "url": "https://aerospaceweb.org/aircraft/fighter/viggen/",
+      "note": {
+        "uk": "Ті самі габарити; маси 11 800 і 17 000 кг, швидкість 2125 км/год",
+        "en": "The same dimensions; masses of 11,800 and 17,000 kg, speed 2,125 km/h"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

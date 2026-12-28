@@ -1,0 +1,197 @@
+{
+  "id": "mig-19s",
+  "name": {
+    "uk": "МіГ-19С",
+    "en": "MiG-19S"
+  },
+  "aliases": [
+    "Farmer",
+    "МіГ-19",
+    "MiG-19",
+    "J-6"
+  ],
+  "countries": [
+    "SU"
+  ],
+  "manufacturer": {
+    "uk": "Мікоян і Гуревич",
+    "en": "Mikoyan-Gurevich"
+  },
+  "role": "fighter",
+  "generation": "2",
+  "firstFlight": 1952,
+  "service": {
+    "from": 1955,
+    "to": null
+  },
+  "operators": [
+    "KP",
+    "SD"
+  ],
+  "crew": 1,
+  "engines": {
+    "count": 2,
+    "name": "Tumansky RD-9B",
+    "type": "turbojet"
+  },
+  "length": 12.54,
+  "span": 9,
+  "height": 3.88,
+  "wingArea": 25,
+  "emptyMass": 5172,
+  "maxTakeoffMass": 8832,
+  "maxSpeed": 1452,
+  "description": {
+    "uk": "Перший радянський серійний літак, надзвуковий у горизонтальному польоті. Китай випускав його власну версію J-6 ще довго після СРСР.",
+    "en": "The first Soviet production aircraft to be supersonic in level flight. China kept building its own version, the J-6, long after the USSR stopped."
+  },
+  "history": [
+    {
+      "year": 1952,
+      "text": {
+        "uk": "Перший політ прототипу СМ-2.",
+        "en": "First flight of the SM-2 prototype."
+      }
+    },
+    {
+      "year": 1955,
+      "text": {
+        "uk": "МіГ-19 стає на службу в СРСР. У липні його вперше показують публічно.",
+        "en": "The MiG-19 enters Soviet service. In July it is shown to the public for the first time."
+      }
+    },
+    {
+      "year": 1958,
+      "text": {
+        "uk": "Перший політ китайської версії J-6.",
+        "en": "First flight of the Chinese J-6."
+      }
+    },
+    {
+      "year": 1968,
+      "text": {
+        "uk": "Завершується радянське виробництво.",
+        "en": "Soviet production ends."
+      }
+    }
+  ],
+  "variants": [
+    {
+      "name": {
+        "uk": "МіГ-19П",
+        "en": "MiG-19P"
+      },
+      "text": {
+        "uk": "Всепогодна версія з радаром.",
+        "en": "All-weather version with a radar."
+      }
+    },
+    {
+      "name": {
+        "uk": "МіГ-19С",
+        "en": "MiG-19S"
+      },
+      "text": {
+        "uk": "Суцільноповоротний стабілізатор, основна версія.",
+        "en": "All-moving tailplane, the main version."
+      },
+      "drawn": true
+    },
+    {
+      "name": {
+        "uk": "МіГ-19ПМ",
+        "en": "MiG-19PM"
+      },
+      "text": {
+        "uk": "Лише ракети, без гармат.",
+        "en": "Missiles only, no cannon."
+      }
+    },
+    {
+      "name": {
+        "uk": "Shenyang J-6",
+        "en": "Shenyang J-6"
+      },
+      "text": {
+        "uk": "Китайська версія.",
+        "en": "Chinese version."
+      }
+    }
+  ],
+  "photos": [
+    {
+      "file": "mig-19s-1.jpg",
+      "width": 960,
+      "height": 633,
+      "caption": {
+        "uk": "МіГ-19С у музеї ВПС США",
+        "en": "MiG-19S at the National Museum of the US Air Force"
+      },
+      "title": "Mikoyan-Gurevich MiG-19S at the National Museum of the United States Air Force.JPG",
+      "author": "U.S. Air Force",
+      "url": "https://commons.wikimedia.org/wiki/File:Mikoyan-Gurevich_MiG-19S_at_the_National_Museum_of_the_United_States_Air_Force.JPG",
+      "license": {
+        "name": "Public domain",
+        "url": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force"
+      },
+      "reviewed": "2026-12-27"
+    },
+    {
+      "file": "mig-19s-2.jpg",
+      "width": 960,
+      "height": 637,
+      "caption": {
+        "uk": "МіГ-19ПМ у музеї, Угорщина, 2005",
+        "en": "MiG-19PM in a museum, Hungary, 2005"
+      },
+      "title": "MiG-19 Szolnok.jpg",
+      "author": "Varga Attila",
+      "url": "https://commons.wikimedia.org/wiki/File:MiG-19_Szolnok.jpg",
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "reviewed": "2026-12-27"
+    }
+  ],
+  "drawing": {
+    "origin": "own"
+  },
+  "approximate": [
+    "span"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: MiG-19",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19",
+      "note": {
+        "uk": "Усі характеристики МіГ-19С (довжина без штанги), роки, історія, модифікації",
+        "en": "All MiG-19S figures (length without the probe), years, history, variants"
+      }
+    },
+    {
+      "title": "Aerospaceweb: MiG-19",
+      "url": "https://aerospaceweb.org/aircraft/fighter/mig19/",
+      "note": {
+        "uk": "Довжина 12,6 м, розмах 9,2 м, решта майже збігається; рік першого польоту J-6",
+        "en": "Length 12.6 m, span 9.2 m, the rest almost agrees; year of the first J-6 flight"
+      }
+    },
+    {
+      "title": "Wikipedia: J-6",
+      "url": "https://en.wikipedia.org/wiki/Shenyang_J-6",
+      "note": {
+        "uk": "Нині служить лише китайська версія",
+        "en": "Only the Chinese version is still in service"
+      }
+    },
+    {
+      "title": "Wikipedia: Jet fighter generations",
+      "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations",
+      "note": {
+        "uk": "Покоління",
+        "en": "Generation"
+      }
+    }
+  ]
+}

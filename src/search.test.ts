@@ -31,7 +31,7 @@ describe('фільтри літаків', () => {
     ['за назвою', 'гріпен', ['jas-39c']],
     ['за кодом НАТО', 'fulcrum', ['mig-29']],
     ['за виробником', 'dassault', ['mirage-2000c', 'mirage-iiie', 'rafale-c']],
-    ['за країною українською', 'швеція', ['jas-39c']],
+    ['за країною українською', 'швеція', ['jas-39c', 'viggen-ja37']],
     ['за країною англійською', 'france', ['jaguar-s', 'mirage-2000c', 'mirage-iiie', 'rafale-c', 'yak-3']],
     ['за країною-оператором', 'індія', ['hunter-f6', 'jaguar-s', 'mig-29', 'rafale-c', 'tejas-mk1']],
     ['за роком першого польоту', '1977', ['a-10a', 'mig-29', 'su-27']],
@@ -44,9 +44,10 @@ describe('фільтри літаків', () => {
   })
 
   it('фільтрує за одним і кількома типами', () => {
-    expect(ids({ roles: ['attack'] })).toEqual(['a-10a', 'jaguar-s', 'su-25'])
+    expect(ids({ roles: ['attack'] })).toEqual(['a-10a', 'f-105d', 'jaguar-s', 'su-25'])
     expect(ids({ roles: ['attack', 'bomber'] })).toEqual([
       'a-10a',
+      'f-105d',
       'f-111f',
       'jaguar-s',
       'su-24m',
