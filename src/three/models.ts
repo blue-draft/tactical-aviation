@@ -4,6 +4,8 @@ import type { Group } from 'three'
 export const models: Record<string, () => Promise<() => Group>> = {
   'a-10a': () => import('./a-10a').then((m) => m.a10A),
   'av-8b': () => import('./av-8b').then((m) => m.av8B),
+  'f-104g': () => import('./f-104g').then((m) => m.f104G),
+  'f-105d': () => import('./f-105d').then((m) => m.f105D),
   'f-111f': () => import('./f-111f').then((m) => m.f111F),
   'f-14a': () => import('./f-14a').then((m) => m.f14A),
   'f-15c': () => import('./f-15c').then((m) => m.f15C),
@@ -14,6 +16,9 @@ export const models: Record<string, () => Promise<() => Group>> = {
   'f-2a': () => import('./f-2a').then((m) => m.f2A),
   'f-35a': () => import('./f-35a').then((m) => m.f35A),
   'f-4e': () => import('./f-4e').then((m) => m.f4E),
+  'f-5e': () => import('./f-5e').then((m) => m.f5E),
+  'f-86f': () => import('./f-86f').then((m) => m.f86F),
+  'hunter-f6': () => import('./hunter-f6').then((m) => m.hunterF6),
   'j-10c': () => import('./j-10c').then((m) => m.j10C),
   'j-20': () => import('./j-20').then((m) => m.j20),
   'jaguar-s': () => import('./jaguar-s').then((m) => m.jaguarS),
