@@ -132,3 +132,11 @@ F/A-18E, AV-8B, F-5E, Mirage F1C and Su-35S are own schematics in metres, nothin
 - F-5E: sources give 14.45 or 14.69 m for the length; the larger one is drawn.
 - Su-35S: 15.3 m is the span in the main source; the other gives 14.7 m, as on the Su-27.
 - F-5E and Mirage F1C have no `generation`: the sources used do not state it.
+
+## 3D models (stage 7)
+
+- `src/three/build.ts` holds the generic parts: `bodyGeometry` lofts fuselage sections, `wingGeometry` builds wings and fins from profiles along the span, plus seams, rods and wheels. Everything is in metres: x from the nose back, y up from the ground, z sideways.
+- `src/three/f16.ts` holds the F-16A numbers, taken from the same outlines as `src/drawings/f-16a.tsx`. Cross-sections between the views are approximate.
+- Intake and nozzle openings are dark inserts: no internal structure is shown.
+- `trial/model.html` shows the model during `npm run dev` only; it is not part of the build. `?from=x,y,z` sets the camera.
+- Tests compare the model with the length, span and height in the data and check that every surface faces outwards.
