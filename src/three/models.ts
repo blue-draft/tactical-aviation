@@ -3,12 +3,16 @@ import type { Group } from 'three'
 /** Літаки з 3D-моделлю. Кожна завантажується окремо, лише коли її відкрили. */
 export const models: Record<string, () => Promise<() => Group>> = {
   'a-10a': () => import('./a-10a').then((m) => m.a10A),
+  'av-8b': () => import('./av-8b').then((m) => m.av8B),
+  'f-111f': () => import('./f-111f').then((m) => m.f111F),
   'f-14a': () => import('./f-14a').then((m) => m.f14A),
   'f-15c': () => import('./f-15c').then((m) => m.f15C),
   'f-16a': () => import('./f-16a').then((m) => m.f16A),
   'f-18c': () => import('./f-18c').then((m) => m.f18C),
+  'f-18e': () => import('./f-18e').then((m) => m.f18E),
   'f-22a': () => import('./f-22a').then((m) => m.f22A),
   'f-35a': () => import('./f-35a').then((m) => m.f35A),
+  'f-4e': () => import('./f-4e').then((m) => m.f4E),
   'j-20': () => import('./j-20').then((m) => m.j20),
   'jas-39c': () => import('./jas-39c').then((m) => m.jas39C),
   'mig-21bis': () => import('./mig-21bis').then((m) => m.mig21bis),
@@ -22,5 +26,6 @@ export const models: Record<string, () => Promise<() => Group>> = {
   'su-34': () => import('./su-34').then((m) => m.su34),
   'su-35s': () => import('./su-35s').then((m) => m.su35S),
   'su-57': () => import('./su-57').then((m) => m.su57),
+  'tornado-ids': () => import('./tornado-ids').then((m) => m.tornadoIDS),
   typhoon: () => import('./typhoon').then((m) => m.typhoon),
 }

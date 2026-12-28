@@ -138,7 +138,7 @@ F/A-18E, AV-8B, F-5E, Mirage F1C and Su-35S are own schematics in metres, nothin
 - `src/three/build.ts` holds the generic parts: `bodyGeometry` lofts fuselage sections, `wingGeometry` builds wings and fins from profiles along the span, plus seams, rods and wheels. Everything is in metres: x from the nose back, y up from the ground, z sideways.
 - `src/three/assemble.ts` turns parts into a model: materials, landing gear, nozzles and `both()` for left and right pairs.
 - One file per aircraft (`src/three/<id>.ts`) holds only numbers, taken from the same outlines as its drawing. Cross-sections between the views are approximate.
-- The Su-24M and F-14A are modelled with the wing spread only.
+- Aircraft with a variable-sweep wing (Su-24M, F-14A, F-111F, Tornado IDS) are modelled with the wing spread only.
 - Intake and nozzle openings are dark inserts: no internal structure is shown.
 - `src/three/models.ts` lists the aircraft that have a model. An entry there is enough for the card to show the 3D switch; each model loads as its own file.
 - `src/components/Views.tsx` switches between the drawing and 3D, `Model.tsx` shows the scene. Only `Model.tsx` and `src/three/` may import Three.js, so it loads only after "3D" is chosen.
