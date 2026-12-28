@@ -45,9 +45,9 @@ export function gear(x: number, radius: number, z: number, width: number, from: 
 
 /** Сопло з темною вставкою замість порожнини. */
 export function nozzle(sections: Section[], z = 0): Parts {
-  const [x, halfWidth, top, bottom] = sections[sections.length - 1]!
+  const [x, halfWidth, top, bottom, shape = 2] = sections[sections.length - 1]!
   const rim = halfWidth * 0.14
-  const hole = (at: number): Section => [at, halfWidth - rim, top - rim, bottom + rim]
+  const hole = (at: number): Section => [at, halfWidth - rim, top - rim, bottom + rim, shape]
   return {
     dark: [bodyGeometry({ sections, z })],
     black: [bodyGeometry({ sections: [hole(x - 0.2), hole(x + 0.01)], z })],
