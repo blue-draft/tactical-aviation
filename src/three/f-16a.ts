@@ -1,5 +1,5 @@
-import * as THREE from 'three'
-import { bodyGeometry, bodySeam, rod, wheel, wingGeometry, wingSeams, type Section, type Station } from './build'
+import { assemble, both, gear, nozzle } from './assemble'
+import { bodyGeometry, bodySeam, rod, wingGeometry, wingSeams, type Section, type Station } from './build'
 
 /**
  * F-16A за тими самими контурами, що й креслення в `drawings/f-16a.tsx`
@@ -42,11 +42,6 @@ const canopy: Section[] = [
   [5.5, 0.24, 2.66, 2.38],
   [5.93, 0.04, 2.57, 2.5],
 ]
-const nozzle: Section[] = [
-  [13.6, 0.6, 2.27, 1.08],
-  [14.1, 0.54, 2.21, 1.14],
-  [14.52, 0.44, 2.11, 1.22],
-]
 const rail: Section[] = [
   [8.18, 0.01, 1.64, 1.62],
   [8.4, 0.07, 1.7, 1.56],
@@ -84,53 +79,37 @@ const ventral: Station[] = [
   { y: 0.278, z: 0.68, front: 10.67, back: 10.95, thickness: 0.03 },
 ]
 
-const paint = (color: string, roughness = 0.55, metalness = 0.15) =>
-  new THREE.MeshStandardMaterial({ color, roughness, metalness })
-
-export function f16Model(): THREE.Group {
-  const skin = paint('#8e95a0')
-  const dark = paint('#3d4148', 0.45, 0.5)
-  const black = paint('#0b0c0e', 1, 0)
-  const tyre = paint('#17191c', 0.9, 0)
-  const strut = paint('#c3c7cd', 0.4, 0.4)
-  const glass = new THREE.MeshPhysicalMaterial({
-    color: '#c79a45',
-    roughness: 0.12,
-    metalness: 0.25,
-    clearcoat: 1,
-  })
-
-  const group = new THREE.Group()
-  const add = (material: THREE.Material, ...parts: THREE.BufferGeometry[]) =>
-    parts.forEach((part) => group.add(new THREE.Mesh(part, material)))
-
-  add(skin, bodyGeometry({ sections: fuselage }), bodyGeometry({ sections: intake, shape: 2.5, rake: 0.29 }))
-  add(glass, bodyGeometry({ sections: canopy }))
-  add(dark, bodyGeometry({ sections: nozzle }))
-  // Темні вставки замість порожнин: внутрішню будову не показуємо.
-  add(
-    black,
-    bodyGeometry({ sections: [[3.93, 0.57, 1.19, 0.85], [4.3, 0.57, 1.19, 0.85]], shape: 2.5, rake: 0.26 }),
-    bodyGeometry({ sections: [[14.3, 0.38, 2.05, 1.28], [14.53, 0.38, 2.05, 1.28]] }),
+export const f16A = () =>
+  assemble(
+    {
+      skin: [
+        bodyGeometry({ sections: fuselage }),
+        bodyGeometry({ sections: intake, shape: 2.5, rake: 0.29 }),
+        wingGeometry(fin),
+      ],
+      glass: [bodyGeometry({ sections: canopy })],
+      // Темна вставка замість порожнини: внутрішню будову не показуємо.
+      black: [
+        bodyGeometry({ sections: [[3.93, 0.57, 1.19, 0.85], [4.3, 0.57, 1.19, 0.85]], shape: 2.5, rake: 0.26 }),
+      ],
+      strut: [rod([-0.49, 1.375, 0], [0.05, 1.395, 0], 0.018)],
+      seams: [
+        ...[1.68, 7.2, 11.74].map((x) => bodySeam({ sections: fuselage }, x)),
+        bodySeam({ sections: canopy }, 4.6),
+        ...wingSeams(fin, [[2, 1], [2, 0.65], [3, 0.64], [3, 1]]),
+      ],
+    },
+    nozzle([[13.6, 0.6, 2.27, 1.08], [14.1, 0.54, 2.21, 1.14], [14.52, 0.44, 2.11, 1.22]]),
+    gear(4.86, 0.262, 0, 0.15, [4.9, 0.9, 0.11]),
+    ...both((side) => ({
+      skin: [
+        ...[wing, shelf, tailplane, ventral].map((stations) => wingGeometry(stations, side)),
+        bodyGeometry({ sections: rail, z: side * 4.851 }),
+      ],
+      seams: [
+        ...wingSeams(wing, [[4, 0.76], [4.69, 0.77], [4.69, 1]], side),
+        ...wingSeams(wing, [[4, 0.16], [5, 0.24]], side),
+      ],
+    })),
+    ...both((side) => gear(8.99, 0.361, side * 1.205, 0.2, [8.5, 1, side * 0.55])),
   )
-  add(skin, wingGeometry(fin))
-
-  const seam = new THREE.LineBasicMaterial({ color: '#5a606a' })
-  const draw = (...lines: THREE.BufferGeometry[]) => lines.forEach((part) => group.add(new THREE.Line(part, seam)))
-  draw(...[1.68, 7.2, 11.74].map((x) => bodySeam({ sections: fuselage }, x)))
-  draw(bodySeam({ sections: canopy }, 4.6))
-  // Кермо напряму, далі закрилок і носок крила.
-  draw(...wingSeams(fin, [[2, 1], [2, 0.65], [3, 0.64], [3, 1]]))
-  for (const side of [1, -1] as const) {
-    add(skin, ...[wing, shelf, tailplane, ventral].map((stations) => wingGeometry(stations, side)))
-    draw(...wingSeams(wing, [[4, 0.76], [4.69, 0.77], [4.69, 1]], side))
-    draw(...wingSeams(wing, [[4, 0.16], [5, 0.24]], side))
-    add(skin, bodyGeometry({ sections: rail, z: side * 4.851 }))
-    add(tyre, wheel([8.99, 0.361, side * 1.205], 0.361, 0.2))
-    add(strut, wheel([8.99, 0.361, side * 1.205], 0.17, 0.22), rod([8.5, 1, side * 0.55], [8.99, 0.361, side * 1.12], 0.055))
-  }
-  add(tyre, wheel([4.86, 0.262, 0], 0.262, 0.15))
-  add(strut, wheel([4.86, 0.262, 0], 0.12, 0.17), rod([4.9, 0.9, 0.11], [4.86, 0.262, 0.11], 0.04))
-  add(strut, rod([-0.49, 1.375, 0], [0.05, 1.395, 0], 0.018))
-  return group
-}

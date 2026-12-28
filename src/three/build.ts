@@ -4,8 +4,8 @@ import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js'
 /** Усе в метрах: x від носа назад, y вгору від землі, z від осі літака до кінця крила. */
 type Point = [x: number, y: number, z: number]
 
-/** Переріз фюзеляжу: півширина та верх і низ. */
-export type Section = [x: number, halfWidth: number, top: number, bottom: number]
+/** Переріз фюзеляжу: півширина, верх і низ; форма, якщо вона змінюється вздовж фюзеляжу. */
+export type Section = [x: number, halfWidth: number, top: number, bottom: number, shape?: number]
 
 export interface Body {
   sections: Section[]
@@ -57,7 +57,9 @@ export function smooth(xs: number[], ys: number[], x: number): number {
 function sectionAt(sections: Section[], x: number): Section {
   const xs = sections.map((s) => s[0])
   const value = (k: 1 | 2 | 3) => smooth(xs, sections.map((s) => s[k]), x)
-  return [x, value(1), value(2), value(3)]
+  const shapes = sections.map((s) => s[4])
+  const shape = shapes.every((v) => v !== undefined) ? smooth(xs, shapes, x) : undefined
+  return [x, value(1), value(2), value(3), shape]
 }
 
 function refine(sections: Section[]): Section[] {
@@ -92,9 +94,9 @@ function skin(rows: Point[][], caps: boolean, crease: number): THREE.BufferGeome
   return toCreasedNormals(geometry, crease)
 }
 
-function ring({ sections, shape = 2, rake = 0, z = 0 }: Body, [x, halfWidth, top, bottom]: Section): Point[] {
+function ring({ sections, shape = 2, rake = 0, z = 0 }: Body, [x, halfWidth, top, bottom, own = shape]: Section): Point[] {
   const [start, end] = [at(sections, 0)[0], last(sections)[0]]
-  const bend = (v: number) => Math.sign(v) * Math.abs(v) ** (2 / shape)
+  const bend = (v: number) => Math.sign(v) * Math.abs(v) ** (2 / own)
   return Array.from({ length: AROUND }, (_, i) => {
     const angle = (i / AROUND) * Math.PI * 2
     const y = (top + bottom) / 2 + (bend(Math.sin(angle)) * (top - bottom)) / 2
@@ -114,8 +116,8 @@ const LIFT = 0.006
 
 /** Лінія стику навколо фюзеляжу. */
 export function bodySeam(body: Body, x: number) {
-  const [, halfWidth, top, bottom] = sectionAt(body.sections, x)
-  const points = ring(body, [x, halfWidth + LIFT, top + LIFT, bottom - LIFT])
+  const [, halfWidth, top, bottom, shape] = sectionAt(body.sections, x)
+  const points = ring(body, [x, halfWidth + LIFT, top + LIFT, bottom - LIFT, shape])
   return line([...points, at(points, 0)])
 }
 
@@ -154,10 +156,18 @@ export function wingSeams(stations: Station[], path: [place: number, t: number][
   }
   const steps = path.slice(1).flatMap(([place, t], i) => {
     const [fromPlace, fromT] = at(path, i)
-    return Array.from({ length: 9 }, (_, k): [number, number] => [
-      fromPlace + ((place - fromPlace) * k) / 8,
-      fromT + ((t - fromT) * k) / 8,
-    ])
+    const along = (p: number, share: number) => {
+      const s = between(p)
+      return s.front + share * (s.back - s.front)
+    }
+    const [fromX, toX] = [along(fromPlace, fromT), along(place, t)]
+    // Лінія пряма на самому крилі, а не в частках хорди.
+    return Array.from({ length: 17 }, (_, k): [number, number] => {
+      const p = fromPlace + ((place - fromPlace) * k) / 16
+      const s = between(p)
+      const x = fromX + ((toX - fromX) * k) / 16
+      return [p, Math.min(1, Math.max(0, (x - s.front) / (s.back - s.front)))]
+    })
   })
   return ([1, -1] as const).map((up) =>
     line(steps.map(([place, t]) => onWing(stations, between(place), t, up, side, LIFT))),
