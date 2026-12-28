@@ -60,6 +60,11 @@ export interface Messages {
   zoomOut: string
   /** Пояснення під кресленням у картці. */
   gridNote: string
+  viewSwitch: string
+  drawing: string
+  model: string
+  modelNote: string
+  modelFailed: string
   metres: (n: number) => string
   historyTitle: string
   variantsTitle: string
@@ -199,6 +204,12 @@ export const messages: Record<Lang, Messages> = {
     zoomIn: 'Збільшити',
     zoomOut: 'Зменшити',
     gridNote: 'Клітинка: 1 м. Людина: 1,8 м. Знак ≈ означає приблизне значення.',
+    viewSwitch: 'Вигляд',
+    drawing: 'Креслення',
+    model: '3D-модель',
+    modelNote:
+      'Тягни, щоб обертати; колесо, два пальці або кнопки змінюють масштаб. Клітинка: 1 м. Модель спрощена, форма фюзеляжу приблизна.',
+    modelFailed: 'Не вдалося показати 3D-модель. Онови сторінку або переглянь креслення.',
     metres: (n) => `${n.toLocaleString('uk')} м`,
     historyTitle: 'Історія',
     variantsTitle: 'Основні модифікації',
@@ -348,6 +359,12 @@ export const messages: Record<Lang, Messages> = {
     zoomIn: 'Zoom in',
     zoomOut: 'Zoom out',
     gridNote: 'Grid square: 1 m. Person: 1.8 m. The sign ≈ marks an approximate value.',
+    viewSwitch: 'View',
+    drawing: 'Drawing',
+    model: '3D model',
+    modelNote:
+      'Drag to rotate; use the wheel, two fingers or the buttons to zoom. Grid square: 1 m. The model is simplified and the fuselage shape is approximate.',
+    modelFailed: 'The 3D model could not be shown. Reload the page or see the drawing.',
     metres: (n) => `${n.toLocaleString('en')} m`,
     historyTitle: 'History',
     variantsTitle: 'Main variants',

@@ -138,5 +138,7 @@ F/A-18E, AV-8B, F-5E, Mirage F1C and Su-35S are own schematics in metres, nothin
 - `src/three/build.ts` holds the generic parts: `bodyGeometry` lofts fuselage sections, `wingGeometry` builds wings and fins from profiles along the span, plus seams, rods and wheels. Everything is in metres: x from the nose back, y up from the ground, z sideways.
 - `src/three/f16.ts` holds the F-16A numbers, taken from the same outlines as `src/drawings/f-16a.tsx`. Cross-sections between the views are approximate.
 - Intake and nozzle openings are dark inserts: no internal structure is shown.
-- `trial/model.html` shows the model during `npm run dev` only; it is not part of the build. `?from=x,y,z` sets the camera.
+- `src/three/models.ts` lists the aircraft that have a model. An entry there is enough for the card to show the 3D switch; each model loads as its own file.
+- `src/components/Views.tsx` switches between the drawing and 3D, `Model.tsx` shows the scene. Only `Model.tsx` and `src/three/` may import Three.js, so it loads only after "3D" is chosen.
+- On touch screens a vertical swipe over the model scrolls the card and a sideways one rotates the aircraft.
 - Tests compare the model with the length, span and height in the data and check that every surface faces outwards.

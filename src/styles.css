@@ -296,6 +296,27 @@ main {
   cursor: grabbing;
 }
 
+/* Висота залежить і від ширини: на телефоні поруч лишається місце, щоб гортати картку. */
+.model {
+  height: min(var(--frame), 62cqw + 60px);
+  overflow: hidden;
+  cursor: grab;
+}
+
+.model:active {
+  cursor: grabbing;
+}
+
+.model canvas {
+  display: block;
+}
+
+.view-switch {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
 .zoom-buttons {
   position: absolute;
   right: 12px;

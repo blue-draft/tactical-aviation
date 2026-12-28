@@ -6,8 +6,7 @@ import { Modal } from './Modal'
 import { Orders } from './Orders'
 import { Photos } from './Photos'
 import { Sources } from './Sources'
-import { ThreeViews } from './ThreeViews'
-import { Zoom } from './Zoom'
+import { Views } from './Views'
 
 /** Картка літака. */
 export function AircraftDialog(props: {
@@ -22,8 +21,7 @@ export function AircraftDialog(props: {
   const { lang, t } = useLang()
   return (
     <Modal title={plane.name[lang]} onClose={onClose}>
-      <Zoom>{(scale) => <ThreeViews plane={plane} scale={scale} />}</Zoom>
-      <p className="muted small-note">{t.gridNote}</p>
+      <Views plane={plane} />
       <p>{plane.description[lang]}</p>
 
       <button
