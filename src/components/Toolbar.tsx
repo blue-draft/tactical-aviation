@@ -1,4 +1,4 @@
-import { roles, type Role } from '../data/schema'
+import { roles, type Role } from '../data/roles'
 import { useLang } from '../i18n'
 import type { Filters } from '../search'
 import { Tryzub } from './Tryzub'

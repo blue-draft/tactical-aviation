@@ -1,6 +1,6 @@
 # Aircraft data
 
-One JSON file per aircraft in `src/data/aircraft/<id>.json`, checked by `src/data/schema.ts` and loaded by `src/data/index.ts`.
+One JSON file per aircraft in `src/data/aircraft/<id>.json`, loaded by `src/data/index.ts` and checked against `src/data/schema.ts` in `src/data/index.test.ts` only, so that Zod stays out of the page. Run `npm test` after every data change. The page may import only types from `schema.ts`.
 
 - Units: metres, kilograms, km/h. The record describes the exact variant that is drawn.
 - `length` excludes the nose probe when references give both lengths; the longer one goes to `lengthWithProbe`.

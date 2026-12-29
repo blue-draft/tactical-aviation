@@ -1,4 +1,7 @@
 import { z } from 'zod'
+import { roles } from './roles'
+
+export type { Role } from './roles'
 
 /** Усі розміри в метрах, маса в кілограмах, швидкість у км/год. */
 const positive = z.number().positive()
@@ -6,9 +9,6 @@ const positive = z.number().positive()
 const text = z.strictObject({ uk: z.string().min(1), en: z.string().min(1) })
 const httpUrl = z.url({ protocol: /^https?$/ })
 const year = z.number().int().min(1935).max(2100)
-
-export const roles = ['fighter', 'multirole', 'attack', 'bomber'] as const
-export type Role = (typeof roles)[number]
 
 /** Поля, які можна позначити як приблизні; на сайті біля них стоїть «≈». */
 export const approximable = [

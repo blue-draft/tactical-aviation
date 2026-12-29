@@ -1,7 +1,14 @@
 import { expect, it } from 'vitest'
-import { aircraft } from './index'
+import { aircraft, files } from './index'
+import { aircraftSchema } from './schema'
 
 const ids = (list: typeof aircraft) => list.map((a) => a.id).sort()
+
+it.each(Object.entries(files))('%s відповідає схемі', (path, raw) => {
+  // Рівність: на сторінку потрапляє саме файл, тож схема не може нічого доповнювати.
+  expect(aircraftSchema.parse(raw)).toEqual(raw)
+  expect(path).toBe(`./aircraft/${raw.id}.json`)
+})
 
 it('завантажує всі літаки', () => {
   expect(ids(aircraft)).toEqual([
