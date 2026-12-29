@@ -81,7 +81,9 @@ export default function Model({ plane }: { plane: Aircraft }) {
       camera.updateProjectionMatrix()
       const half = Math.tan((FIELD_OF_VIEW * Math.PI) / 360)
       const size = Math.hypot(plane.length, plane.span) / 2
-      const next = Math.max(size / (half * camera.aspect), (size * 0.6) / half) * 0.95
+      // Згори крило стоїть упоперек кадру, тож по висоті має вміститися весь розмах.
+      const tall = Math.max(size * 0.6, (plane.span / 2) * 1.12)
+      const next = Math.max(size / camera.aspect, tall) * (0.95 / half)
       const offset = camera.position.clone().sub(controls.target)
       offset.setLength(fit ? (offset.length() * next) / fit : next)
       fit = next
