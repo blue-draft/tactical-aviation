@@ -86,6 +86,13 @@
         "uk": "ВМС США знімають F-14 зі служби. Літає лише Іран.",
         "en": "The US Navy retires the F-14. Only Iran still flies it."
       }
+    },
+    {
+      "year": 2026,
+      "text": {
+        "uk": "Іран лишається єдиним оператором. Чи літають його F-14 досі, незалежно не підтверджено.",
+        "en": "Iran remains the only operator. Whether its F-14s still fly is not independently confirmed."
+      }
     }
   ],
   "variants": [
@@ -194,6 +201,14 @@
       "note": {
         "uk": "Покоління",
         "en": "Generation"
+      }
+    },
+    {
+      "title": "19FortyFive: Iran’s F-14 fleet, September 2026",
+      "url": "https://www.19fortyfive.com/2026/09/iran-ordered-80-made-in-the-usa-f-14-tomcat-fighters-under-the-shah-and-took-delivery-of-79-before-the-1979-revolution-by-1986-only-25-were-still-operational-israeli-strikes-on-isfahan-in-march-dest/",
+      "note": {
+        "uk": "Стан літаків Ірану",
+        "en": "State of the Iranian aircraft"
       }
     }
   ]

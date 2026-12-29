@@ -25,8 +25,7 @@
     "to": null
   },
   "operators": [
-    "RU",
-    "DZ"
+    "RU"
   ],
   "crew": 1,
   "engines": {
@@ -70,8 +69,8 @@
     {
       "year": 2026,
       "text": {
-        "uk": "З’являються зображення перших літаків для Алжиру.",
-        "en": "Images of the first aircraft for Algeria appear."
+        "uk": "З’являються зображення перших літаків для Алжиру. Офіційно поставку не підтверджено.",
+        "en": "Images of the first aircraft for Algeria appear. The delivery is not officially confirmed."
       }
     }
   ],
@@ -181,6 +180,14 @@
       "note": {
         "uk": "Покоління",
         "en": "Generation"
+      }
+    },
+    {
+      "title": "The Aviationist: Algeria’s first Su-57E",
+      "url": "https://theaviationist.com/2026/02/11/algerias-first-su-57e/",
+      "note": {
+        "uk": "Літаки для Алжиру",
+        "en": "Aircraft for Algeria"
       }
     }
   ]

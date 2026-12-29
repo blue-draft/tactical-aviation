@@ -244,7 +244,7 @@ export const messages: Record<Lang, Messages> = {
     ordersTitle: 'Для України',
     orderStatus: { aid: 'військова допомога', contract: 'контракт підписано', intent: 'контракту ще немає' },
     order: (count, agreed, from, to) => `${ukPlanes(count)}. Домовленість: ${agreed}, поставки: ${span(from, to)}.`,
-    ordersNote: 'Ці літаки ще не на службі в Україні. Строки можуть змінитися. Перевірено 27.12.2026.',
+    ordersNote: 'Ці літаки ще не на службі в Україні. Строки можуть змінитися. Перевірено 29.12.2026.',
     source: 'Джерело',
     addToCompare: 'Додати до порівняння',
     removeFromCompare: 'Прибрати з порівняння',
@@ -416,7 +416,7 @@ export const messages: Record<Lang, Messages> = {
     orderStatus: { aid: 'military aid', contract: 'contract signed', intent: 'no contract yet' },
     order: (count, agreed, from, to) =>
       `${count} aircraft. Agreed: ${agreed}, deliveries: ${span(from, to)}.`,
-    ordersNote: 'These aircraft are not yet in Ukrainian service. Dates may change. Checked 27 Dec 2026.',
+    ordersNote: 'These aircraft are not yet in Ukrainian service. Dates may change. Checked 29 Dec 2026.',
     source: 'Source',
     addToCompare: 'Add to comparison',
     removeFromCompare: 'Remove from comparison',
