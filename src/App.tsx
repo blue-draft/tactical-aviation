@@ -75,7 +75,6 @@ export function App() {
       <div className="page">
         <main id="atlas">
           <h2 className="atlas-title">{t.lead}</h2>
-          <p className="muted">{t.inProgress}</p>
           <div className="sheets">
             <Toolbar
               filters={filters}
@@ -106,6 +105,9 @@ export function App() {
             />
           )}
         </main>
+        <footer className="site-footer">
+          <a href="https://blue-draft.github.io/caliber-atlas/">{t.sisterSite}</a>
+        </footer>
       </div>
       {selected && (
         <AircraftDialog

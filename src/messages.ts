@@ -30,7 +30,7 @@ export type FactKey =
 export interface Messages {
   title: string
   lead: string
-  inProgress: string
+  sisterSite: string
   intro: {
     lead: string
     skip: string
@@ -139,7 +139,7 @@ export const messages: Record<Lang, Messages> = {
   uk: {
     title: 'Тактична авіація',
     lead: 'Літаки в одному масштабі',
-    inProgress: 'Сайт у розробці.',
+    sisterSite: 'Caliber Atlas: кулі й набої в одному масштабі',
     intro: {
       lead: 'Від пропелера до п’ятого покоління',
       skip: 'До атласу',
@@ -310,7 +310,7 @@ export const messages: Record<Lang, Messages> = {
   en: {
     title: 'Tactical Aviation',
     lead: 'Aircraft at one scale',
-    inProgress: 'The site is under construction.',
+    sisterSite: 'Caliber Atlas: bullets and cartridges at one scale',
     intro: {
       lead: 'From the propeller to the fifth generation',
       skip: 'To the atlas',
