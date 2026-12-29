@@ -1,5 +1,5 @@
 import * as THREE from 'three'
-import { bodyGeometry, rod, wheel, type Section } from './build'
+import { bodyGeometry, rod, wheel, wingGeometry, type Section } from './build'
 
 type Part = 'skin' | 'glass' | 'dark' | 'black' | 'tyre' | 'strut'
 
@@ -40,6 +40,39 @@ export function gear(x: number, radius: number, z: number, width: number, from: 
   return {
     tyre: [wheel([x, radius, z], radius, width)],
     strut: [wheel([x, radius, z], radius * 0.46, width + 0.02), rod(from, [x, radius, inner], radius * 0.15)],
+  }
+}
+
+/** Хвостове колесо, яке не торкається землі, коли літак стоїть рівно. */
+export const tailWheel = (x: number, y: number, from: [number, number, number]): Parts => ({
+  tyre: [wheel([x, y, 0], 0.13, 0.09)],
+  strut: [wheel([x, y, 0], 0.06, 0.11), rod(from, [x, y, 0], 0.03)],
+})
+
+/** Гвинт із центром на осі літака; перша лопать дивиться вгору або вниз. */
+export function propeller(x: number, y: number, radius: number, count: number, first: 'up' | 'down'): Parts {
+  const blade = ([
+    [0.05, 0.13, 0.08],
+    [0.3, 0.2, 0.05],
+    [0.55, 0.25, 0.035],
+    [0.82, 0.21, 0.025],
+    [0.96, 0.12, 0.02],
+    [1, 0.03, 0.01],
+  ] as const).map(([share, width, thickness]) => ({
+    y: 0,
+    z: share * radius,
+    front: -width / 2,
+    back: width / 2,
+    thickness,
+  }))
+  const start = first === 'up' ? -Math.PI / 2 : Math.PI / 2
+  return {
+    dark: Array.from({ length: count }, (_, i) =>
+      wingGeometry(blade)
+        .rotateZ(Math.PI / 3)
+        .rotateX(start + (i * 2 * Math.PI) / count)
+        .translate(x, y, 0),
+    ),
   }
 }
 

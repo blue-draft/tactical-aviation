@@ -3,7 +3,9 @@ import type { Group } from 'three'
 /** Літаки з 3D-моделлю. Кожна завантажується окремо, лише коли її відкрили. */
 export const models: Record<string, () => Promise<() => Group>> = {
   'a-10a': () => import('./a-10a').then((m) => m.a10A),
+  'a6m2': () => import('./a6m2').then((m) => m.a6m2),
   'av-8b': () => import('./av-8b').then((m) => m.av8B),
+  'bf-109g': () => import('./bf-109g').then((m) => m.bf109G),
   'f-104g': () => import('./f-104g').then((m) => m.f104G),
   'f-105d': () => import('./f-105d').then((m) => m.f105D),
   'f-111f': () => import('./f-111f').then((m) => m.f111F),
@@ -36,7 +38,9 @@ export const models: Record<string, () => Promise<() => Group>> = {
   'mirage-2000c': () => import('./mirage-2000c').then((m) => m.mirage2000C),
   'mirage-f1c': () => import('./mirage-f1c').then((m) => m.mirageF1C),
   'mirage-iiie': () => import('./mirage-iiie').then((m) => m.mirageIIIE),
+  'p-51d': () => import('./p-51d').then((m) => m.p51D),
   'rafale-c': () => import('./rafale-c').then((m) => m.rafaleC),
+  'spitfire-mk5b': () => import('./spitfire-mk5b').then((m) => m.spitfireMk5b),
   'su-24m': () => import('./su-24m').then((m) => m.su24M),
   'su-25': () => import('./su-25').then((m) => m.su25),
   'su-27': () => import('./su-27').then((m) => m.su27),
@@ -47,4 +51,5 @@ export const models: Record<string, () => Promise<() => Group>> = {
   'tornado-ids': () => import('./tornado-ids').then((m) => m.tornadoIDS),
   typhoon: () => import('./typhoon').then((m) => m.typhoon),
   'viggen-ja37': () => import('./viggen-ja37').then((m) => m.viggenJA37),
+  'yak-3': () => import('./yak-3').then((m) => m.yak3),
 }
