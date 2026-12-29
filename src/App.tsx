@@ -105,9 +105,6 @@ export function App() {
             />
           )}
         </main>
-        <footer className="site-footer">
-          <a href="https://blue-draft.github.io/caliber-atlas/">{t.sisterSite}</a>
-        </footer>
       </div>
       {selected && (
         <AircraftDialog

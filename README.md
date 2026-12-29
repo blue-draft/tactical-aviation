@@ -35,7 +35,3 @@ Every record lists its sources, and values no source confirms are marked as appr
 ## Scope
 
 The project covers history, external shape and widely published characteristics only. It contains no vulnerabilities, tactics or operating instructions.
-
-## Sister project
-
-[Caliber Atlas](https://blue-draft.github.io/caliber-atlas/): bullets and cartridges at one scale.

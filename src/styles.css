@@ -1480,15 +1480,3 @@ td small {
     display: none;
   }
 }
-
-.site-footer {
-  padding: 32px 16px;
-  text-align: center;
-  color: var(--muted);
-}
-
-.site-footer a {
-  display: inline-block;
-  padding-block: 12px;
-  color: inherit;
-}
