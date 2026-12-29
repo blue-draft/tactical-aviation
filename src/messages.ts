@@ -101,6 +101,7 @@ export interface Messages {
   layoutChoice: string
   sideBySide: string
   overlay: string
+  legendHint: string
   /** Пояснення під кресленнями порівняння. */
   compareHint: string
   differenceNote: (name: string) => string
@@ -259,6 +260,7 @@ export const messages: Record<Lang, Messages> = {
     layoutChoice: 'Розташування',
     sideBySide: 'Поруч',
     overlay: 'Накласти',
+    legendHint: 'Натисни на назву, щоб сховати або показати літак.',
     compareHint: 'Масштаб однаковий для всіх. Клітинка: 1 м. На видах збоку і спереду стоїть людина 1,8 м.',
     differenceNote: (name) => `Дрібним: різниця з першим літаком, ${name}.`,
     same: 'однаково',
@@ -430,6 +432,7 @@ export const messages: Record<Lang, Messages> = {
     layoutChoice: 'Layout',
     sideBySide: 'Side by side',
     overlay: 'Overlay',
+    legendHint: 'Press a name to hide or show the aircraft.',
     compareHint: 'The scale is the same for all. Grid: 1 m. The person in the side and front views is 1.8 m tall.',
     differenceNote: (name) => `Small print: difference from the first aircraft, ${name}.`,
     same: 'same',

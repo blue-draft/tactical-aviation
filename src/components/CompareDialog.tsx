@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { compareRows } from '../compare'
 import type { Aircraft } from '../data/schema'
 import type { View } from '../drawings/drawing'
@@ -14,6 +14,11 @@ export function CompareDialog({ planes, onClose }: { planes: Aircraft[]; onClose
   const { lang, t } = useLang()
   const [view, setView] = useState<View>('side')
   const [overlay, setOverlay] = useState(false)
+  /** Літаки, які сховано з накладання; масштаб від цього не змінюється. */
+  const [hidden, setHidden] = useState<string[]>([])
+  const shown = planes.filter((a) => !hidden.includes(a.id))
+  const toggle = (id: string) =>
+    setHidden((ids) => (ids.includes(id) ? ids.filter((other) => other !== id) : [...ids, id]))
 
   return (
     <Modal title={t.compareTitle} onClose={onClose}>
@@ -37,14 +42,23 @@ export function CompareDialog({ planes, onClose }: { planes: Aircraft[]; onClose
 
       {overlay ? (
         <>
-          <CompareSheet planes={planes} drawn={planes} view={view} tinted />
+          <CompareSheet planes={planes} drawn={shown} view={view} tinted />
           <ul className="compare-legend">
             {planes.map((a, i) => (
               <li key={a.id} className={`tint-${i}`}>
-                {a.name[lang]}
+                <button
+                  type="button"
+                  aria-pressed={shown.includes(a)}
+                  // Останній видимий літак не ховаємо, щоб аркуш не лишився порожнім.
+                  disabled={shown.length === 1 && shown[0] === a}
+                  onClick={() => toggle(a.id)}
+                >
+                  {a.name[lang]}
+                </button>
               </li>
             ))}
           </ul>
+          <p className="muted small-note">{t.legendHint}</p>
         </>
       ) : (
         <div className="compare-grid">
@@ -60,7 +74,7 @@ export function CompareDialog({ planes, onClose }: { planes: Aircraft[]; onClose
 
       <h3>{t.factsTitle}</h3>
       <p className="muted small-note">{t.differenceNote(planes[0]!.name[lang])}</p>
-      <div className="table-scroll">
+      <div className="table-scroll" style={{ '--planes': planes.length } as CSSProperties}>
         <table>
           <thead>
             <tr>
