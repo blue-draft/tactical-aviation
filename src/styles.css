@@ -34,6 +34,10 @@ h2 {
   font-size: 1.1rem;
 }
 
+.atlas-title {
+  font-size: 1.6rem;
+}
+
 button,
 input {
   font: inherit;
@@ -995,5 +999,296 @@ td small {
     flex: 0 0 100%;
     overflow-x: auto;
     scrollbar-width: none;
+  }
+}
+
+/* Вступ. Завжди темний, як у Caliber Atlas. `--m`: пікселів на метр, один масштаб для всіх літаків. */
+.intro {
+  --m: calc(min(100vw - 24px, 1000px, 105vh) / 23);
+  /* Де земля, частка висоти екрана. */
+  --share: 0.54;
+  --ground: calc(var(--share) * 100%);
+  position: relative;
+  z-index: 1;
+  height: 460vh;
+  height: 460svh;
+  background: #101215;
+  color: var(--ink);
+  color-scheme: dark;
+}
+
+.intro.still {
+  height: auto;
+}
+
+.intro-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  min-height: 360px;
+  overflow: hidden;
+  background: radial-gradient(ellipse 70% 55% at 50% 45%, #2a2e34, transparent);
+}
+
+/* Клітинка: 1 м; лінія землі збігається з лінією сітки. */
+.intro-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-position: 50% calc(var(--share) * (100% + var(--m)));
+  background-size: var(--m) var(--m);
+  mask-image: radial-gradient(ellipse 75% 75% at 50% 45%, #000 40%, transparent);
+}
+
+.intro-ground {
+  position: absolute;
+  top: var(--ground);
+  right: 0;
+  left: 0;
+  height: 0;
+  border-top: 2px solid var(--brass);
+}
+
+.intro-ground > svg {
+  position: absolute;
+  bottom: 0;
+  left: calc(50% - var(--m) * 11.6);
+  width: calc(var(--m) * 2);
+}
+
+.intro-plane {
+  position: absolute;
+  top: 0;
+  left: calc(50% + var(--m) * var(--long) / -2 + var(--m) * 0.6);
+  width: calc(var(--m) * var(--long));
+  transform: translateX(var(--x, 0));
+  will-change: transform;
+}
+
+.intro-plane svg {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  overflow: visible;
+}
+
+.intro-plane .side {
+  bottom: 0;
+  transform: translateY(calc(var(--lift, 0) * var(--m) * -6)) rotate(var(--tilt, 0deg));
+}
+
+.intro-plane .side :is(.gear, .tyre, .hub) {
+  opacity: var(--gear, 1);
+}
+
+/* Вигляд зверху є лише на високому екрані, де для нього вистачає місця. */
+.intro-plane .top {
+  display: none;
+  top: calc(var(--m) * (6.9 - var(--wide) / 2));
+}
+
+.intro-plane :is(path, circle, ellipse) {
+  vector-effect: non-scaling-stroke;
+}
+
+.intro-title,
+.intro-year {
+  position: absolute;
+  right: 20px;
+  bottom: calc(100% - var(--ground) + var(--m) * 6);
+  left: 20px;
+  text-align: center;
+}
+
+.intro-title {
+  opacity: var(--title, 1);
+}
+
+.intro-year {
+  color: var(--muted);
+  opacity: var(--year, 0);
+}
+
+.intro-year div {
+  color: var(--brass);
+  font-size: clamp(2.6rem, min(9vw, 11vh), 5.5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.intro-year span {
+  opacity: var(--landed, 1);
+}
+
+.intro h1 {
+  font-size: clamp(2rem, min(8vw, 10vh), 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.intro h2 {
+  font-size: clamp(1.15rem, 3vw, 1.6rem);
+}
+
+.intro p {
+  max-width: 46ch;
+  margin: 8px auto 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.intro .intro-title p {
+  color: var(--ink);
+  font-size: clamp(1.05rem, 2.6vw, 1.4rem);
+}
+
+.intro-below {
+  position: absolute;
+  top: calc(var(--ground) + 28px);
+  right: 20px;
+  left: 20px;
+  text-align: center;
+}
+
+/* Підписи лежать один на одному, тож висота в них спільна. */
+.intro-captions {
+  display: grid;
+}
+
+.intro-caption {
+  grid-area: 1 / 1;
+}
+
+.intro .intro-hint {
+  margin-top: 12px;
+  color: var(--brass);
+}
+
+.intro-stats {
+  display: flex;
+  justify-content: center;
+  gap: 12px 40px;
+  margin: 20px 0 0;
+}
+
+.intro-stats div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.intro-stats dd {
+  margin: 0;
+  font-weight: 600;
+  font-size: clamp(1rem, 2.6vw, 1.6rem);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.intro-stats dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* Шкала років: відстані справжні, заповнена частина доходить до показаного року. */
+.intro-axis {
+  position: absolute;
+  top: 16%;
+  bottom: 12%;
+  left: max(20px, 50% - 640px);
+  width: 2px;
+  background: #3b4046;
+}
+
+.intro-axis i {
+  position: absolute;
+  inset: 0 0 auto;
+  height: calc(var(--passed, 0) * 100%);
+  background: var(--brass);
+}
+
+.intro-axis span {
+  position: absolute;
+  left: 20px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  transform: translateY(-50%);
+}
+
+.intro-axis span::before {
+  position: absolute;
+  top: 50%;
+  left: -26px;
+  box-sizing: border-box;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--brass);
+  border-radius: 50%;
+  background: #101215;
+  content: '';
+  transform: translateY(-50%);
+}
+
+.intro-axis .end::before {
+  border-color: #3b4046;
+}
+
+/* Поруч із літаком немає місця для підписів шкали; рік і так стоїть над ним. */
+@media (max-width: 1240px) {
+  .intro-axis {
+    left: 10px;
+  }
+
+  .intro-axis span {
+    left: 0;
+    width: 0;
+    height: 0;
+    font-size: 0;
+  }
+
+  .intro-axis span::before {
+    left: -4px;
+    width: 10px;
+    height: 10px;
+  }
+}
+
+/* Телефон прямо: під землею є місце для вигляду зверху. */
+@media (max-aspect-ratio: 3 / 4) {
+  .intro {
+    --share: 0.37;
+  }
+
+  .intro-plane .top {
+    display: block;
+  }
+
+  .intro-below {
+    top: calc(var(--ground) + var(--m) * 13.6);
+  }
+
+  .intro-stats {
+    gap: 12px 20px;
+  }
+}
+
+/* Низький екран (телефон боком): усе ближче до літака. */
+@media (max-height: 520px) {
+  .intro {
+    --share: 0.58;
+  }
+
+  .intro-below {
+    top: calc(var(--ground) + 10px);
+  }
+
+  .intro .intro-title p,
+  .intro .intro-hint,
+  .intro-stats {
+    display: none;
   }
 }

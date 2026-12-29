@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { AircraftDialog } from './components/AircraftDialog'
 import { CompareBar } from './components/CompareBar'
 import { CompareDialog } from './components/CompareDialog'
+import { Intro } from './components/Intro'
 import { LangMenu } from './components/LangMenu'
 import { Modal } from './components/Modal'
 import { Timeline } from './components/Timeline'
@@ -60,17 +61,19 @@ export function App() {
   return (
     <LangContext value={lang}>
       <nav className="top-bar">
+        <a className="button" href="#atlas">
+          {t.intro.skip} ↓
+        </a>
         <button type="button" className="button" onClick={() => setShowNote(true)}>
           {t.aboutDrawings}
         </button>
         <LangMenu onChange={changeLang} />
       </nav>
+      <Intro now={range.to} total={aircraft.length} />
       <div className="page">
-        <main>
-          <h1>{t.title}</h1>
-          <p className="muted">
-            {t.lead}. {t.inProgress}
-          </p>
+        <main id="atlas">
+          <h2 className="atlas-title">{t.lead}</h2>
+          <p className="muted">{t.inProgress}</p>
           <div className="sheets">
             <Toolbar
               filters={filters}

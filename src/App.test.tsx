@@ -18,6 +18,9 @@ it('показує всі літаки з даних', () => {
   vi.stubGlobal('navigator', { languages: ['uk'] })
   const page = renderToStaticMarkup(<App />)
   for (const a of aircraft) expect(page).toContain(`<b>${a.name.uk}</b>`)
+  // Вступ можна пропустити.
+  expect(page).toContain('href="#atlas"')
+  expect(page).toContain('id="atlas"')
 })
 
 it('кожна країна має назву обома мовами', () => {

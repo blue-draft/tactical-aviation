@@ -1,5 +1,6 @@
 import type { Aircraft, Role } from './data/schema'
 import type { View } from './drawings/drawing'
+import type { StatKey, StopId } from './intro'
 
 export const langs = ['uk', 'en'] as const
 export type Lang = (typeof langs)[number]
@@ -30,6 +31,14 @@ export interface Messages {
   title: string
   lead: string
   inProgress: string
+  intro: {
+    lead: string
+    skip: string
+    hint: string
+    final: (total: number) => string
+    stops: Record<StopId, string>
+    stats: Record<StatKey, string>
+  }
   search: string
   searchPlaceholder: string
   shown: (n: number, total: number) => string
@@ -128,6 +137,20 @@ export const messages: Record<Lang, Messages> = {
     title: 'Тактична авіація',
     lead: 'Літаки в одному масштабі',
     inProgress: 'Сайт у розробці.',
+    intro: {
+      lead: 'Від пропелера до п’ятого покоління',
+      skip: 'До атласу',
+      hint: 'Гортай униз',
+      final: (total) => `В атласі: ${ukPlanes(total)}`,
+      stops: {
+        'p-51d': 'Поршневий двигун і гвинт. Такі винищувачі воювали у Другій світовій.',
+        'f-86f': 'Реактивний двигун і стрілоподібне крило. Уже понад 1000 км/год.',
+        'f-4e': 'Два двигуни, двоє людей в екіпажі й швидкість, удвічі більша за звук.',
+        'f-16a': 'Легкий і маневрений. Команди пілота передає електроніка, а не механічні тяги.',
+        'f-35a': 'П’яте покоління: літак, який важко помітити радаром.',
+      },
+      stats: { maxSpeed: 'швидкість', maxTakeoffMass: 'злітна маса', length: 'довжина' },
+    },
     search: 'Пошук літака',
     searchPlaceholder: 'Назва, виробник, країна або рік',
     shown: (n, total) => `Показано ${n} з ${total}`,
@@ -283,6 +306,20 @@ export const messages: Record<Lang, Messages> = {
     title: 'Tactical Aviation',
     lead: 'Aircraft at one scale',
     inProgress: 'The site is under construction.',
+    intro: {
+      lead: 'From the propeller to the fifth generation',
+      skip: 'To the atlas',
+      hint: 'Scroll down',
+      final: (total) => `In the atlas: ${total} aircraft`,
+      stops: {
+        'p-51d': 'A piston engine and a propeller. Fighters like this fought in the Second World War.',
+        'f-86f': 'A jet engine and a swept wing. Already faster than 1,000 km/h.',
+        'f-4e': 'Two engines, a crew of two and twice the speed of sound.',
+        'f-16a': 'Light and agile. Electronics carry the pilot’s commands instead of mechanical links.',
+        'f-35a': 'The fifth generation: an aircraft that is hard to see on radar.',
+      },
+      stats: { maxSpeed: 'speed', maxTakeoffMass: 'take-off mass', length: 'length' },
+    },
     search: 'Search aircraft',
     searchPlaceholder: 'Name, manufacturer, country or year',
     shown: (n, total) => `Showing ${n} of ${total}`,
