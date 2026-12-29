@@ -37,7 +37,7 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.lang = lang
-    document.title = t.title
+    document.title = `${t.title}: ${t.lead.toLowerCase()}`
   }, [lang, t])
 
   // Фільтр змінили посеред списку: показуємо результати від початку, панель лишається на місці.
