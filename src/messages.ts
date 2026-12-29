@@ -52,6 +52,8 @@ export interface Messages {
   timeline: string
   /** Пояснення під шкалою. */
   timelineNote: string
+  /** Те саме для вертикальної шкали на телефоні. */
+  timelineNoteNarrow: string
   firstFlight: (year: string) => string
   service: (from: string, to: number | null) => string
   /** Те саме без «захищає небо». */
@@ -170,6 +172,7 @@ export const messages: Record<Lang, Messages> = {
     timeline: 'Літаки за роками',
     timelineNote:
       'Ніс літака стоїть на році першого польоту. Тонка смуга: випробування, товста: служба, стрілка: літає досі. Клітинка: 1 м, людина: 1,8 м.',
+    timelineNoteNarrow: 'Рік ліворуч: перший політ. Клітинка: 1 м, людина: 1,8 м.',
     firstFlight: (year) => `перший політ ${year}`,
     service: (from, to) => (to === null ? `захищає небо з ${from}` : `захищав небо ${from}–${to}`),
     neutralService: (from, to) => (to === null ? `служба з ${from}` : `служба ${from}–${to}`),
@@ -339,6 +342,7 @@ export const messages: Record<Lang, Messages> = {
     timeline: 'Aircraft by year',
     timelineNote:
       'The nose of each aircraft is at the year of its first flight. Thin bar: trials, thick bar: service, arrow: still in service. Grid square: 1 m, person: 1.8 m.',
+    timelineNoteNarrow: 'The year on the left is the first flight. Grid square: 1 m, person: 1.8 m.',
     firstFlight: (year) => `first flight ${year}`,
     service: (from, to) => (to === null ? `defending the skies since ${from}` : `defended the skies ${from}–${to}`),
     neutralService: (from, to) => (to === null ? `in service since ${from}` : `in service ${from}–${to}`),

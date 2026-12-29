@@ -490,6 +490,10 @@ main {
   text-anchor: start;
 }
 
+.drawing text.end {
+  text-anchor: end;
+}
+
 /* Не нижчі за екран: інакше короткий список зрушив би сторінку, а з нею й панель. */
 .results {
   min-height: calc(100vh - 168px);
@@ -544,6 +548,10 @@ main {
   border-left: 1px solid var(--line);
 }
 
+.row-year {
+  display: none;
+}
+
 .plane-rows {
   margin: 0;
   padding: 0;
@@ -578,7 +586,7 @@ main {
 .silhouette {
   flex: none;
   width: calc(var(--w) * var(--t));
-  height: calc(var(--tall) * var(--t));
+  height: calc(var(--high) * var(--t));
   overflow: visible;
 }
 
@@ -973,6 +981,87 @@ td small {
 
   .compare-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Креслення займає все вікно, тож кнопки масштабу стоять під ним. */
+  .zoom-frame:not(.model) + .zoom-buttons {
+    position: static;
+    justify-content: flex-end;
+    margin-top: 8px;
+  }
+
+  /* Шкала вертикальна: рік ліворуч від лінії, літаки один під одним. Найдовший уміщується в ширину. */
+  .timeline {
+    --t: round(down, (100vw - 104px) / var(--longest), 0.5px);
+    --rail: 48px;
+    width: auto;
+    min-width: 0;
+    padding: 8px 0;
+    background-position: calc(var(--rail) + 14px) 0;
+  }
+
+  .axis-years,
+  .decades,
+  .trials,
+  .service {
+    display: none;
+  }
+
+  .plane-row {
+    height: auto;
+    padding: 18px 10px 14px calc(var(--rail) + 14px);
+  }
+
+  .plane-row::before {
+    position: absolute;
+    inset: 0 auto 0 var(--rail);
+    border-left: 2px solid var(--line);
+    content: '';
+  }
+
+  /* Кружок на лінії навпроти року, на рівні землі. */
+  .plane-row::after {
+    position: absolute;
+    top: calc(18px + var(--high) * var(--t) - 6px);
+    left: calc(var(--rail) - 5px);
+    box-sizing: border-box;
+    width: 12px;
+    height: 12px;
+    border: 2px solid var(--brass);
+    border-radius: 50%;
+    background: var(--sheet);
+    content: '';
+  }
+
+  .row-year {
+    position: absolute;
+    top: calc(18px + var(--high) * var(--t));
+    right: calc(100% - var(--rail) + 9px);
+    display: block;
+    font-size: 0.85rem;
+    font-variant-numeric: tabular-nums;
+    transform: translateY(-50%);
+  }
+
+  .plane,
+  .label-left .plane-text {
+    position: static;
+  }
+
+  .plane {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+  }
+
+  .plane .plane-text {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 6px 0 0;
+    border-top: 2px solid var(--brass);
+    text-align: left;
   }
 
   /* Таблиця гортається вбік, назви рядків лишаються на місці. */

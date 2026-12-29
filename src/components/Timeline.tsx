@@ -20,6 +20,9 @@ const LABEL_WIDTH = 260
 const PERSON_ROOM = 2
 /** Висота силуетів за найвищим літаком; не залежить від пошуку. */
 const TALL = Math.ceil(Math.max(...aircraft.map((a) => a.height)))
+/** Довжина зі штангою й людиною; за найбільшою на телефоні обирається масштаб. */
+const widthOf = (a: Aircraft) => (a.lengthWithProbe ?? a.length) + PERSON_ROOM
+const LONGEST = Math.ceil(Math.max(...aircraft.map(widthOf)))
 
 function Row(props: { plane: Aircraft; range: YearRange; onSelect: () => void }) {
   const { plane, range, onSelect } = props
@@ -27,7 +30,7 @@ function Row(props: { plane: Aircraft; range: YearRange; onSelect: () => void })
   const share = (year: number) => (year - range.from) / (range.to - range.from)
   const start = share(plane.firstFlight)
   const lead = (plane.lengthWithProbe ?? plane.length) - plane.length + PERSON_ROOM
-  const width = lead + plane.length
+  const width = widthOf(plane)
   // Підпис стоїть за хвостом, а якщо праворуч немає місця, то перед носом.
   const labelLeft = start * MIN_WIDTH + plane.length * PX_PER_M + LABEL_WIDTH > MIN_WIDTH
   const names = (codes: string[]) => codes.map((code) => t.countries[code] ?? code).join(', ')
@@ -43,16 +46,20 @@ function Row(props: { plane: Aircraft; range: YearRange; onSelect: () => void })
           '--end': share(plane.service.to ?? range.to),
           '--lead': lead,
           '--w': width,
+          '--high': plane.height,
         } as CSSProperties
       }
     >
+      <span className="row-year" aria-hidden="true">
+        {mark('firstFlight') + plane.firstFlight}
+      </span>
       <button
         type="button"
         className={labelLeft ? 'plane label-left' : 'plane'}
         aria-haspopup="dialog"
         onClick={onSelect}
       >
-        <svg className="silhouette" viewBox={`${-lead} ${-TALL} ${width} ${TALL}`} aria-hidden="true">
+        <svg className="silhouette" viewBox={`${-lead} ${-plane.height} ${width} ${plane.height}`} aria-hidden="true">
           <Person x={-lead + 0.6} y={0} />
           {drawings[plane.id]!.side}
         </svg>
@@ -80,7 +87,10 @@ function Row(props: { plane: Aircraft; range: YearRange; onSelect: () => void })
   )
 }
 
-/** Шкала років: ніс літака стоїть на році першого польоту, а смуга під колесами показує службу. */
+/**
+ * Шкала років: ніс літака стоїть на році першого польоту, а смуга під колесами показує службу.
+ * На телефоні стилі кладуть її вертикально: рік ліворуч, літаки один під одним.
+ */
 export function Timeline(props: {
   planes: Aircraft[]
   range: YearRange
@@ -94,7 +104,7 @@ export function Timeline(props: {
 
   return (
     <div className="timeline-scroll">
-      <div className="timeline" style={{ '--tall': TALL } as CSSProperties}>
+      <div className="timeline" style={{ '--tall': TALL, '--longest': LONGEST } as CSSProperties}>
         <div className="axis-years" aria-hidden="true">
           {decades.map((y) => (
             <span key={y} style={{ left: left(y) }}>

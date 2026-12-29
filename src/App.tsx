@@ -10,6 +10,7 @@ import { Toolbar } from './components/Toolbar'
 import { MAX_COMPARED } from './compare'
 import { aircraft } from './data'
 import { initialLang, LangContext, saveLang } from './i18n'
+import { NARROW, useMedia } from './media'
 import { messages, type Lang } from './messages'
 import { filterAircraft, type Filters } from './search'
 
@@ -28,6 +29,7 @@ export function App() {
   const [selectedId, setSelectedId] = useState<string>()
   const [comparedIds, setComparedIds] = useState<string[]>([])
   const [showCompare, setShowCompare] = useState(false)
+  const narrow = useMedia(NARROW)
   const t = messages[lang]
   const selected = aircraft.find((a) => a.id === selectedId)
   const compared = comparedIds.map((id) => aircraft.find((a) => a.id === id)!)
@@ -93,7 +95,7 @@ export function App() {
                 </div>
               )}
             </div>
-            <p className="muted">{t.timelineNote}</p>
+            <p className="muted">{narrow ? t.timelineNoteNarrow : t.timelineNote}</p>
           </div>
           {compared.length > 0 && (
             <CompareBar
